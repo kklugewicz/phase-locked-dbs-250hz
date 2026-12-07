@@ -1,0 +1,16 @@
+{
+ "item": "sub-FIyfdR_R",
+ "fc": 20.0,
+ "c": 0.8888888888888888,
+ "fpk": 20.0,
+ "hb": 2.5,
+ "hb_dev": 2.5,
+ "kalman_transparent_max_diff": {
+  "ref4096|off": 0.0,
+  "ref4096|cont": null,
+  "sync250|off": 1.2434497875801753e-13,
+  "sync250|cont": null
+ },
+ "budget_rows_equal_step3_max_diff": 0.0,
+ "minutes": 1.634584128856659
+}

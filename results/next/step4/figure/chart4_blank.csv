@@ -1,0 +1,28 @@
+family,k,handling,bf,cost,n,w
+artifact: subtraction + window from the pulse,1,S8P,0.08249534243489001,8.460699028629918,34,8
+artifact: subtraction + window from the pulse,1,S12P,0.16521204237171372,8.688979651333426,34,12
+artifact: subtraction + window from the pulse,1,S16P,0.24912034203524827,9.61637711249891,34,16
+artifact: subtraction + window from the pulse,1,S20P,0.3339931809054809,11.852378451299387,34,20
+artifact: subtraction + window from the pulse,2,S8P,0.041216381800035735,4.439127307263788,34,8
+artifact: subtraction + window from the pulse,2,S12P,0.08254381143984368,4.540125033098772,34,12
+artifact: subtraction + window from the pulse,2,S16P,0.12417656149159356,5.31379870073095,34,16
+artifact: subtraction + window from the pulse,2,S20P,0.16613819432221266,6.993880719608458,34,20
+artifact: subtraction + window from the pulse,3,S8P,0.027464471405683723,2.191524632655464,34,8
+artifact: subtraction + window from the pulse,3,S12P,0.054976623375439695,2.2229100825659875,34,12
+artifact: subtraction + window from the pulse,3,S16P,0.08269968647197261,2.7504248821857633,34,16
+artifact: subtraction + window from the pulse,3,S20P,0.11049830825292221,3.9225521962636636,34,20
+"bridging only (no artifact, window from the flag)",1,noart_F8,0.08251613263226533,1.21247670964153,34,8
+"bridging only (no artifact, window from the flag)",1,noart_F12,0.16577998135213415,4.892892451045904,34,12
+"bridging only (no artifact, window from the flag)",1,noart_F16,0.24975576842562658,8.785182285521088,34,16
+"bridging only (no artifact, window from the flag)",1,noart_F20,0.33392602442186486,11.642785253257308,34,20
+"bridging only (no artifact, window from the flag)",1,noart_F28,0.5038696955503691,15.512541726887552,34,28
+"bridging only (no artifact, window from the flag)",2,noart_F8,0.04122010120679175,0.494938230379221,34,8
+"bridging only (no artifact, window from the flag)",2,noart_F12,0.08265378654520082,2.3589738566792864,34,12
+"bridging only (no artifact, window from the flag)",2,noart_F16,0.12442957699546031,4.84775678680457,34,16
+"bridging only (no artifact, window from the flag)",2,noart_F20,0.16613592246559258,6.871301273953764,34,20
+"bridging only (no artifact, window from the flag)",2,noart_F28,0.2496850986246706,9.799654036224391,34,28
+"bridging only (no artifact, window from the flag)",3,noart_F8,0.02747400967803628,0.18030437551853118,34,8
+"bridging only (no artifact, window from the flag)",3,noart_F12,0.05505036101753594,1.158919389881915,34,12
+"bridging only (no artifact, window from the flag)",3,noart_F16,0.08279426041260435,2.4315541688739333,34,16
+"bridging only (no artifact, window from the flag)",3,noart_F20,0.11044079147373351,3.740312995040988,34,20
+"bridging only (no artifact, window from the flag)",3,noart_F28,0.1659744037236779,5.639094301390733,34,28

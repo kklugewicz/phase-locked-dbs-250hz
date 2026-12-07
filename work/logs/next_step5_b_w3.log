@@ -1,0 +1,35 @@
+sub-FYbcap_R sync250 fixed/nro: Q25 50.5% 20.6/s cov 100%, Q50 55.2% 16.3/s cov 99%, Q65 59.7% 11.9/s cov 97%, Q75 65.3% 8.2/s cov 89%, Q85 72.0% 4.4/s cov 69%, Q90 74.1% 3.0/s cov 56%, Q95 76.1% 1.5/s cov 33%
+sub-FYbcap_R sync250 run10/nro: Q25 53.4% 17.3/s cov 99%, Q50 58.3% 11.8/s cov 94%, Q65 62.0% 8.6/s cov 87%, Q75 63.6% 6.4/s cov 79%, Q85 67.0% 4.0/s cov 61%, Q90 67.9% 2.8/s cov 47%, Q95 71.8% 1.6/s cov 31%
+sub-FYbcap_R sync250 run30/nro: Q25 53.8% 17.5/s cov 100%, Q50 59.3% 11.8/s cov 96%, Q65 63.6% 8.4/s cov 89%, Q75 68.8% 5.9/s cov 78%, Q85 72.4% 3.5/s cov 62%, Q90 74.1% 2.3/s cov 48%, Q95 76.8% 1.2/s cov 28%
+sub-FYbcap_R sync250 hyst/nro: Q25 48.9% 22.0/s cov 100%, Q50 52.7% 18.0/s cov 100%, Q65 55.7% 14.2/s cov 98%, Q75 59.0% 10.8/s cov 92%, Q85 63.2% 6.9/s cov 73%, Q90 66.0% 4.9/s cov 60%, Q95 65.8% 2.7/s cov 38%
+sub-FYbcap_R sync250 minlen/nro: Q25 52.0% 15.2/s cov 93%, Q50 56.1% 10.1/s cov 84%, Q65 60.4% 6.5/s cov 69%, Q75 65.9% 3.6/s cov 51%, Q85 69.3% 1.5/s cov 30%, Q90 69.7% 0.8/s cov 20%, Q95 69.5% 0.3/s cov 10%
+sub-FYbcap_R sync250 rise/nro: Q25 62.5% 10.8/s cov 99%, Q50 66.7% 8.7/s cov 98%, Q65 69.4% 6.7/s cov 96%, Q75 74.2% 4.8/s cov 89%, Q85 80.0% 2.7/s cov 68%, Q90 80.6% 1.9/s cov 54%, Q95 82.4% 1.0/s cov 33%
+sub-FYbcap_R sync250 fixed/hil: Q25 49.0% 20.6/s cov 100%, Q50 51.5% 16.4/s cov 97%, Q65 54.0% 12.1/s cov 92%, Q75 57.6% 8.3/s cov 80%, Q85 61.2% 4.5/s cov 55%, Q90 61.7% 2.9/s cov 44%, Q95 61.7% 1.5/s cov 26%
+sub-FYbcap_R sync250 fixed/rlp: Q25 48.9% 21.4/s cov 100%, Q50 51.0% 16.9/s cov 98%, Q65 55.2% 12.0/s cov 91%, Q75 57.9% 8.1/s cov 76%, Q85 62.9% 4.5/s cov 56%, Q90 64.2% 2.8/s cov 42%, Q95 61.8% 1.5/s cov 25%
+sub-FYbcap_R sync250 fixed/snr: Q25 48.8% 20.7/s cov 100%, Q50 52.3% 16.3/s cov 97%, Q65 55.6% 11.9/s cov 90%, Q75 58.4% 8.1/s cov 76%, Q85 62.4% 4.5/s cov 56%, Q90 63.5% 2.9/s cov 41%, Q95 63.6% 1.5/s cov 27%
+sub-FYbcap_R sync250 oracle: Q25 50.7% 19.4/s cov 100%, Q50 55.2% 15.2/s cov 100%, Q65 61.3% 11.0/s cov 100%, Q75 69.3% 7.5/s cov 100%, Q85 77.2% 4.2/s cov 71%, Q90 81.8% 2.8/s cov 51%, Q95 85.7% 1.6/s cov 30%
+sub-FYbcap_R sync250 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': 0.0, 'fixed75_minus_step3_causal_b1': 0.0, 'none_minus_step3_none_acc': -7.105427357601002e-15, 'none_minus_step3_none_pps': 0.0}
+sub-FYbcap_R ref4096 fixed/nro: Q25 50.9% 21.8/s cov 100%, Q50 56.5% 17.0/s cov 100%, Q65 62.0% 12.4/s cov 98%, Q75 67.3% 8.6/s cov 92%, Q85 73.7% 4.6/s cov 71%, Q90 76.0% 3.1/s cov 58%, Q95 77.8% 1.5/s cov 35%
+sub-FYbcap_R ref4096 run30/nro: Q25 55.1% 18.5/s cov 99%, Q50 60.7% 12.5/s cov 97%, Q65 65.9% 8.8/s cov 91%, Q75 70.6% 6.2/s cov 80%, Q85 74.5% 3.6/s cov 63%, Q90 76.8% 2.4/s cov 49%, Q95 79.4% 1.2/s cov 29%
+sub-FYbcap_R ref4096 hyst/nro: Q25 48.5% 23.4/s cov 100%, Q50 53.5% 19.0/s cov 100%, Q65 56.7% 14.8/s cov 98%, Q75 60.5% 11.1/s cov 94%, Q85 65.5% 7.2/s cov 75%, Q90 67.4% 5.1/s cov 62%, Q95 68.9% 2.8/s cov 39%
+sub-FYbcap_R ref4096 oracle: Q25 50.0% 21.0/s cov 100%, Q50 54.3% 16.3/s cov 100%, Q65 61.3% 11.8/s cov 100%, Q75 68.5% 8.0/s cov 100%, Q85 77.5% 4.4/s cov 71%, Q90 83.5% 2.9/s cov 51%, Q95 88.0% 1.7/s cov 30%
+sub-FYbcap_R ref4096 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': 0.0, 'fixed75_minus_step3_causal_b1': 0.0, 'none_minus_step3_none_acc': 0.0, 'none_minus_step3_none_pps': 0.0}
+sub-FYbcap_R done in 5.0 min
+sub-QZTsn6_L sync250 fixed/nro: Q25 46.7% 19.2/s cov 100%, Q50 56.7% 8.9/s cov 99%, Q65 63.4% 4.6/s cov 96%, Q75 68.0% 2.4/s cov 86%, Q85 72.1% 1.1/s cov 63%, Q90 75.3% 0.6/s cov 46%, Q95 78.2% 0.3/s cov 24%
+sub-QZTsn6_L sync250 run10/nro: Q25 46.7% 19.4/s cov 100%, Q50 52.6% 12.9/s cov 99%, Q65 55.4% 9.1/s cov 98%, Q75 60.0% 6.5/s cov 91%, Q85 63.5% 3.9/s cov 79%, Q90 65.0% 2.6/s cov 68%, Q95 70.8% 1.3/s cov 47%
+sub-QZTsn6_L sync250 run30/nro: Q25 47.2% 19.4/s cov 100%, Q50 52.6% 12.8/s cov 100%, Q65 56.1% 8.9/s cov 99%, Q75 60.0% 6.3/s cov 98%, Q85 64.2% 3.8/s cov 88%, Q90 67.5% 2.4/s cov 76%, Q95 73.0% 1.2/s cov 50%
+sub-QZTsn6_L sync250 hyst/nro: Q25 42.9% 23.2/s cov 100%, Q50 50.7% 12.2/s cov 99%, Q65 57.2% 6.3/s cov 97%, Q75 62.0% 3.5/s cov 87%, Q85 63.7% 1.8/s cov 65%, Q90 65.8% 1.1/s cov 51%, Q95 65.7% 0.5/s cov 29%
+sub-QZTsn6_L sync250 minlen/nro: Q25 50.5% 8.2/s cov 75%, Q50 60.3% 2.1/s cov 45%, Q65 63.6% 0.9/s cov 31%, Q75 68.4% 0.4/s cov 22%, Q85 55.7% 0.1/s cov 9%, Q90 52.4% 0.1/s cov 4%, Q95 20.0% 0.0/s cov 0%
+sub-QZTsn6_L sync250 rise/nro: Q25 59.2% 9.9/s cov 100%, Q50 67.8% 4.8/s cov 99%, Q65 73.8% 2.6/s cov 95%, Q75 77.0% 1.4/s cov 83%, Q85 81.1% 0.7/s cov 60%, Q90 81.0% 0.4/s cov 45%, Q95 81.0% 0.2/s cov 22%
+sub-QZTsn6_L sync250 fixed/hil: Q25 43.4% 19.1/s cov 99%, Q50 48.2% 9.5/s cov 89%, Q65 52.0% 4.6/s cov 75%, Q75 55.2% 2.4/s cov 57%, Q85 59.5% 1.1/s cov 39%, Q90 60.2% 0.6/s cov 28%, Q95 59.9% 0.3/s cov 18%
+sub-QZTsn6_L sync250 fixed/rlp: Q25 42.4% 19.2/s cov 98%, Q50 48.9% 8.9/s cov 89%, Q65 52.4% 4.2/s cov 72%, Q75 57.9% 2.3/s cov 53%, Q85 61.9% 1.1/s cov 40%, Q90 64.0% 0.6/s cov 30%, Q95 59.8% 0.2/s cov 14%
+sub-QZTsn6_L sync250 fixed/snr: Q25 48.2% 10.8/s cov 92%, Q50 54.7% 3.4/s cov 66%, Q65 59.1% 1.5/s cov 48%, Q75 65.5% 0.9/s cov 36%, Q85 63.1% 0.5/s cov 25%, Q90 62.0% 0.3/s cov 14%, Q95 52.4% 0.1/s cov 3%
+sub-QZTsn6_L sync250 oracle: Q25 49.7% 14.2/s cov 100%, Q50 62.0% 5.3/s cov 100%, Q65 67.3% 2.7/s cov 100%, Q75 74.1% 1.7/s cov 100%, Q85 76.3% 0.7/s cov 81%, Q90 81.2% 0.4/s cov 39%, Q95 85.2% 0.1/s cov 12%
+sub-QZTsn6_L sync250 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': 0.0, 'fixed75_minus_step3_causal_b1': 0.0, 'none_minus_step3_none_acc': 0.0, 'none_minus_step3_none_pps': 0.0}
+sub-QZTsn6_L ref4096 fixed/nro: Q25 47.4% 20.4/s cov 100%, Q50 57.1% 9.5/s cov 99%, Q65 64.4% 4.9/s cov 98%, Q75 67.8% 2.6/s cov 90%, Q85 76.6% 1.1/s cov 64%, Q90 78.7% 0.6/s cov 44%, Q95 75.7% 0.3/s cov 22%
+sub-QZTsn6_L ref4096 run30/nro: Q25 47.0% 20.7/s cov 100%, Q50 53.3% 13.5/s cov 100%, Q65 57.2% 9.4/s cov 99%, Q75 60.4% 6.8/s cov 99%, Q85 65.0% 4.0/s cov 93%, Q90 67.1% 2.5/s cov 78%, Q95 73.9% 1.2/s cov 53%
+sub-QZTsn6_L ref4096 hyst/nro: Q25 41.9% 24.9/s cov 100%, Q50 51.3% 13.6/s cov 100%, Q65 56.7% 6.8/s cov 98%, Q75 61.8% 3.7/s cov 92%, Q85 67.8% 1.8/s cov 68%, Q90 70.8% 1.1/s cov 50%, Q95 67.5% 0.5/s cov 27%
+sub-QZTsn6_L ref4096 oracle: Q25 47.4% 15.6/s cov 100%, Q50 59.8% 5.8/s cov 100%, Q65 67.5% 2.9/s cov 100%, Q75 71.5% 1.8/s cov 100%, Q85 76.1% 0.8/s cov 82%, Q90 85.0% 0.4/s cov 41%, Q95 94.4% 0.1/s cov 13%
+sub-QZTsn6_L ref4096 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': 0.0, 'fixed75_minus_step3_causal_b1': 0.0, 'none_minus_step3_none_acc': 0.0, 'none_minus_step3_none_pps': -3.552713678800501e-15}
+sub-QZTsn6_L done in 4.2 min
+worker done

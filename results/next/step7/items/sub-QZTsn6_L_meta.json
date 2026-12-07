@@ -1,0 +1,41 @@
+{
+ "id": "sub-QZTsn6_L",
+ "kind": "hemi",
+ "fc": 28.0,
+ "handling": "S8P",
+ "seed0": 1211000,
+ "thr": {
+  "nro": 4.66129939491997,
+  "zc": 5.24420862259964,
+  "sogi": 6.4519628526580535,
+  "ot": 7.049894539460224,
+  "echt": 6.2412122631174665
+ },
+ "check": {
+  "nro|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  },
+  "nro|own75": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 5.551115123125783e-17,
+   "all_sd": 0.0
+  }
+ },
+ "sense_open_2nd": {
+  "nro": 0.07323529411764707,
+  "zc": 0.0755,
+  "sogi": 0.26423529411764707,
+  "ot": 0.2773529411764706,
+  "echt": 0.09920588235294117
+ },
+ "n_blocks": 34,
+ "minutes": 0.43540227015813193
+}

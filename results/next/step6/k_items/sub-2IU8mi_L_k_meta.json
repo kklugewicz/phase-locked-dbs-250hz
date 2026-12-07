@@ -1,0 +1,28 @@
+{
+ "id": "sub-2IU8mi_L",
+ "check": {
+  "sync250|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 1.1102230246251565e-16,
+   "all_sd": 0.0
+  },
+  "sync250|fixed/nro": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "all_sd": 0.0
+  },
+  "ref4096|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": -3.552713678800501e-15,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "all_sd": 0.0
+  }
+ },
+ "n_blocks": 38,
+ "minutes": 0.5513666907946269
+}

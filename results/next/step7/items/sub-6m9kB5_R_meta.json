@@ -1,0 +1,41 @@
+{
+ "id": "sub-6m9kB5_R",
+ "kind": "hemi",
+ "fc": 27.5,
+ "handling": "S8P",
+ "seed0": 941000,
+ "thr": {
+  "nro": 3.7390245225172976,
+  "zc": 4.532224407020383,
+  "sogi": 12.206368352227216,
+  "ot": 13.758118154362418,
+  "echt": 6.273366673105099
+ },
+ "check": {
+  "nro|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  },
+  "nro|own75": {
+   "all_acc45": 0.0,
+   "pulses_per_s": -1.7763568394002505e-15,
+   "offset_first_half": 0.0,
+   "burst_coverage": 1.1102230246251565e-16,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  }
+ },
+ "sense_open_2nd": {
+  "nro": 0.4647529411764706,
+  "zc": 0.4912,
+  "sogi": 0.3522823529411765,
+  "ot": 0.35049411764705884,
+  "echt": 0.42070588235294115
+ },
+ "n_blocks": 22,
+ "minutes": 0.3522527058919271
+}

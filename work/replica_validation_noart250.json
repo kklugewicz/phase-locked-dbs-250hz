@@ -1,0 +1,166 @@
+{
+ "port_250p_noart": [
+  {
+   "tgt_paper": -180.0,
+   "n_sim": 1237,
+   "n_rep": 1237,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 1.610134248153372e-11,
+   "median_phase_diff_rad": 8.038014698286133e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": -135.0,
+   "n_sim": 1248,
+   "n_rep": 1248,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 2.2231994023513835e-11,
+   "median_phase_diff_rad": 8.388775785128644e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": -90.0,
+   "n_sim": 1243,
+   "n_rep": 1243,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 1.3247514196734755e-11,
+   "median_phase_diff_rad": 9.237055564881302e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": -45.0,
+   "n_sim": 1224,
+   "n_rep": 1224,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 2.595079706679826e-11,
+   "median_phase_diff_rad": 9.459100169806334e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": 0.0,
+   "n_sim": 1229,
+   "n_rep": 1229,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 2.5126567493316543e-11,
+   "median_phase_diff_rad": 8.837375276016246e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": 45.0,
+   "n_sim": 1237,
+   "n_rep": 1237,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 1.9814372365090094e-11,
+   "median_phase_diff_rad": 9.581224702515101e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": 90.0,
+   "n_sim": 1235,
+   "n_rep": 1235,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 2.2254642573216188e-11,
+   "median_phase_diff_rad": 8.393286066166183e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": 135.0,
+   "n_sim": 1230,
+   "n_rep": 1230,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 1.94959604016276e-11,
+   "median_phase_diff_rad": 8.459899447643693e-14,
+   "seconds": 0.1
+  }
+ ],
+ "port_250n_noart": [
+  {
+   "tgt_paper": -180.0,
+   "n_sim": 1275,
+   "n_rep": 1275,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 1.6047219109083244e-11,
+   "median_phase_diff_rad": 9.203748874142548e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": -135.0,
+   "n_sim": 1284,
+   "n_rep": 1284,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 1.3677503574172079e-11,
+   "median_phase_diff_rad": 9.192646643896296e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": -90.0,
+   "n_sim": 1282,
+   "n_rep": 1282,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 2.0633939001868384e-11,
+   "median_phase_diff_rad": 8.881784197001252e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": -45.0,
+   "n_sim": 1283,
+   "n_rep": 1283,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 1.50695012024471e-11,
+   "median_phase_diff_rad": 8.837375276016246e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": 0.0,
+   "n_sim": 1283,
+   "n_rep": 1283,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 1.396838200662387e-11,
+   "median_phase_diff_rad": 9.237055564881302e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": 45.0,
+   "n_sim": 1273,
+   "n_rep": 1273,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 2.2847723712970947e-11,
+   "median_phase_diff_rad": 9.126033262418787e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": 90.0,
+   "n_sim": 1283,
+   "n_rep": 1283,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 5.310285544624094e-11,
+   "median_phase_diff_rad": 8.901213099932193e-14,
+   "seconds": 0.1
+  },
+  {
+   "tgt_paper": 135.0,
+   "n_sim": 1270,
+   "n_rep": 1270,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 3.4796165948591806e-11,
+   "median_phase_diff_rad": 8.337774914934926e-14,
+   "seconds": 0.1
+  }
+ ]
+}

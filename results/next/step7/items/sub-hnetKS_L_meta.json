@@ -1,0 +1,41 @@
+{
+ "id": "sub-hnetKS_L",
+ "kind": "hemi",
+ "fc": 24.5,
+ "handling": "S12P",
+ "seed0": 1101000,
+ "thr": {
+  "nro": 4.925433363490219,
+  "zc": 5.528391763836087,
+  "sogi": 6.354005636144263,
+  "ot": 6.837184114666721,
+  "echt": 6.246363571679387
+ },
+ "check": {
+  "nro|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": -3.552713678800501e-15,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  },
+  "nro|own75": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 5.551115123125783e-17,
+   "all_sd": 0.0
+  }
+ },
+ "sense_open_2nd": {
+  "nro": 0.24339267015706806,
+  "zc": 0.24104712041884815,
+  "sogi": 0.25218848167539265,
+  "ot": 0.25344502617801046,
+  "echt": 0.2529842931937173
+ },
+ "n_blocks": 24,
+ "minutes": 0.36018347342809043
+}

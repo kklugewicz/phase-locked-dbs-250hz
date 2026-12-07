@@ -1,0 +1,30 @@
+                                      model   fs   fc  filter_term_pred_mean  filter_term_pred_sd  group_delay_ms  check_rel_err
+      Estimationdataset1_fs4096_nearest_lo4 4096 21.0                 30.564               51.624          78.694            0.0
+Estimationdataset1_fs4096_nearest_noart_lo4 4096 21.0                 30.564               51.624          78.694            0.0
+       Estimationdataset1_fs250_nearest_lo4  250 21.0                 63.413               53.424          79.040            0.0
+ Estimationdataset1_fs250_nearest_noart_lo4  250 21.0                 63.413               53.424          79.040            0.0
+       Estimationdataset1_fs250_predict_lo4  250 21.0                 63.413               53.424          79.040            0.0
+ Estimationdataset1_fs250_predict_noart_lo4  250 21.0                 63.413               53.424          79.040            0.0
+                tag   fs  filter_term_measured_mean  filter_term_measured_sd
+      lo_port_4096n 4096                      33.86                    51.07
+lo_port_4096n_noart 4096                      33.96                    50.99
+       lo_port_250n  250                      65.59                    53.18
+ lo_port_250n_noart  250                      66.94                    52.55
+       lo_port_250p  250                      65.55                    53.08
+ lo_port_250p_noart  250                      66.94                    52.24
+=== low-order bandpass, open loop, post-hoc first-half calibration, second half scored
+                    condition  offset_first_half  raw_signed  raw_sd  raw_acc45  cal_signed  cal_sd  cal_acc45  cal_acc90  oracle_gate_cal_n  oracle_gate_cal_acc45  causal_gate_cal_n  causal_gate_cal_acc45
+             4096 Hz, nearest               39.9        32.4    53.9       54.4        -7.5    53.9       65.8       87.9                673                   90.9                712                   91.0
+4096 Hz, nearest, no artifact               39.8        32.3    53.8       54.5        -7.5    53.8       65.8       88.1                675                   91.3                711                   91.1
+              250 Hz, nearest               92.4        85.1    77.5       22.8        -7.2    77.5       46.0       75.0                661                   69.1                920                   60.7
+ 250 Hz, nearest, no artifact              103.5        95.8    56.6       14.6        -7.6    56.6       61.8       87.0                669                   86.1                724                   87.2
+              250 Hz, predict               59.7        52.6    73.6       35.5        -7.1    73.6       49.3       76.8                632                   72.6                992                   62.3
+ 250 Hz, predict, no artifact               70.2        63.2    54.9       30.7        -6.9    54.9       63.3       88.1                643                   88.0                702                   87.2
+=== low-order bandpass, closed loop aimed with the first-half offset, second half scored
+                    condition  offset_first_half  cal_signed  cal_sd  cal_acc45  cal_acc90  oracle_gate_cal_n  oracle_gate_cal_acc45  causal_gate_cal_n  causal_gate_cal_acc45
+             4096 Hz, nearest               39.9        -7.2    54.1       65.0       87.9                675                   90.8                701                   91.0
+4096 Hz, nearest, no artifact               39.8        -7.6    53.9       65.4       87.8                676                   90.8                699                   91.1
+              250 Hz, nearest               92.4        -8.4    78.4       46.2       74.6                657                   69.6                936                   61.8
+ 250 Hz, nearest, no artifact              103.5        -8.4    55.9       62.6       87.0                674                   86.6                695                   87.8
+              250 Hz, predict               59.7        -9.0    73.6       49.0       76.9                633                   72.4                880                   65.9
+ 250 Hz, predict, no artifact               70.2        -7.5    54.7       63.4       88.0                651                   87.7                691                   88.6

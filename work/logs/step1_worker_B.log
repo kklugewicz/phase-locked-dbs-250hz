@@ -1,0 +1,289 @@
+
+##### port_4096n
+Simulating Estimationdataset1_fs4096_nearest (target=1.5708, method=2, stop=60)...
+Simulation finished in 74.6 s
+  (1294 stim triggers)
+[port_4096n 1/29] phase m2 tgt -180 w 12: 1250 pulses, own-ref +0.31, zp +87.84
+Simulating Estimationdataset1_fs4096_nearest (target=2.3562, method=2, stop=60)...
+Simulation finished in 38.8 s
+  (1300 stim triggers)
+[port_4096n 2/29] phase m2 tgt -135 w 12: 1256 pulses, own-ref -0.94, zp +88.55
+Simulating Estimationdataset1_fs4096_nearest (target=-3.1416, method=2, stop=60)...
+Simulation finished in 38.9 s
+  (1302 stim triggers)
+[port_4096n 3/29] phase m2 tgt -90 w 12: 1258 pulses, own-ref -0.19, zp +96.58
+Simulating Estimationdataset1_fs4096_nearest (target=-2.3562, method=2, stop=60)...
+Simulation finished in 38.3 s
+  (1295 stim triggers)
+[port_4096n 4/29] phase m2 tgt -45 w 12: 1251 pulses, own-ref +0.52, zp +98.40
+Simulating Estimationdataset1_fs4096_nearest (target=-1.5708, method=2, stop=60)...
+Simulation finished in 38.4 s
+  (1295 stim triggers)
+[port_4096n 5/29] phase m2 tgt 0 w 12: 1251 pulses, own-ref +2.31, zp +96.62
+Simulating Estimationdataset1_fs4096_nearest (target=-0.7854, method=2, stop=60)...
+Simulation finished in 38.0 s
+  (1295 stim triggers)
+[port_4096n 6/29] phase m2 tgt 45 w 12: 1251 pulses, own-ref +0.65, zp +94.36
+Simulating Estimationdataset1_fs4096_nearest (target=0, method=2, stop=60)...
+Simulation finished in 38.1 s
+  (1300 stim triggers)
+[port_4096n 7/29] phase m2 tgt 90 w 12: 1256 pulses, own-ref +0.20, zp +97.26
+Simulating Estimationdataset1_fs4096_nearest (target=0.7854, method=2, stop=60)...
+Simulation finished in 38.0 s
+  (1293 stim triggers)
+[port_4096n 8/29] phase m2 tgt 135 w 12: 1250 pulses, own-ref +0.94, zp +91.46
+Simulating Estimationdataset1_fs4096_nearest (target=1.5708, method=1, stop=60)...
+Simulation finished in 37.4 s
+  (1290 stim triggers)
+[port_4096n 9/29] phase m1 tgt -180 w 12: 1247 pulses, own-ref -11.74, zp +73.62
+Simulating Estimationdataset1_fs4096_nearest (target=2.3562, method=1, stop=60)...
+Simulation finished in 37.0 s
+  (1297 stim triggers)
+[port_4096n 10/29] phase m1 tgt -135 w 12: 1254 pulses, own-ref -12.36, zp +72.56
+Simulating Estimationdataset1_fs4096_nearest (target=-3.1416, method=1, stop=60)...
+Simulation finished in 36.9 s
+  (1295 stim triggers)
+[port_4096n 11/29] phase m1 tgt -90 w 12: 1252 pulses, own-ref -7.45, zp +84.61
+Simulating Estimationdataset1_fs4096_nearest (target=-2.3562, method=1, stop=60)...
+Simulation finished in 37.1 s
+  (1273 stim triggers)
+[port_4096n 12/29] phase m1 tgt -45 w 12: 1231 pulses, own-ref -3.29, zp +92.89
+Simulating Estimationdataset1_fs4096_nearest (target=-1.5708, method=1, stop=60)...
+Simulation finished in 37.0 s
+  (1302 stim triggers)
+[port_4096n 13/29] phase m1 tgt 0 w 12: 1256 pulses, own-ref -9.89, zp +81.64
+Simulating Estimationdataset1_fs4096_nearest (target=-0.7854, method=1, stop=60)...
+Simulation finished in 36.8 s
+  (1289 stim triggers)
+[port_4096n 14/29] phase m1 tgt 45 w 12: 1246 pulses, own-ref -10.49, zp +77.98
+Simulating Estimationdataset1_fs4096_nearest (target=0, method=1, stop=60)...
+Simulation finished in 37.2 s
+  (1294 stim triggers)
+[port_4096n 15/29] phase m1 tgt 90 w 12: 1251 pulses, own-ref -5.75, zp +89.19
+Simulating Estimationdataset1_fs4096_nearest (target=0.7854, method=1, stop=60)...
+Simulation finished in 37.0 s
+  (1275 stim triggers)
+[port_4096n 16/29] phase m1 tgt 135 w 12: 1232 pulses, own-ref -2.23, zp +87.79
+Simulating Estimationdataset1_fs4096_nearest (target=1.5708, method=3, stop=60)...
+Simulation finished in 37.2 s
+  (1290 stim triggers)
+[port_4096n 17/29] phase m3 tgt -180 w 12: 1246 pulses, own-ref +2.35, zp +86.29
+Simulating Estimationdataset1_fs4096_nearest (target=2.3562, method=3, stop=60)...
+Simulation finished in 37.2 s
+  (1293 stim triggers)
+[port_4096n 18/29] phase m3 tgt -135 w 12: 1250 pulses, own-ref +0.76, zp +84.37
+Simulating Estimationdataset1_fs4096_nearest (target=-3.1416, method=3, stop=60)...
+Simulation finished in 37.0 s
+  (1270 stim triggers)
+[port_4096n 19/29] phase m3 tgt -90 w 12: 1228 pulses, own-ref +0.37, zp +85.40
+Simulating Estimationdataset1_fs4096_nearest (target=-2.3562, method=3, stop=60)...
+Simulation finished in 36.9 s
+  (1216 stim triggers)
+[port_4096n 20/29] phase m3 tgt -45 w 12: 1175 pulses, own-ref -0.56, zp +88.17
+Simulating Estimationdataset1_fs4096_nearest (target=-1.5708, method=3, stop=60)...
+Simulation finished in 37.1 s
+  (1298 stim triggers)
+[port_4096n 21/29] phase m3 tgt 0 w 12: 1253 pulses, own-ref -5.25, zp +86.21
+Simulating Estimationdataset1_fs4096_nearest (target=-0.7854, method=3, stop=60)...
+Simulation finished in 37.1 s
+  (1303 stim triggers)
+[port_4096n 22/29] phase m3 tgt 45 w 12: 1257 pulses, own-ref -1.13, zp +92.55
+Simulating Estimationdataset1_fs4096_nearest (target=0, method=3, stop=60)...
+Simulation finished in 37.3 s
+  (1258 stim triggers)
+[port_4096n 23/29] phase m3 tgt 90 w 12: 1213 pulses, own-ref +0.20, zp +92.30
+Simulating Estimationdataset1_fs4096_nearest (target=0.7854, method=3, stop=60)...
+Simulation finished in 37.4 s
+  (1297 stim triggers)
+[port_4096n 24/29] phase m3 tgt 135 w 12: 1254 pulses, own-ref +1.24, zp +85.54
+Simulating Estimationdataset1_fs4096_nearest (target=, method=2, stop=60)...
+Simulation finished in 38.9 s
+  (1295 stim triggers)
+[port_4096n 25/29] width m2 tgt NaN w 8: 1251 pulses, own-ref +1.34, zp +93.90
+Simulating Estimationdataset1_fs4096_nearest (target=, method=2, stop=60)...
+Simulation finished in 38.1 s
+  (1299 stim triggers)
+[port_4096n 26/29] width m2 tgt NaN w 9: 1255 pulses, own-ref +1.11, zp +93.71
+Simulating Estimationdataset1_fs4096_nearest (target=, method=2, stop=60)...
+Simulation finished in 37.8 s
+  (1300 stim triggers)
+[port_4096n 27/29] width m2 tgt NaN w 10: 1256 pulses, own-ref +0.77, zp +93.78
+Simulating Estimationdataset1_fs4096_nearest (target=, method=2, stop=60)...
+Simulation finished in 37.9 s
+  (1301 stim triggers)
+[port_4096n 28/29] width m2 tgt NaN w 11: 1257 pulses, own-ref -0.26, zp +90.33
+Simulating Estimationdataset1_fs4096_nearest (target=, method=2, stop=60)...
+Simulation finished in 38.5 s
+  (1300 stim triggers)
+[port_4096n 29/29] width m2 tgt NaN w 12: 1256 pulses, own-ref -0.94, zp +88.55
+
+##### port_250n_noart
+Simulating Estimationdataset1_fs250_nearest_noart (target=1.5708, method=2, stop=60)...
+Simulation finished in 24.8 s
+  (1275 stim triggers)
+[port_250n_noart 1/8] phase m2 tgt -180 w 12: 1231 pulses, own-ref +29.44, zp +153.84
+Simulating Estimationdataset1_fs250_nearest_noart (target=2.3562, method=2, stop=60)...
+Simulation finished in 3.4 s
+  (1284 stim triggers)
+[port_250n_noart 2/8] phase m2 tgt -135 w 12: 1240 pulses, own-ref +28.63, zp +146.34
+Simulating Estimationdataset1_fs250_nearest_noart (target=-3.1416, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1282 stim triggers)
+[port_250n_noart 3/8] phase m2 tgt -90 w 12: 1239 pulses, own-ref +29.31, zp +156.15
+Simulating Estimationdataset1_fs250_nearest_noart (target=-2.3562, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1283 stim triggers)
+[port_250n_noart 4/8] phase m2 tgt -45 w 12: 1240 pulses, own-ref +30.65, zp +159.35
+Simulating Estimationdataset1_fs250_nearest_noart (target=-1.5708, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1283 stim triggers)
+[port_250n_noart 5/8] phase m2 tgt 0 w 12: 1239 pulses, own-ref +32.07, zp +155.41
+Simulating Estimationdataset1_fs250_nearest_noart (target=-0.7854, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1273 stim triggers)
+[port_250n_noart 6/8] phase m2 tgt 45 w 12: 1232 pulses, own-ref +30.01, zp +151.68
+Simulating Estimationdataset1_fs250_nearest_noart (target=0, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1283 stim triggers)
+[port_250n_noart 7/8] phase m2 tgt 90 w 12: 1239 pulses, own-ref +29.95, zp +161.69
+Simulating Estimationdataset1_fs250_nearest_noart (target=0.7854, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1270 stim triggers)
+[port_250n_noart 8/8] phase m2 tgt 135 w 12: 1225 pulses, own-ref +30.12, zp +147.85
+
+##### port_250n_ideal
+Simulating Estimationdataset1_fs250_nearest_ideal (target=1.5708, method=2, stop=60)...
+Simulation finished in 3.9 s
+  (1260 stim triggers)
+[port_250n_ideal 1/8] phase m2 tgt -180 w 28: 1219 pulses, own-ref +20.34, zp +128.50
+Simulating Estimationdataset1_fs250_nearest_ideal (target=2.3562, method=2, stop=60)...
+Simulation finished in 2.3 s
+  (1251 stim triggers)
+[port_250n_ideal 2/8] phase m2 tgt -135 w 28: 1210 pulses, own-ref +17.59, zp +117.34
+Simulating Estimationdataset1_fs250_nearest_ideal (target=-3.1416, method=2, stop=60)...
+Simulation finished in 2.2 s
+  (1275 stim triggers)
+[port_250n_ideal 3/8] phase m2 tgt -90 w 28: 1233 pulses, own-ref +16.31, zp +158.07
+Simulating Estimationdataset1_fs250_nearest_ideal (target=-2.3562, method=2, stop=60)...
+Simulation finished in 2.2 s
+  (1272 stim triggers)
+[port_250n_ideal 4/8] phase m2 tgt -45 w 28: 1227 pulses, own-ref +17.51, zp +147.32
+Simulating Estimationdataset1_fs250_nearest_ideal (target=-1.5708, method=2, stop=60)...
+Simulation finished in 2.3 s
+  (1276 stim triggers)
+[port_250n_ideal 5/8] phase m2 tgt 0 w 28: 1232 pulses, own-ref +11.52, zp +156.10
+Simulating Estimationdataset1_fs250_nearest_ideal (target=-0.7854, method=2, stop=60)...
+Simulation finished in 2.3 s
+  (1278 stim triggers)
+[port_250n_ideal 6/8] phase m2 tgt 45 w 28: 1234 pulses, own-ref +13.25, zp +133.18
+Simulating Estimationdataset1_fs250_nearest_ideal (target=0, method=2, stop=60)...
+Simulation finished in 2.3 s
+  (1270 stim triggers)
+[port_250n_ideal 7/8] phase m2 tgt 90 w 28: 1228 pulses, own-ref +21.95, zp +135.08
+Simulating Estimationdataset1_fs250_nearest_ideal (target=0.7854, method=2, stop=60)...
+Simulation finished in 2.4 s
+  (1265 stim triggers)
+[port_250n_ideal 8/8] phase m2 tgt 135 w 28: 1224 pulses, own-ref +24.46, zp +145.83
+
+##### port_250p
+Simulating Estimationdataset1_fs250_predict (target=1.5708, method=2, stop=60)...
+Simulation finished in 3.6 s
+  (1207 stim triggers)
+[port_250p 1/8] phase m2 tgt -180 w 28: 1166 pulses, own-ref -13.40, zp +107.60
+Simulating Estimationdataset1_fs250_predict (target=2.3562, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1248 stim triggers)
+[port_250p 2/8] phase m2 tgt -135 w 28: 1205 pulses, own-ref -11.23, zp +106.43
+Simulating Estimationdataset1_fs250_predict (target=-3.1416, method=2, stop=60)...
+Simulation finished in 3.3 s
+  (1240 stim triggers)
+[port_250p 3/8] phase m2 tgt -90 w 28: 1198 pulses, own-ref -12.71, zp +121.82
+Simulating Estimationdataset1_fs250_predict (target=-2.3562, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1230 stim triggers)
+[port_250p 4/8] phase m2 tgt -45 w 28: 1190 pulses, own-ref -11.15, zp +128.87
+Simulating Estimationdataset1_fs250_predict (target=-1.5708, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1212 stim triggers)
+[port_250p 5/8] phase m2 tgt 0 w 28: 1168 pulses, own-ref -11.74, zp +108.37
+Simulating Estimationdataset1_fs250_predict (target=-0.7854, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1219 stim triggers)
+[port_250p 6/8] phase m2 tgt 45 w 28: 1175 pulses, own-ref -12.38, zp +116.20
+Simulating Estimationdataset1_fs250_predict (target=0, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1226 stim triggers)
+[port_250p 7/8] phase m2 tgt 90 w 28: 1185 pulses, own-ref -14.64, zp +110.77
+Simulating Estimationdataset1_fs250_predict (target=0.7854, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1221 stim triggers)
+[port_250p 8/8] phase m2 tgt 135 w 28: 1182 pulses, own-ref -15.46, zp +112.50
+
+##### port_250p_noart
+Simulating Estimationdataset1_fs250_predict_noart (target=1.5708, method=2, stop=60)...
+Simulation finished in 2.6 s
+  (1237 stim triggers)
+[port_250p_noart 1/8] phase m2 tgt -180 w 12: 1194 pulses, own-ref -1.28, zp +114.12
+Simulating Estimationdataset1_fs250_predict_noart (target=2.3562, method=2, stop=60)...
+Simulation finished in 2.3 s
+  (1248 stim triggers)
+[port_250p_noart 2/8] phase m2 tgt -135 w 12: 1206 pulses, own-ref -2.77, zp +114.59
+Simulating Estimationdataset1_fs250_predict_noart (target=-3.1416, method=2, stop=60)...
+Simulation finished in 2.2 s
+  (1243 stim triggers)
+[port_250p_noart 3/8] phase m2 tgt -90 w 12: 1205 pulses, own-ref -2.85, zp +119.65
+Simulating Estimationdataset1_fs250_predict_noart (target=-2.3562, method=2, stop=60)...
+Simulation finished in 2.2 s
+  (1224 stim triggers)
+[port_250p_noart 4/8] phase m2 tgt -45 w 12: 1183 pulses, own-ref -2.47, zp +124.93
+Simulating Estimationdataset1_fs250_predict_noart (target=-1.5708, method=2, stop=60)...
+Simulation finished in 2.2 s
+  (1229 stim triggers)
+[port_250p_noart 5/8] phase m2 tgt 0 w 12: 1186 pulses, own-ref -0.97, zp +122.65
+Simulating Estimationdataset1_fs250_predict_noart (target=-0.7854, method=2, stop=60)...
+Simulation finished in 2.2 s
+  (1237 stim triggers)
+[port_250p_noart 6/8] phase m2 tgt 45 w 12: 1194 pulses, own-ref +0.21, zp +118.77
+Simulating Estimationdataset1_fs250_predict_noart (target=0, method=2, stop=60)...
+Simulation finished in 2.3 s
+  (1235 stim triggers)
+[port_250p_noart 7/8] phase m2 tgt 90 w 12: 1193 pulses, own-ref -2.04, zp +123.12
+Simulating Estimationdataset1_fs250_predict_noart (target=0.7854, method=2, stop=60)...
+Simulation finished in 2.2 s
+  (1230 stim triggers)
+[port_250p_noart 8/8] phase m2 tgt 135 w 12: 1192 pulses, own-ref -2.16, zp +126.21
+
+##### port_250orig
+Simulating Estimationdataset1_fs250 (target=1.5708, method=2, stop=60)...
+Simulation finished in 2.8 s
+  (87 stim triggers)
+[port_250orig 1/8] phase m2 tgt -180 w 28: 81 pulses, own-ref +32.49, zp +121.47
+Simulating Estimationdataset1_fs250 (target=2.3562, method=2, stop=60)...
+Simulation finished in 2.5 s
+  (117 stim triggers)
+[port_250orig 2/8] phase m2 tgt -135 w 28: 114 pulses, own-ref +30.15, zp +176.61
+Simulating Estimationdataset1_fs250 (target=-3.1416, method=2, stop=60)...
+Simulation finished in 2.5 s
+  (54 stim triggers)
+[port_250orig 3/8] phase m2 tgt -90 w 28: 51 pulses, own-ref +28.44, zp +165.68
+Simulating Estimationdataset1_fs250 (target=-2.3562, method=2, stop=60)...
+Simulation finished in 2.4 s
+  (95 stim triggers)
+[port_250orig 4/8] phase m2 tgt -45 w 28: 92 pulses, own-ref +32.67, zp +138.12
+Simulating Estimationdataset1_fs250 (target=-1.5708, method=2, stop=60)...
+Simulation finished in 2.5 s
+  (98 stim triggers)
+[port_250orig 5/8] phase m2 tgt 0 w 28: 94 pulses, own-ref +32.44, zp +158.33
+Simulating Estimationdataset1_fs250 (target=-0.7854, method=2, stop=60)...
+Simulation finished in 2.4 s
+  (93 stim triggers)
+[port_250orig 6/8] phase m2 tgt 45 w 28: 92 pulses, own-ref +33.18, zp +165.86
+Simulating Estimationdataset1_fs250 (target=0, method=2, stop=60)...
+Simulation finished in 2.5 s
+  (97 stim triggers)
+[port_250orig 7/8] phase m2 tgt 90 w 28: 94 pulses, own-ref +29.27, zp +133.18
+Simulating Estimationdataset1_fs250 (target=0.7854, method=2, stop=60)...
+Simulation finished in 2.5 s
+  (91 stim triggers)
+[port_250orig 8/8] phase m2 tgt 135 w 28: 87 pulses, own-ref +31.66, zp +126.51
+WORKER B DONE

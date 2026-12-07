@@ -1,0 +1,127 @@
+{
+ "forms_reproduce_loop": {
+  "nro_250_max_rel_diff": 1.1855421284472963e-15,
+  "nro_4096_max_rel_diff": 5.353689002669817e-15,
+  "lo4_250_max_rel_diff": 0.0,
+  "lo4_4096_max_rel_diff": 0.0
+ },
+ "k1_minus_step5_max_abs": {
+  "sync250|none|all_acc45": 7.105427357601002e-15,
+  "sync250|none|pulses_per_s": 3.552713678800501e-15,
+  "sync250|none|offset_first_half": 3.552713678800501e-15,
+  "sync250|none|burst_coverage": 1.1102230246251565e-16,
+  "sync250|none|all_sd": 0.0,
+  "sync250|fixed/nro|all_acc45": 0.0,
+  "sync250|fixed/nro|pulses_per_s": 1.7763568394002505e-15,
+  "sync250|fixed/nro|offset_first_half": 7.105427357601002e-15,
+  "sync250|fixed/nro|burst_coverage": 1.1102230246251565e-16,
+  "sync250|fixed/nro|all_sd": 7.105427357601002e-15,
+  "ref4096|none|all_acc45": 7.105427357601002e-15,
+  "ref4096|none|pulses_per_s": 3.552713678800501e-15,
+  "ref4096|none|offset_first_half": 7.105427357601002e-15,
+  "ref4096|none|burst_coverage": 1.1102230246251565e-16,
+  "ref4096|none|all_sd": 7.105427357601002e-15
+ },
+ "cohort_n_per_config": [
+  34
+ ],
+ "cohort_items_are_step3_hemis": true,
+ "pilots_in_cohort": false,
+ "n_costed_rows": {
+  "next step 5": 3700,
+  "next step 3": 1020,
+  "next step 2": 627,
+  "next step 6 (k runs)": 333,
+  "next step 1": 201,
+  "review step 5 / E2_artifact": 54,
+  "review step 5 / E5d_patient2_window": 24,
+  "review step 5 / E2b_window": 18,
+  "review step 5 / E4_highbeta": 18,
+  "review step 5 / E5_patient2": 18,
+  "review step 5 / E1_scheduling": 16,
+  "review step 5 / E1b_lo4_centre": 12,
+  "review step 5 / E3_gating": 12,
+  "review step 5 / E5c_patient2_4096fe": 8,
+  "review step 5 / E5b_patient2_pilotband": 6,
+  "review step 5 / E0_protocol": 5
+ },
+ "power_linear_in_pps": "mean power over hemispheres = power at the mean pulse rate (power is affine in pulses/s per configuration)",
+ "review_quotes": {
+  "k3_acc": [
+   {
+    "fe": "model",
+    "trigger": "predict",
+    "all_acc45": 63.87,
+    "pulses_per_s": 6.67
+   },
+   {
+    "fe": "percept",
+    "trigger": "predict",
+    "all_acc45": 62.19,
+    "pulses_per_s": 6.74
+   },
+   {
+    "fe": "percept_hp",
+    "trigger": "predict",
+    "all_acc45": 41.2,
+    "pulses_per_s": 6.63
+   },
+   {
+    "fe": "model",
+    "trigger": "scheduled",
+    "all_acc45": 62.79,
+    "pulses_per_s": 6.49
+   },
+   {
+    "fe": "percept",
+    "trigger": "scheduled",
+    "all_acc45": 63.28,
+    "pulses_per_s": 6.53
+   },
+   {
+    "fe": "percept_hp",
+    "trigger": "scheduled",
+    "all_acc45": 42.71,
+    "pulses_per_s": 6.45
+   }
+  ],
+  "causal_gate": [
+   {
+    "label": "ref4096",
+    "art": "off",
+    "all_acc45": 95.37,
+    "pulses_per_s": 2.88
+   },
+   {
+    "label": "ref4096",
+    "art": "cont",
+    "all_acc45": 95.22,
+    "pulses_per_s": 2.89
+   },
+   {
+    "label": "sync250",
+    "art": "off",
+    "all_acc45": 92.26,
+    "pulses_per_s": 2.78
+   },
+   {
+    "label": "sync250",
+    "art": "cont",
+    "all_acc45": 89.97,
+    "pulses_per_s": 2.79
+   },
+   {
+    "label": "async250",
+    "art": "off",
+    "all_acc45": 92.47,
+    "pulses_per_s": 2.86
+   },
+   {
+    "label": "async250",
+    "art": "cont",
+    "all_acc45": 90.67,
+    "pulses_per_s": 2.91
+   }
+  ]
+ }
+}

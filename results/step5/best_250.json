@@ -1,0 +1,17 @@
+{
+ "criterion": "lowest first-half circular SD (pass A, 2-31 s), k = 1, within each timing class; no second-half data used",
+ "sync": {
+  "trigger": "predict",
+  "fe": "percept",
+  "offset": "flag",
+  "k": 1,
+  "width_ms": 16.0
+ },
+ "async": {
+  "trigger": "scheduled",
+  "fe": "percept",
+  "offset": "flag",
+  "k": 1,
+  "width_ms": 16.0
+ }
+}

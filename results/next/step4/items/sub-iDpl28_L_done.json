@@ -1,0 +1,16 @@
+{
+ "item": "sub-iDpl28_L",
+ "fc": 21.5,
+ "c": 0.9555555555555556,
+ "fpk": 21.5,
+ "hb": 2.5,
+ "hb_dev": 2.5,
+ "kalman_transparent_max_diff": {
+  "ref4096|off": 1.333155807969888e-12,
+  "ref4096|cont": null,
+  "sync250|off": 3.019806626980426e-14,
+  "sync250|cont": null
+ },
+ "budget_rows_equal_step3_max_diff": 0.0,
+ "minutes": 1.7104605277379354
+}

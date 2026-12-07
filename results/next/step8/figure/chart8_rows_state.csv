@@ -1,0 +1,16 @@
+slug,chain,name,ws,mean,mx,nhalf
+sync250-s8,sync250,"250 Hz, low-order bandpass",8,0.0,0.0,0
+sync250-s10,sync250,"250 Hz, low-order bandpass",10,0.0,0.0,0
+sync250-s12,sync250,"250 Hz, low-order bandpass",12,0.0,0.0,0
+sync250-s14,sync250,"250 Hz, low-order bandpass",14,0.0,0.0,0
+sync250-s16,sync250,"250 Hz, low-order bandpass",16,0.0,0.0,0
+ref4096-s8,ref4096,"4096 Hz, low-order bandpass",8,100.0,100.0,34
+ref4096-s10,ref4096,"4096 Hz, low-order bandpass",10,100.0,100.0,34
+ref4096-s12,ref4096,"4096 Hz, low-order bandpass",12,83.07506961815066,100.0,28
+ref4096-s14,ref4096,"4096 Hz, low-order bandpass",14,5.85657356033547,100.0,1
+ref4096-s16,ref4096,"4096 Hz, low-order bandpass",16,0.0,0.0,0
+elliot4096-s8,elliot4096,"4096 Hz, Elliot’s 10th-order bandpass",8,100.0,100.0,34
+elliot4096-s10,elliot4096,"4096 Hz, Elliot’s 10th-order bandpass",10,100.0,100.0,34
+elliot4096-s12,elliot4096,"4096 Hz, Elliot’s 10th-order bandpass",12,100.0,100.0,34
+elliot4096-s14,elliot4096,"4096 Hz, Elliot’s 10th-order bandpass",14,84.62444148775488,100.0,28
+elliot4096-s16,elliot4096,"4096 Hz, Elliot’s 10th-order bandpass",16,13.27426366371719,100.0,4

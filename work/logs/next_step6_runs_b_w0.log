@@ -1,0 +1,41 @@
+sub-oLNpHd_R sync250 k1: none 43.4% 27.2/s cov 100%, fixed/nro 63.0% 8.2/s cov 94%
+sub-oLNpHd_R sync250 k2: none 47.0% 13.6/s cov 100%, fixed/nro 66.0% 4.0/s cov 90%
+sub-oLNpHd_R sync250 k3: none 49.9% 9.1/s cov 99%, fixed/nro 68.0% 2.6/s cov 85%
+sub-oLNpHd_R ref4096 k1: none 44.4% 29.4/s cov 100%
+sub-oLNpHd_R ref4096 k2: none 47.8% 14.7/s cov 100%
+sub-oLNpHd_R ref4096 k3: none 50.6% 9.8/s cov 100%
+sub-oLNpHd_R k=1 minus step 5 {'sync250|none': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'sync250|fixed/nro': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'ref4096|none': {'all_acc45': -7.105427357601002e-15, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}}
+sub-oLNpHd_R done in 0.6 min
+sub-PuPVlx_R sync250 k1: none 45.6% 17.8/s cov 100%, fixed/nro 64.9% 4.0/s cov 82%
+sub-PuPVlx_R sync250 k2: none 49.2% 8.8/s cov 98%, fixed/nro 69.4% 1.8/s cov 64%
+sub-PuPVlx_R sync250 k3: none 51.6% 5.9/s cov 90%, fixed/nro 71.2% 1.2/s cov 50%
+sub-PuPVlx_R ref4096 k1: none 44.7% 20.2/s cov 100%
+sub-PuPVlx_R ref4096 k2: none 47.7% 10.1/s cov 99%
+sub-PuPVlx_R ref4096 k3: none 50.7% 6.8/s cov 94%
+sub-PuPVlx_R k=1 minus step 5 {'sync250|none': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': -3.552713678800501e-15, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'sync250|fixed/nro': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'ref4096|none': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}}
+sub-PuPVlx_R done in 0.5 min
+sub-QZTsn6_R sync250 k1: none 44.3% 25.3/s cov 100%, fixed/nro 68.4% 3.6/s cov 82%
+sub-QZTsn6_R sync250 k2: none 48.1% 12.6/s cov 100%, fixed/nro 72.8% 1.6/s cov 65%
+sub-QZTsn6_R sync250 k3: none 50.4% 8.4/s cov 96%, fixed/nro 74.8% 1.0/s cov 55%
+sub-QZTsn6_R ref4096 k1: none 42.7% 27.6/s cov 100%
+sub-QZTsn6_R ref4096 k2: none 47.9% 13.7/s cov 100%
+sub-QZTsn6_R ref4096 k3: none 50.4% 9.2/s cov 100%
+sub-QZTsn6_R k=1 minus step 5 {'sync250|none': {'all_acc45': 0.0, 'pulses_per_s': -3.552713678800501e-15, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'sync250|fixed/nro': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': -3.552713678800501e-15, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'ref4096|none': {'all_acc45': 0.0, 'pulses_per_s': -3.552713678800501e-15, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}}
+sub-QZTsn6_R done in 0.5 min
+sub-VopvKx_R sync250 k1: none 47.3% 22.3/s cov 100%, fixed/nro 66.0% 6.2/s cov 89%
+sub-VopvKx_R sync250 k2: none 50.1% 11.2/s cov 99%, fixed/nro 69.0% 2.9/s cov 78%
+sub-VopvKx_R sync250 k3: none 52.4% 7.4/s cov 95%, fixed/nro 72.1% 1.9/s cov 66%
+sub-VopvKx_R ref4096 k1: none 46.2% 24.2/s cov 100%
+sub-VopvKx_R ref4096 k2: none 50.5% 12.1/s cov 100%
+sub-VopvKx_R ref4096 k3: none 52.3% 8.1/s cov 98%
+sub-VopvKx_R k=1 minus step 5 {'sync250|none': {'all_acc45': -7.105427357601002e-15, 'pulses_per_s': -3.552713678800501e-15, 'offset_first_half': 3.552713678800501e-15, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'sync250|fixed/nro': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 3.552713678800501e-15, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'ref4096|none': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}}
+sub-VopvKx_R done in 0.5 min
+sub-VopvKx_L sync250 k1: none 47.9% 24.4/s cov 100%, fixed/nro 67.0% 6.7/s cov 91%
+sub-VopvKx_L sync250 k2: none 51.8% 12.2/s cov 100%, fixed/nro 70.0% 3.2/s cov 80%
+sub-VopvKx_L sync250 k3: none 54.9% 8.1/s cov 97%, fixed/nro 73.7% 2.0/s cov 67%
+sub-VopvKx_L ref4096 k1: none 47.3% 26.4/s cov 100%
+sub-VopvKx_L ref4096 k2: none 52.4% 13.2/s cov 100%
+sub-VopvKx_L ref4096 k3: none 54.2% 8.8/s cov 99%
+sub-VopvKx_L k=1 minus step 5 {'sync250|none': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'sync250|fixed/nro': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'ref4096|none': {'all_acc45': 0.0, 'pulses_per_s': 3.552713678800501e-15, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}}
+sub-VopvKx_L done in 0.5 min
+worker done

@@ -1,0 +1,17 @@
+sub-FYbcap_R sync250 k1: none 47.3% 22.7/s cov 100%, fixed/nro 65.3% 8.2/s cov 89%
+sub-FYbcap_R sync250 k2: none 50.8% 11.4/s cov 100%, fixed/nro 67.9% 4.0/s cov 80%
+sub-FYbcap_R sync250 k3: none 53.1% 7.6/s cov 96%, fixed/nro 69.2% 2.6/s cov 71%
+sub-FYbcap_R ref4096 k1: none 48.0% 24.4/s cov 100%
+sub-FYbcap_R ref4096 k2: none 50.5% 12.2/s cov 100%
+sub-FYbcap_R ref4096 k3: none 53.1% 8.2/s cov 99%
+sub-FYbcap_R k=1 minus step 5 {'sync250|none': {'all_acc45': -7.105427357601002e-15, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'sync250|fixed/nro': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'ref4096|none': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}}
+sub-FYbcap_R done in 0.5 min
+sub-oLNpHd_L sync250 k1: none 44.8% 27.5/s cov 100%, fixed/nro 68.2% 6.2/s cov 92%
+sub-oLNpHd_L sync250 k2: none 50.0% 13.7/s cov 100%, fixed/nro 72.2% 3.0/s cov 83%
+sub-oLNpHd_L sync250 k3: none 52.6% 9.1/s cov 98%, fixed/nro 73.4% 1.9/s cov 74%
+sub-oLNpHd_L ref4096 k1: none 43.5% 29.9/s cov 100%
+sub-oLNpHd_L ref4096 k2: none 49.2% 14.9/s cov 100%
+sub-oLNpHd_L ref4096 k3: none 52.0% 9.9/s cov 100%
+sub-oLNpHd_L k=1 minus step 5 {'sync250|none': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': -3.552713678800501e-15, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'sync250|fixed/nro': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'ref4096|none': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}}
+sub-oLNpHd_L done in 0.6 min
+worker done

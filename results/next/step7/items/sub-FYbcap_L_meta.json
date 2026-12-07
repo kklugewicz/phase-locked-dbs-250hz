@@ -1,0 +1,41 @@
+{
+ "id": "sub-FYbcap_L",
+ "kind": "hemi",
+ "fc": 26.0,
+ "handling": "S8P",
+ "seed0": 1071000,
+ "thr": {
+  "nro": 4.434696140071955,
+  "zc": 4.848889504262985,
+  "sogi": 5.444771342444762,
+  "ot": 5.852757821374114,
+  "echt": 5.464742130315479
+ },
+ "check": {
+  "nro|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  },
+  "nro|own75": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 3.552713678800501e-15,
+   "burst_coverage": -1.1102230246251565e-16,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  }
+ },
+ "sense_open_2nd": {
+  "nro": 0.3880942760942761,
+  "zc": 0.3974141414141414,
+  "sogi": 0.35854545454545456,
+  "ot": 0.3543973063973064,
+  "echt": 0.3830841750841751
+ },
+ "n_blocks": 38,
+ "minutes": 0.5655087947845459
+}

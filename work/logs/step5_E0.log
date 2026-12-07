@@ -1,0 +1,6 @@
+[E0_protocol 1] dataset1 fs 250 bp cheby10 trig nearest fe model art off off flag k 1 gate None w 12: b1 +156.7, test -3.2/103.8 w45 34.7% | oracle 35.3% | 21.2/s (3 s)
+[E0_protocol 2] dataset1 fs 250 bp cheby10 trig nearest fe model art model off flag k 1 gate None w 28: b1 +147.8, test +1.4/113.0 w45 32.3% | oracle 35.3% | 21.0/s (3 s)
+[E0_protocol 3] dataset1 fs 250 bp cheby10 trig predict fe model art off off flag k 1 gate None w 12: b1 +123.8, test -4.2/103.6 w45 34.6% | oracle 35.4% | 20.6/s (3 s)
+[E0_protocol 4] dataset1 fs 250 bp cheby10 trig predict fe model art model off flag k 1 gate None w 28: b1 +116.7, test -9.2/113.6 w45 31.2% | oracle 35.6% | 20.3/s (3 s)
+[E0_protocol 5] dataset1 fs 4096 bp cheby10 trig nearest fe none art off off flag k 1 gate None w 12: b1 +97.8, test -6.1/102.9 w45 35.0% | oracle 37.0% | 21.5/s (44 s)
+E0_protocol done in 57 s

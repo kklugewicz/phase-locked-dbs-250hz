@@ -1,0 +1,15 @@
+{
+ "item": "scaled30_1c",
+ "fc": 30.0,
+ "c": 1.3333333333333333,
+ "fpk": 30.0,
+ "hb": 3.333333333333333,
+ "hb_dev": 3.333333333333333,
+ "kalman_transparent_max_diff": {
+  "ref4096|off": 0.0,
+  "ref4096|cont": null,
+  "sync250|off": 1.0658141036401503e-14,
+  "sync250|cont": null
+ },
+ "minutes": 0.6262424349784851
+}

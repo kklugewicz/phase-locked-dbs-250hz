@@ -1,0 +1,7 @@
+[E5b_patient2_pilotband 1] ref4096 patient2_16 fs 4096 bp lo4 trig nearest fe none art off off flag k 1 gate None w 12: b1 -5.5, test +3.3/86.3 w45 43.4% | oracle 55.5% | 16.3/s (108 s)
+[E5b_patient2_pilotband 2] ref4096 patient2_16 fs 4096 bp lo4 trig nearest fe none art cont off flag k 1 gate None w 12: b1 -4.2, test +5.6/85.1 w45 44.1% | oracle 56.4% | 16.3/s (119 s)
+[E5b_patient2_pilotband 3] sync250 patient2_16 fs 250 bp lo4 trig predict fe percept art off off flag k 1 gate None w 12: b1 +9.5, test +2.1/63.7 w45 59.2% | oracle 73.1% | 13.4/s (8 s)
+[E5b_patient2_pilotband 4] sync250 patient2_16 fs 250 bp lo4 trig predict fe percept art cont off flag k 1 gate None w 12.0: b1 +6.5, test +4.5/65.6 w45 57.4% | oracle 70.8% | 13.3/s (8 s)
+[E5b_patient2_pilotband 5] async250 patient2_16 fs 250 bp lo4 trig scheduled fe percept art off off flag k 1 gate None w 12: b1 +7.9, test +2.6/64.0 w45 59.0% | oracle 72.6% | 12.8/s (8 s)
+[E5b_patient2_pilotband 6] async250 patient2_16 fs 250 bp lo4 trig scheduled fe percept art cont off flag k 1 gate None w 28.0: b1 +4.8, test +2.9/95.3 w45 39.0% | oracle 47.0% | 13.5/s (7 s)
+E5b_patient2_pilotband done in 258 s

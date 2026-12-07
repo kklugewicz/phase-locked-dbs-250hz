@@ -1,0 +1,41 @@
+{
+ "id": "sub-VopvKx_L",
+ "kind": "hemi",
+ "fc": 26.5,
+ "handling": "S8P",
+ "seed0": 1231000,
+ "thr": {
+  "nro": 4.829544324739312,
+  "zc": 5.509728361776148,
+  "sogi": 6.08699000877754,
+  "ot": 6.549110337101303,
+  "echt": 6.413566002018137
+ },
+ "check": {
+  "nro|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  },
+  "nro|own75": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 5.551115123125783e-17,
+   "all_sd": 0.0
+  }
+ },
+ "sense_open_2nd": {
+  "nro": 0.23832996632996634,
+  "zc": 0.22946801346801346,
+  "sogi": 0.24269360269360268,
+  "ot": 0.24417508417508418,
+  "echt": 0.22847138047138046
+ },
+ "n_blocks": 38,
+ "minutes": 0.4460323333740234
+}

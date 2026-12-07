@@ -1,0 +1,36 @@
+patient2 sync250 fixed/nro: Q25 54.7% 17.2/s cov 99%, Q50 59.8% 13.6/s cov 98%, Q65 63.1% 11.0/s cov 93%, Q75 65.9% 9.5/s cov 90%, Q85 70.0% 7.3/s cov 84%, Q90 72.4% 5.7/s cov 75%, Q95 76.4% 3.1/s cov 51%
+patient2 sync250 run10/nro: Q25 57.2% 14.9/s cov 97%, Q50 62.4% 10.3/s cov 90%, Q65 65.2% 7.5/s cov 83%, Q75 68.7% 5.6/s cov 71%, Q85 72.9% 3.5/s cov 59%, Q90 74.3% 2.5/s cov 47%, Q95 76.7% 1.4/s cov 34%
+patient2 sync250 run30/nro: Q25 57.3% 15.1/s cov 97%, Q50 64.1% 10.2/s cov 92%, Q65 68.8% 7.2/s cov 80%, Q75 72.3% 5.3/s cov 68%, Q85 78.8% 3.1/s cov 51%, Q90 80.3% 1.8/s cov 36%, Q95 84.3% 0.8/s cov 16%
+patient2 sync250 hyst/nro: Q25 51.4% 18.9/s cov 100%, Q50 57.4% 15.1/s cov 99%, Q65 59.6% 12.5/s cov 95%, Q75 62.2% 10.8/s cov 92%, Q85 66.2% 8.8/s cov 84%, Q90 68.2% 7.4/s cov 77%, Q95 67.4% 4.9/s cov 55%
+patient2 sync250 minlen/nro: Q25 56.2% 11.2/s cov 86%, Q50 61.7% 7.0/s cov 73%, Q65 64.8% 5.0/s cov 58%, Q75 67.7% 3.7/s cov 49%, Q85 69.0% 2.4/s cov 34%, Q90 69.6% 1.5/s cov 26%, Q95 69.1% 0.5/s cov 11%
+patient2 sync250 rise/nro: Q25 67.4% 8.6/s cov 96%, Q50 73.2% 7.1/s cov 94%, Q65 76.3% 5.8/s cov 92%, Q75 78.2% 5.0/s cov 88%, Q85 82.7% 4.1/s cov 82%, Q90 83.2% 3.3/s cov 74%, Q95 82.6% 1.9/s cov 49%
+patient2 sync250 fixed/hil: Q25 53.1% 17.3/s cov 99%, Q50 54.3% 13.5/s cov 94%, Q65 56.7% 10.9/s cov 89%, Q75 57.9% 9.6/s cov 85%, Q85 60.1% 7.2/s cov 73%, Q90 61.6% 5.6/s cov 61%, Q95 63.7% 3.0/s cov 43%
+patient2 sync250 fixed/rlp: Q25 52.2% 17.7/s cov 99%, Q50 55.5% 14.1/s cov 94%, Q65 57.5% 11.4/s cov 90%, Q75 59.2% 9.9/s cov 86%, Q85 60.9% 7.8/s cov 73%, Q90 62.5% 6.1/s cov 61%, Q95 65.2% 3.2/s cov 40%
+patient2 sync250 fixed/snr: Q25 53.4% 15.8/s cov 96%, Q50 56.9% 10.9/s cov 85%, Q65 58.7% 8.2/s cov 75%, Q75 59.9% 5.8/s cov 64%, Q85 61.9% 3.5/s cov 46%, Q90 66.0% 2.0/s cov 33%, Q95 61.7% 0.6/s cov 12%
+patient2 sync250 oracle: Q25 56.1% 15.8/s cov 100%, Q50 60.8% 12.3/s cov 100%, Q65 63.7% 10.3/s cov 100%, Q75 65.0% 9.0/s cov 100%, Q85 68.9% 6.9/s cov 91%, Q90 72.8% 5.2/s cov 69%, Q95 77.4% 3.0/s cov 38%
+patient2 sync250 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': 0.0, 'fixed75_minus_step3_causal_b1': 0.0, 'none_minus_step3_none_acc': nan, 'none_minus_step3_none_pps': nan}
+patient2 ref4096 fixed/nro: Q25 53.4% 18.6/s cov 100%, Q50 59.0% 14.4/s cov 98%, Q65 62.9% 11.8/s cov 95%, Q75 65.9% 10.0/s cov 92%, Q85 71.1% 7.8/s cov 87%, Q90 73.4% 6.1/s cov 78%, Q95 76.8% 3.4/s cov 53%
+patient2 ref4096 run30/nro: Q25 56.2% 16.1/s cov 98%, Q50 63.5% 10.9/s cov 93%, Q65 69.2% 7.6/s cov 82%, Q75 72.7% 5.6/s cov 70%, Q85 78.7% 3.2/s cov 52%, Q90 82.0% 1.9/s cov 37%, Q95 86.9% 0.8/s cov 16%
+patient2 ref4096 hyst/nro: Q25 50.0% 20.5/s cov 100%, Q50 55.7% 16.2/s cov 99%, Q65 59.6% 13.4/s cov 97%, Q75 61.5% 11.5/s cov 93%, Q85 66.4% 9.2/s cov 88%, Q90 66.7% 7.9/s cov 80%, Q95 69.3% 5.1/s cov 58%
+patient2 ref4096 oracle: Q25 53.1% 17.4/s cov 100%, Q50 56.9% 13.5/s cov 100%, Q65 60.0% 11.4/s cov 100%, Q75 62.2% 9.8/s cov 100%, Q85 65.0% 7.6/s cov 92%, Q90 69.1% 5.7/s cov 70%, Q95 76.1% 3.3/s cov 38%
+patient2 ref4096 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': 0.0, 'fixed75_minus_step3_causal_b1': 0.0, 'none_minus_step3_none_acc': nan, 'none_minus_step3_none_pps': nan}
+patient2 done in 3.3 min
+sub-6m9kB5_R sync250 fixed/nro: Q25 48.0% 23.3/s cov 100%, Q50 51.7% 19.4/s cov 100%, Q65 54.3% 16.5/s cov 98%, Q75 57.3% 13.3/s cov 95%, Q85 63.5% 9.3/s cov 82%, Q90 67.8% 6.4/s cov 69%, Q95 75.7% 3.1/s cov 44%
+sub-6m9kB5_R sync250 run10/nro: Q25 51.8% 19.0/s cov 99%, Q50 58.0% 12.9/s cov 92%, Q65 61.2% 9.1/s cov 83%, Q75 67.0% 6.7/s cov 72%, Q85 69.4% 4.3/s cov 58%, Q90 72.5% 3.0/s cov 43%, Q95 77.5% 1.7/s cov 29%
+sub-6m9kB5_R sync250 run30/nro: Q25 52.5% 18.7/s cov 99%, Q50 58.5% 12.5/s cov 91%, Q65 63.7% 9.0/s cov 83%, Q75 69.3% 6.3/s cov 69%, Q85 73.3% 3.6/s cov 45%, Q90 76.8% 2.3/s cov 34%, Q95 84.1% 1.1/s cov 22%
+sub-6m9kB5_R sync250 hyst/nro: Q25 45.5% 24.4/s cov 100%, Q50 49.0% 21.3/s cov 100%, Q65 52.6% 18.4/s cov 99%, Q75 53.8% 15.7/s cov 95%, Q85 57.6% 11.9/s cov 87%, Q90 60.1% 9.1/s cov 74%, Q95 62.7% 5.8/s cov 52%
+sub-6m9kB5_R sync250 minlen/nro: Q25 50.1% 17.1/s cov 91%, Q50 53.7% 11.7/s cov 79%, Q65 55.7% 8.2/s cov 70%, Q75 59.9% 5.8/s cov 58%, Q85 62.5% 3.1/s cov 39%, Q90 61.6% 1.7/s cov 23%, Q95 67.5% 0.5/s cov 10%
+sub-6m9kB5_R sync250 rise/nro: Q25 61.1% 11.6/s cov 98%, Q50 64.0% 9.9/s cov 98%, Q65 67.6% 8.6/s cov 97%, Q75 70.5% 7.2/s cov 93%, Q85 75.4% 5.1/s cov 81%, Q90 77.2% 3.8/s cov 68%, Q95 79.1% 2.0/s cov 42%
+sub-6m9kB5_R sync250 fixed/hil: Q25 46.6% 23.2/s cov 99%, Q50 49.0% 19.8/s cov 98%, Q65 49.9% 16.5/s cov 92%, Q75 52.5% 13.3/s cov 87%, Q85 55.7% 9.2/s cov 73%, Q90 58.4% 6.4/s cov 59%, Q95 59.1% 3.2/s cov 38%
+sub-6m9kB5_R sync250 fixed/rlp: Q25 46.5% 23.9/s cov 100%, Q50 49.0% 20.8/s cov 98%, Q65 50.3% 17.6/s cov 94%, Q75 52.8% 14.3/s cov 89%, Q85 55.3% 9.6/s cov 71%, Q90 58.3% 6.7/s cov 57%, Q95 62.2% 3.1/s cov 35%
+sub-6m9kB5_R sync250 fixed/snr: Q25 47.2% 23.2/s cov 99%, Q50 49.1% 19.4/s cov 95%, Q65 51.7% 15.7/s cov 90%, Q75 53.7% 11.6/s cov 82%, Q85 58.0% 7.3/s cov 60%, Q90 63.0% 4.4/s cov 42%, Q95 65.5% 2.2/s cov 22%
+sub-6m9kB5_R sync250 oracle: Q25 49.7% 21.3/s cov 100%, Q50 52.6% 17.3/s cov 100%, Q65 55.2% 14.5/s cov 100%, Q75 58.7% 12.2/s cov 100%, Q85 63.2% 8.2/s cov 79%, Q90 67.3% 5.7/s cov 56%, Q95 71.6% 2.7/s cov 26%
+sub-6m9kB5_R sync250 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': -1.7763568394002505e-15, 'fixed75_minus_step3_causal_b1': 0.0, 'none_minus_step3_none_acc': 0.0, 'none_minus_step3_none_pps': 0.0}
+Traceback (most recent call last):
+  File "C:\Users\kylek\Documents\DSP Project\work\next_step5.py", line 275, in <module>
+    run_item(it)
+    ~~~~~~~~^^^^
+  File "C:\Users\kylek\Documents\DSP Project\work\next_step5.py", line 215, in run_item
+    assert thr['nro'][75] == ref['causal_thr_sense'], (thr['nro'][75], ref['causal_thr_sense'])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (3.7608484018318835, 3.760848401831884)

@@ -1,0 +1,16 @@
+{
+ "item": "sub-FYbcap_L",
+ "fc": 26.0,
+ "c": 1.1555555555555554,
+ "fpk": 26.0,
+ "hb": 2.5,
+ "hb_dev": 2.5,
+ "kalman_transparent_max_diff": {
+  "ref4096|off": 3.469446951953614e-18,
+  "ref4096|cont": null,
+  "sync250|off": 2.353672812205332e-14,
+  "sync250|cont": null
+ },
+ "budget_rows_equal_step3_max_diff": 0.0,
+ "minutes": 1.8185866792996725
+}

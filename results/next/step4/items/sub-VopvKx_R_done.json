@@ -1,0 +1,16 @@
+{
+ "item": "sub-VopvKx_R",
+ "fc": 24.0,
+ "c": 1.0666666666666667,
+ "fpk": 24.0,
+ "hb": 2.5,
+ "hb_dev": 2.5,
+ "kalman_transparent_max_diff": {
+  "ref4096|off": 6.776263578034403e-21,
+  "ref4096|cont": null,
+  "sync250|off": 2.3092638912203256e-14,
+  "sync250|cont": null
+ },
+ "budget_rows_equal_step3_max_diff": 0.0,
+ "minutes": 1.6927869002024332
+}

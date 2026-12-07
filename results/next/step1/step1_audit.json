@@ -1,0 +1,344 @@
+{
+ "repro": [
+  {
+   "what": "dataset1/sync/k1 F12 = E2 row 14",
+   "max_abs_diff": 7.105427357601002e-15,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sync/k1 F16 = E2b row 1",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sync/k2 F12 = E2 row 16",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sync/k2 F16 = E2b row 3",
+   "max_abs_diff": 0.0,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sync/k3 F12 = E2 row 18",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sync/k3 F16 = E2b row 5",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/random/k1 F12 = E2 row 20",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/random/k1 F16 = E2b row 7",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/random/k2 F12 = E2 row 22",
+   "max_abs_diff": 1.5777218104420236e-30,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/random/k2 F16 = E2b row 9",
+   "max_abs_diff": 7.105427357601002e-15,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/random/k3 F12 = E2 row 24",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/random/k3 F16 = E2b row 11",
+   "max_abs_diff": 7.105427357601002e-15,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sched/k1 F12 = E2 row 44",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sched/k1 F16 = E2b row 13",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sched/k2 F12 = E2 row 46",
+   "max_abs_diff": 7.105427357601002e-15,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sched/k2 F16 = E2b row 15",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sched/k3 F12 = E2 row 48",
+   "max_abs_diff": 7.105427357601002e-15,
+   "mismatches": []
+  },
+  {
+   "what": "dataset1/sched/k3 F16 = E2b row 17",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "patient2/sync/k1 F12 = E5d row 1",
+   "max_abs_diff": 7.105427357601002e-15,
+   "mismatches": []
+  },
+  {
+   "what": "patient2/sync/k1 F16 = E5d row 2",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "patient2/sync/k1 no-artifact = E5_patient2 row 5",
+   "max_abs_diff": 4.440892098500626e-16,
+   "mismatches": []
+  },
+  {
+   "what": "patient2/sched/k1 F12 = E5d row 5",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "patient2/sched/k1 F16 = E5d row 6",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "patient2/sched/k1 no-artifact = E5_patient2 row 9",
+   "max_abs_diff": 1.7763568394002505e-15,
+   "mismatches": []
+  },
+  {
+   "what": "patient2L/sync/k1 F12 = E5d row 9",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "patient2L/sync/k1 F16 = E5d row 10",
+   "max_abs_diff": 0.0,
+   "mismatches": []
+  },
+  {
+   "what": "patient2L/sync/k1 no-artifact = E5_patient2 row 15",
+   "max_abs_diff": 0.0,
+   "mismatches": []
+  },
+  {
+   "what": "patient2L/sched/k1 F12 = E5d row 13",
+   "max_abs_diff": 7.105427357601002e-15,
+   "mismatches": []
+  },
+  {
+   "what": "patient2L/sched/k1 F16 = E5d row 14",
+   "max_abs_diff": 0.0,
+   "mismatches": []
+  },
+  {
+   "what": "patient2L/sched/k1 no-artifact = E5_patient2 row 17",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "patient2_16/sync/k1 F12 = E5d row 17",
+   "max_abs_diff": 1.7763568394002505e-15,
+   "mismatches": []
+  },
+  {
+   "what": "patient2_16/sync/k1 F16 = E5d row 18",
+   "max_abs_diff": 1.7763568394002505e-15,
+   "mismatches": []
+  },
+  {
+   "what": "patient2_16/sync/k1 no-artifact = E5b_patient2_pilotband row 3",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  },
+  {
+   "what": "patient2_16/sched/k1 F12 = E5d row 21",
+   "max_abs_diff": 7.105427357601002e-15,
+   "mismatches": []
+  },
+  {
+   "what": "patient2_16/sched/k1 F16 = E5d row 22",
+   "max_abs_diff": 4.440892098500626e-16,
+   "mismatches": []
+  },
+  {
+   "what": "patient2_16/sched/k1 no-artifact = E5b_patient2_pilotband row 5",
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": []
+  }
+ ],
+ "sync_identity": [
+  {
+   "group": "dataset1/sync/k1",
+   "pair": "P12==F12",
+   "identical": true
+  },
+  {
+   "group": "dataset1/sync/k1",
+   "pair": "P16==F16",
+   "identical": true
+  },
+  {
+   "group": "dataset1/sync/k2",
+   "pair": "P12==F12",
+   "identical": true
+  },
+  {
+   "group": "dataset1/sync/k2",
+   "pair": "P16==F16",
+   "identical": true
+  },
+  {
+   "group": "dataset1/sync/k3",
+   "pair": "P12==F12",
+   "identical": true
+  },
+  {
+   "group": "dataset1/sync/k3",
+   "pair": "P16==F16",
+   "identical": true
+  },
+  {
+   "group": "patient2/sync/k1",
+   "pair": "P12==F12",
+   "identical": true
+  },
+  {
+   "group": "patient2/sync/k1",
+   "pair": "P16==F16",
+   "identical": true
+  },
+  {
+   "group": "patient2L/sync/k1",
+   "pair": "P12==F12",
+   "identical": true
+  },
+  {
+   "group": "patient2L/sync/k1",
+   "pair": "P16==F16",
+   "identical": true
+  },
+  {
+   "group": "patient2_16/sync/k1",
+   "pair": "P12==F12",
+   "identical": true
+  },
+  {
+   "group": "patient2_16/sync/k1",
+   "pair": "P16==F16",
+   "identical": true
+  }
+ ],
+ "blanking": {
+  "F12": {
+   "pulses": 1240,
+   "first_unbridged_ms_min": 8.00377409217981,
+   "first_unbridged_ms_max": 11.995713555988914,
+   "bridged_per_pulse": {
+    "2": 1240
+   },
+   "matches_definition": null
+  },
+  "P12": {
+   "pulses": 1195,
+   "first_unbridged_ms_min": 12.001118133503041,
+   "first_unbridged_ms_max": 15.996200078254333,
+   "bridged_per_pulse": {
+    "3": 1195
+   },
+   "matches_definition": true
+  }
+ },
+ "subtraction": {
+  "sub_matches_mean_template_max_abs_diff": 0.0,
+  "by_elapsed": {
+   "0-4 ms": {
+    "art_rms": 588.4920193201773,
+    "resid_rms": 42.22663128215221
+   },
+   "4-8 ms": {
+    "art_rms": 527.8709989497679,
+    "resid_rms": 51.16031462077723
+   },
+   "8-12 ms": {
+    "art_rms": 60.21825223423793,
+    "resid_rms": 18.491742239663786
+   },
+   "12-16 ms": {
+    "art_rms": 5.555094756816834,
+    "resid_rms": 3.2999422234907096
+   },
+   "16-20 ms": {
+    "art_rms": 0.5396414588577378,
+    "resid_rms": 0.41307578368273284
+   },
+   "20-24 ms": {
+    "art_rms": 0.052506382267870626,
+    "resid_rms": 0.04506246820114454
+   }
+  },
+  "beta_rms_first_half": 3.5549879042987342
+ },
+ "scenario_params": {
+  "dataset1": {
+   "fpk": [
+    22.5
+   ],
+   "fc_device": [
+    21.0
+   ],
+   "c": [
+    1.0
+   ]
+  },
+  "patient2": {
+   "fpk": [
+    22.0
+   ],
+   "fc_device": [
+    22.0
+   ],
+   "c": [
+    0.977777777778
+   ]
+  },
+  "patient2L": {
+   "fpk": [
+    15.5
+   ],
+   "fc_device": [
+    15.5
+   ],
+   "c": [
+    0.688888888889
+   ]
+  },
+  "patient2_16": {
+   "fpk": [
+    16.0
+   ],
+   "fc_device": [
+    16.0
+   ],
+   "c": [
+    0.711111111111
+   ]
+  }
+ },
+ "all_repro_ok": true,
+ "all_sync_identities": true
+}

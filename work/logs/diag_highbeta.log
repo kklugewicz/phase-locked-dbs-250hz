@@ -1,0 +1,6 @@
+sync250_noblank dataset1: fpk 22.5, width 4 ms, b1 +62.4, test -6.0/50.2 w45 66.9% | oracle 89.2% | 20.1/s (3 s)
+sync250_noblank scaled25: fpk 25.0, width 4 ms, b1 +28.0, test -3.3/57.9 w45 62.0% | oracle 91.0% | 22.9/s (3 s)
+sync250_noblank scaled30: fpk 29.0, width 4 ms, b1 +21.9, test -5.8/58.7 w45 61.7% | oracle 86.9% | 26.9/s (3 s)
+ref4096_noblank dataset1: fpk 22.5, width 0.3 ms, b1 +40.4, test -5.4/48.2 w45 69.2% | oracle 93.8% | 21.7/s (41 s)
+ref4096_noblank scaled30: fpk 29.0, width 0.3 ms, b1 -4.3, test -5.1/58.0 w45 62.3% | oracle 88.9% | 30.0/s (48 s)
+done

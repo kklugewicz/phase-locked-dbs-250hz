@@ -1,0 +1,84 @@
+{
+ "port_4096n_noart": [
+  {
+   "tgt_paper": -180.0,
+   "n_sim": 1296,
+   "n_rep": 1296,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 4.440892098500626e-16,
+   "median_phase_diff_rad": 0.0,
+   "seconds": 2.1
+  },
+  {
+   "tgt_paper": -135.0,
+   "n_sim": 1299,
+   "n_rep": 1299,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 4.440892098500626e-16,
+   "median_phase_diff_rad": 0.0,
+   "seconds": 2.0
+  },
+  {
+   "tgt_paper": -90.0,
+   "n_sim": 1302,
+   "n_rep": 1302,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 4.440892098500626e-16,
+   "median_phase_diff_rad": 0.0,
+   "seconds": 2.1
+  },
+  {
+   "tgt_paper": -45.0,
+   "n_sim": 1295,
+   "n_rep": 1295,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 4.440892098500626e-16,
+   "median_phase_diff_rad": 0.0,
+   "seconds": 2.1
+  },
+  {
+   "tgt_paper": 0.0,
+   "n_sim": 1299,
+   "n_rep": 1299,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 4.440892098500626e-16,
+   "median_phase_diff_rad": 0.0,
+   "seconds": 2.1
+  },
+  {
+   "tgt_paper": 45.0,
+   "n_sim": 1297,
+   "n_rep": 1297,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 4.440892098500626e-16,
+   "median_phase_diff_rad": 0.0,
+   "seconds": 2.1
+  },
+  {
+   "tgt_paper": 90.0,
+   "n_sim": 1302,
+   "n_rep": 1302,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 4.440892098500626e-16,
+   "median_phase_diff_rad": 0.0,
+   "seconds": 2.1
+  },
+  {
+   "tgt_paper": 135.0,
+   "n_sim": 1295,
+   "n_rep": 1295,
+   "identical_pulses": true,
+   "first_differing_pulse": null,
+   "max_phase_diff_rad": 4.440892098500626e-16,
+   "median_phase_diff_rad": 0.0,
+   "seconds": 2.1
+  }
+ ]
+}

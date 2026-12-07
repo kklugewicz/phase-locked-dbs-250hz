@@ -1,0 +1,16 @@
+{
+ "item": "sub-hnetKS_R",
+ "fc": 29.0,
+ "c": 1.288888888888889,
+ "fpk": 29.0,
+ "hb": 2.5,
+ "hb_dev": 2.5,
+ "kalman_transparent_max_diff": {
+  "ref4096|off": 2.710505431213761e-20,
+  "ref4096|cont": null,
+  "sync250|off": 1.865174681370263e-14,
+  "sync250|cont": null
+ },
+ "budget_rows_equal_step3_max_diff": 0.0,
+ "minutes": 1.3563893993695577
+}

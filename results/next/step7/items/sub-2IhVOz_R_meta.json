@@ -1,0 +1,41 @@
+{
+ "id": "sub-2IhVOz_R",
+ "kind": "hemi",
+ "fc": 27.5,
+ "handling": "S20P",
+ "seed0": 901000,
+ "thr": {
+  "nro": 4.752242028350185,
+  "zc": 5.143748852938856,
+  "sogi": 5.040832755340572,
+  "ot": 5.2970328352806995,
+  "echt": 5.708250633661919
+ },
+ "check": {
+  "nro|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  },
+  "nro|own75": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 1.1102230246251565e-16,
+   "open_frac": 5.551115123125783e-17,
+   "all_sd": 0.0
+  }
+ },
+ "sense_open_2nd": {
+  "nro": 0.2049387755102041,
+  "zc": 0.20706122448979591,
+  "sogi": 0.20955102040816326,
+  "ot": 0.21016326530612245,
+  "echt": 0.21044897959183673
+ },
+ "n_blocks": 25,
+ "minutes": 0.3602168361345927
+}

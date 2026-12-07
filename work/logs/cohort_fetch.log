@@ -1,0 +1,73 @@
+sub-0cGdk9 sub-0cGdk9_ses-PeriOp_task-HoldL_acq-MedOff_run-1_meg.fif 1.91 GB
+  downloaded 1.91 GB in 41 s (46.7 MB/s)
+  sub-0cGdk9: fs 2000, recording 736 s, rest 0-300 s, kept 0.0-272.5 s (272 s), pairs ['R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts ['EEG001']
+sub-2IU8mi sub-2IU8mi_ses-PeriOp_task-HoldL_acq-MedOff_run-1_meg.fif 1.91 GB
+  downloaded 1.91 GB in 41 s (46.4 MB/s)
+  sub-2IU8mi: fs 2000, recording 737 s, rest 0-300 s, kept 0.0-300.0 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-2IhVOz sub-2IhVOz_ses-PeriOp_task-HoldR_acq-MedOff_run-1_split-01_meg.fif 2.15 GB
+  downloaded 2.15 GB in 44 s (49.1 MB/s)
+C:\Users\kylek\Documents\DSP Project\work\cohort_fetch.py:91: RuntimeWarning: Split raw file detected but next file C:\Users\kylek\Documents\DSP Project\data\cohort\raw\sub-2IhVOz\sub-2IhVOz_ses-PeriOp_task-HoldR_acq-MedOff_run-1_split-02_meg.fif does not exist. Ensure all files were transferred properly and that split and original files were not manually renamed on disk (split files should be renamed by loading and re-saving with MNE-Python to preserve proper filename linkage).
+  raw = mne.io.read_raw_fif(fif, preload=False, allow_maxshield='yes', on_split_missing='warn', verbose='warning')
+  sub-2IhVOz: fs 2000, recording 827 s, rest 0-300 s, kept 100.5-300.0 s (200 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-6m9kB5 already extracted
+sub-8RgPiG sub-8RgPiG_ses-PeriOp_task-Rest_acq-MedOff_run-2_meg.fif 1.19 GB
+  downloaded 1.19 GB in 23 s (51.2 MB/s)
+  sub-8RgPiG: fs 2000, recording 442 s, rest 0-442 s, kept 0.0-300.0 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-AB2PeX sub-AB2PeX_ses-PeriOp_task-HoldL_acq-MedOff_run-1_meg.fif 2.12 GB
+  downloaded 2.12 GB in 55 s (38.8 MB/s)
+  sub-AB2PeX: fs 2000, recording 818 s, rest 0-286 s, kept 0.0-286.0 s (286 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-AbzsOg sub-AbzsOg_ses-PeriOp_task-HoldL_acq-MedOff_run-1_split-01_meg.fif 2.15 GB
+  downloaded 2.15 GB in 50 s (43.2 MB/s)
+C:\Users\kylek\Documents\DSP Project\work\cohort_fetch.py:91: RuntimeWarning: Split raw file detected but next file C:\Users\kylek\Documents\DSP Project\data\cohort\raw\sub-AbzsOg\sub-AbzsOg_ses-PeriOp_task-HoldL_acq-MedOff_run-1_split-02_meg.fif does not exist. Ensure all files were transferred properly and that split and original files were not manually renamed on disk (split files should be renamed by loading and re-saving with MNE-Python to preserve proper filename linkage).
+  raw = mne.io.read_raw_fif(fif, preload=False, allow_maxshield='yes', on_split_missing='warn', verbose='warning')
+  sub-AbzsOg: fs 2000, recording 825 s, rest 0-300 s, kept 0.0-300.0 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-BYJoWR sub-BYJoWR_ses-PeriOp_task-HoldR_acq-MedOff_run-1_split-01_meg.fif 2.15 GB
+  downloaded 2.15 GB in 61 s (35.3 MB/s)
+C:\Users\kylek\Documents\DSP Project\work\cohort_fetch.py:91: RuntimeWarning: Split raw file detected but next file C:\Users\kylek\Documents\DSP Project\data\cohort\raw\sub-BYJoWR\sub-BYJoWR_ses-PeriOp_task-HoldR_acq-MedOff_run-1_split-02_meg.fif does not exist. Ensure all files were transferred properly and that split and original files were not manually renamed on disk (split files should be renamed by loading and re-saving with MNE-Python to preserve proper filename linkage).
+  raw = mne.io.read_raw_fif(fif, preload=False, allow_maxshield='yes', on_split_missing='warn', verbose='warning')
+  sub-BYJoWR: fs 2000, recording 827 s, rest 0-298 s, kept 47.0-142.5 s (96 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-FIyfdR sub-FIyfdR_ses-PeriOp_task-HoldR_acq-MedOff_run-1_meg.fif 1.99 GB
+  downloaded 1.99 GB in 59 s (33.6 MB/s)
+  sub-FIyfdR: fs 2000, recording 769 s, rest 0-300 s, kept 0.0-300.0 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1'], dropped contacts ['EEG007']
+sub-FYbcap sub-FYbcap_ses-PeriOp_task-MoveL_acq-MedOff_run-1_meg.fif 1.87 GB
+  downloaded 1.87 GB in 38 s (49.3 MB/s)
+  sub-FYbcap: fs 2000, recording 722 s, rest 0-300 s, kept 0.0-300.0 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-PuPVlx sub-PuPVlx_ses-PeriOp_task-MoveL_acq-MedOff_run-1_split-01_meg.fif 2.15 GB
+  downloaded 2.15 GB in 35 s (61.6 MB/s)
+C:\Users\kylek\Documents\DSP Project\work\cohort_fetch.py:91: RuntimeWarning: Split raw file detected but next file C:\Users\kylek\Documents\DSP Project\data\cohort\raw\sub-PuPVlx\sub-PuPVlx_ses-PeriOp_task-MoveL_acq-MedOff_run-1_split-02_meg.fif does not exist. Ensure all files were transferred properly and that split and original files were not manually renamed on disk (split files should be renamed by loading and re-saving with MNE-Python to preserve proper filename linkage).
+  raw = mne.io.read_raw_fif(fif, preload=False, allow_maxshield='yes', on_split_missing='warn', verbose='warning')
+  sub-PuPVlx: fs 2000, recording 827 s, rest 0-504 s, kept 51.5-351.5 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-QZTsn6 sub-QZTsn6_ses-PeriOp_task-MoveL_acq-MedOff_run-1_meg.fif 1.87 GB
+  downloaded 1.87 GB in 39 s (48.6 MB/s)
+  sub-QZTsn6: fs 2000, recording 722 s, rest 0-300 s, kept 24.5-300.0 s (276 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-VopvKx sub-VopvKx_ses-PeriOp_task-MoveR_acq-MedOff_run-1_meg.fif 1.98 GB
+  downloaded 1.98 GB in 44 s (45.4 MB/s)
+  sub-VopvKx: fs 2000, recording 762 s, rest 0-300 s, kept 0.0-300.0 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-dCsWjQ sub-dCsWjQ_ses-PeriOp_task-MoveL_acq-MedOff_run-1_meg.fif 2.10 GB
+  downloaded 2.10 GB in 40 s (52.3 MB/s)
+  sub-dCsWjQ: fs 2000, recording 812 s, rest 0-300 s, kept 0.0-213.0 s (213 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1'], dropped contacts ['EEG007']
+sub-gNX5yb sub-gNX5yb_ses-PeriOp_task-MoveL_acq-MedOff_run-1_split-01_meg.fif 2.15 GB
+  downloaded 2.15 GB in 40 s (54.2 MB/s)
+C:\Users\kylek\Documents\DSP Project\work\cohort_fetch.py:91: RuntimeWarning: Split raw file detected but next file C:\Users\kylek\Documents\DSP Project\data\cohort\raw\sub-gNX5yb\sub-gNX5yb_ses-PeriOp_task-MoveL_acq-MedOff_run-1_split-02_meg.fif does not exist. Ensure all files were transferred properly and that split and original files were not manually renamed on disk (split files should be renamed by loading and re-saving with MNE-Python to preserve proper filename linkage).
+  raw = mne.io.read_raw_fif(fif, preload=False, allow_maxshield='yes', on_split_missing='warn', verbose='warning')
+  sub-gNX5yb: fs 2000, recording 827 s, rest 0-300 s, kept 0.0-300.0 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-hnetKS sub-hnetKS_ses-PeriOp_task-MoveL_acq-MedOff_run-1_meg.fif 1.89 GB
+  downloaded 1.89 GB in 34 s (56.1 MB/s)
+  sub-hnetKS: fs 2000, recording 730 s, rest 0-300 s, kept 105.1-300.0 s (195 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-i4oK0F sub-i4oK0F_ses-PeriOp_task-MoveL_acq-MedOff_run-1_meg.fif 1.96 GB
+  downloaded 1.96 GB in 35 s (56.7 MB/s)
+  sub-i4oK0F: fs 2000, recording 755 s, rest 0-300 s, kept 73.5-300.0 s (226 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-iDpl28 sub-iDpl28_ses-PeriOp_task-MoveL_acq-MedOff_run-1_split-01_meg.fif 2.15 GB
+  downloaded 2.15 GB in 38 s (57.1 MB/s)
+C:\Users\kylek\Documents\DSP Project\work\cohort_fetch.py:91: RuntimeWarning: Split raw file detected but next file C:\Users\kylek\Documents\DSP Project\data\cohort\raw\sub-iDpl28\sub-iDpl28_ses-PeriOp_task-MoveL_acq-MedOff_run-1_split-02_meg.fif does not exist. Ensure all files were transferred properly and that split and original files were not manually renamed on disk (split files should be renamed by loading and re-saving with MNE-Python to preserve proper filename linkage).
+  raw = mne.io.read_raw_fif(fif, preload=False, allow_maxshield='yes', on_split_missing='warn', verbose='warning')
+  sub-iDpl28: fs 2000, recording 827 s, rest 0-300 s, kept 0.0-300.0 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-jyC0j3 sub-jyC0j3_ses-PeriOp_task-MoveR_acq-MedOff_run-1_meg.fif 1.91 GB
+  downloaded 1.91 GB in 34 s (56.5 MB/s)
+  sub-jyC0j3: fs 2000, recording 736 s, rest 0-300 s, kept 0.0-300.0 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1', 'L1_2', 'L2_3'], dropped contacts []
+sub-oLNpHd sub-oLNpHd_ses-PeriOp_task-HoldL_acq-MedOff_run-1_split-01_meg.fif 2.15 GB
+  downloaded 2.15 GB in 35 s (60.6 MB/s)
+C:\Users\kylek\Documents\DSP Project\work\cohort_fetch.py:91: RuntimeWarning: Split raw file detected but next file C:\Users\kylek\Documents\DSP Project\data\cohort\raw\sub-oLNpHd\sub-oLNpHd_ses-PeriOp_task-HoldL_acq-MedOff_run-1_split-02_meg.fif does not exist. Ensure all files were transferred properly and that split and original files were not manually renamed on disk (split files should be renamed by loading and re-saving with MNE-Python to preserve proper filename linkage).
+  raw = mne.io.read_raw_fif(fif, preload=False, allow_maxshield='yes', on_split_missing='warn', verbose='warning')
+  sub-oLNpHd: fs 2000, recording 827 s, rest 0-300 s, kept 0.0-300.0 s (300 s), pairs ['R0_1', 'R1_2', 'R2_3', 'L0_1'], dropped contacts ['EEG007', 'EEG008']
+all done in 13.4 min

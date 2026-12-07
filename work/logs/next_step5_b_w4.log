@@ -1,0 +1,18 @@
+sub-hnetKS_R sync250 fixed/nro: Q25 51.2% 22.0/s cov 100%, Q50 57.5% 15.9/s cov 98%, Q65 61.5% 11.4/s cov 94%, Q75 65.7% 8.7/s cov 88%, Q85 70.0% 5.4/s cov 73%, Q90 73.7% 3.8/s cov 61%, Q95 78.0% 2.0/s cov 37%
+sub-hnetKS_R sync250 run10/nro: Q25 52.7% 20.3/s cov 99%, Q50 60.0% 13.8/s cov 96%, Q65 64.1% 9.7/s cov 91%, Q75 67.4% 7.2/s cov 84%, Q85 74.2% 4.3/s cov 66%, Q90 75.6% 3.0/s cov 53%, Q95 79.0% 1.7/s cov 34%
+sub-hnetKS_R sync250 run30/nro: Q25 53.3% 20.4/s cov 100%, Q50 59.1% 13.9/s cov 97%, Q65 64.2% 9.8/s cov 90%, Q75 68.3% 7.1/s cov 82%, Q85 72.7% 4.4/s cov 66%, Q90 76.6% 3.1/s cov 54%, Q95 77.8% 1.6/s cov 35%
+sub-hnetKS_R sync250 hyst/nro: Q25 48.8% 24.7/s cov 100%, Q50 54.1% 18.3/s cov 99%, Q65 57.9% 13.9/s cov 96%, Q75 61.1% 11.0/s cov 90%, Q85 65.3% 7.4/s cov 74%, Q90 67.1% 5.6/s cov 64%, Q95 71.0% 3.5/s cov 45%
+sub-hnetKS_R sync250 minlen/nro: Q25 52.7% 12.5/s cov 77%, Q50 58.9% 6.1/s cov 54%, Q65 63.3% 3.5/s cov 37%, Q75 66.1% 2.4/s cov 28%, Q85 69.6% 1.2/s cov 14%, Q90 77.8% 0.7/s cov 9%, Q95 80.7% 0.5/s cov 5%
+sub-hnetKS_R sync250 rise/nro: Q25 63.6% 11.6/s cov 98%, Q50 68.3% 8.8/s cov 98%, Q65 72.0% 6.7/s cov 92%, Q75 74.3% 5.1/s cov 88%, Q85 79.5% 3.4/s cov 72%, Q90 81.5% 2.4/s cov 60%, Q95 83.1% 1.3/s cov 36%
+sub-hnetKS_R sync250 fixed/hil: Q25 48.5% 21.9/s cov 99%, Q50 50.6% 16.0/s cov 90%, Q65 51.8% 11.5/s cov 78%, Q75 55.0% 8.8/s cov 68%, Q85 56.8% 5.4/s cov 51%, Q90 60.2% 3.8/s cov 42%, Q95 64.2% 1.9/s cov 24%
+sub-hnetKS_R sync250 fixed/rlp: Q25 49.3% 22.4/s cov 98%, Q50 51.2% 16.4/s cov 90%, Q65 51.9% 11.9/s cov 78%, Q75 55.3% 9.0/s cov 69%, Q85 58.3% 5.7/s cov 52%, Q90 61.1% 3.7/s cov 40%, Q95 66.0% 1.8/s cov 20%
+sub-hnetKS_R sync250 fixed/snr: Q25 49.4% 20.6/s cov 96%, Q50 51.7% 14.2/s cov 86%, Q65 53.7% 10.1/s cov 72%, Q75 55.7% 7.4/s cov 61%, Q85 60.1% 4.6/s cov 46%, Q90 61.8% 3.3/s cov 34%, Q95 64.7% 1.5/s cov 18%
+sub-hnetKS_R sync250 oracle: Q25 51.9% 20.1/s cov 100%, Q50 58.3% 13.6/s cov 100%, Q65 64.3% 9.6/s cov 100%, Q75 66.5% 7.1/s cov 100%, Q85 70.4% 4.3/s cov 84%, Q90 76.2% 3.0/s cov 57%, Q95 80.8% 1.6/s cov 21%
+sub-hnetKS_R sync250 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': 0.0, 'fixed75_minus_step3_causal_b1': -7.105427357601002e-15, 'none_minus_step3_none_acc': 0.0, 'none_minus_step3_none_pps': -7.105427357601002e-15}
+sub-hnetKS_R ref4096 fixed/nro: Q25 51.1% 23.7/s cov 100%, Q50 57.9% 16.8/s cov 99%, Q65 62.7% 12.2/s cov 97%, Q75 67.3% 9.1/s cov 91%, Q85 75.2% 5.7/s cov 77%, Q90 77.4% 3.9/s cov 62%, Q95 81.9% 2.0/s cov 36%
+sub-hnetKS_R ref4096 run30/nro: Q25 52.6% 21.8/s cov 100%, Q50 60.0% 14.7/s cov 98%, Q65 66.0% 10.4/s cov 94%, Q75 71.6% 7.3/s cov 85%, Q85 76.7% 4.5/s cov 69%, Q90 78.7% 3.2/s cov 57%, Q95 83.6% 1.6/s cov 34%
+sub-hnetKS_R ref4096 hyst/nro: Q25 47.8% 26.7/s cov 100%, Q50 54.8% 19.7/s cov 100%, Q65 58.7% 15.1/s cov 98%, Q75 62.0% 11.8/s cov 94%, Q85 67.1% 7.9/s cov 81%, Q90 69.7% 5.9/s cov 70%, Q95 72.9% 3.5/s cov 48%
+sub-hnetKS_R ref4096 oracle: Q25 50.5% 22.0/s cov 100%, Q50 56.0% 14.9/s cov 100%, Q65 61.0% 10.4/s cov 100%, Q75 65.6% 7.8/s cov 100%, Q85 71.4% 4.6/s cov 85%, Q90 73.8% 3.1/s cov 57%, Q95 80.9% 1.6/s cov 21%
+sub-hnetKS_R ref4096 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': 0.0, 'fixed75_minus_step3_causal_b1': 0.0, 'none_minus_step3_none_acc': 0.0, 'none_minus_step3_none_pps': -3.552713678800501e-15}
+sub-hnetKS_R done in 3.4 min
+worker done

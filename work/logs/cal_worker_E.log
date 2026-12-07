@@ -1,0 +1,343 @@
+
+##### cal_port_250n  (model Estimationdataset1_fs250_nearest, fs 250, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1_fs250_causal.mat, Kalman window 28 ms, aim offset +151.448 deg)
+Simulating Estimationdataset1_fs250_nearest (target=-1.0725, method=2, stop=60)...
+Simulation finished in 61.0 s
+  (1264 stim triggers)
+[cal_port_250n 1/8] phase m2 tgt -180 w 28 off +151.4: 1220 pulses, own-ref +19.88, zp +154.22
+Simulating Estimationdataset1_fs250_nearest (target=-0.28707, method=2, stop=60)...
+Simulation finished in 3.8 s
+  (1266 stim triggers)
+[cal_port_250n 2/8] phase m2 tgt -135 w 28 off +151.4: 1221 pulses, own-ref +14.66, zp +137.69
+Simulating Estimationdataset1_fs250_nearest (target=0.49833, method=2, stop=60)...
+Simulation finished in 3.7 s
+  (1271 stim triggers)
+[cal_port_250n 3/8] phase m2 tgt -90 w 28 off +151.4: 1229 pulses, own-ref +19.50, zp +143.57
+Simulating Estimationdataset1_fs250_nearest (target=1.2837, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1259 stim triggers)
+[cal_port_250n 4/8] phase m2 tgt -45 w 28 off +151.4: 1216 pulses, own-ref +20.69, zp +139.15
+Simulating Estimationdataset1_fs250_nearest (target=2.0691, method=2, stop=60)...
+Simulation finished in 3.6 s
+  (1261 stim triggers)
+[cal_port_250n 5/8] phase m2 tgt 0 w 28 off +151.4: 1221 pulses, own-ref +20.10, zp +134.41
+Simulating Estimationdataset1_fs250_nearest (target=2.8545, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1261 stim triggers)
+[cal_port_250n 6/8] phase m2 tgt 45 w 28 off +151.4: 1219 pulses, own-ref +19.01, zp +152.91
+Simulating Estimationdataset1_fs250_nearest (target=-2.6433, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1264 stim triggers)
+[cal_port_250n 7/8] phase m2 tgt 90 w 28 off +151.4: 1221 pulses, own-ref +22.77, zp +144.59
+Simulating Estimationdataset1_fs250_nearest (target=-1.8579, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1243 stim triggers)
+[cal_port_250n 8/8] phase m2 tgt 135 w 28 off +151.4: 1199 pulses, own-ref +25.13, zp +173.96
+
+##### cal_port_250n_noart  (model Estimationdataset1_fs250_nearest_noart, fs 250, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1_fs250_causal.mat, Kalman window model default (12 ms), aim offset +156.743 deg)
+Simulating Estimationdataset1_fs250_nearest_noart (target=-1.1649, method=2, stop=60)...
+Simulation finished in 5.0 s
+  (1286 stim triggers)
+[cal_port_250n_noart 1/8] phase m2 tgt -180 w 12 off +156.7: 1242 pulses, own-ref +31.56, zp +154.80
+Simulating Estimationdataset1_fs250_nearest_noart (target=-0.37948, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1269 stim triggers)
+[cal_port_250n_noart 2/8] phase m2 tgt -135 w 12 off +156.7: 1226 pulses, own-ref +29.36, zp +157.32
+Simulating Estimationdataset1_fs250_nearest_noart (target=0.40592, method=2, stop=60)...
+Simulation finished in 3.3 s
+  (1282 stim triggers)
+[cal_port_250n_noart 3/8] phase m2 tgt -90 w 12 off +156.7: 1239 pulses, own-ref +29.93, zp +154.34
+Simulating Estimationdataset1_fs250_nearest_noart (target=1.1913, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1268 stim triggers)
+[cal_port_250n_noart 4/8] phase m2 tgt -45 w 12 off +156.7: 1223 pulses, own-ref +30.67, zp +147.76
+Simulating Estimationdataset1_fs250_nearest_noart (target=1.9767, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1278 stim triggers)
+[cal_port_250n_noart 5/8] phase m2 tgt 0 w 12 off +156.7: 1234 pulses, own-ref +29.40, zp +149.14
+Simulating Estimationdataset1_fs250_nearest_noart (target=2.7621, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1270 stim triggers)
+[cal_port_250n_noart 6/8] phase m2 tgt 45 w 12 off +156.7: 1228 pulses, own-ref +28.65, zp +149.15
+Simulating Estimationdataset1_fs250_nearest_noart (target=-2.7357, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1287 stim triggers)
+[cal_port_250n_noart 7/8] phase m2 tgt 90 w 12 off +156.7: 1244 pulses, own-ref +29.51, zp +160.18
+Simulating Estimationdataset1_fs250_nearest_noart (target=-1.9503, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1287 stim triggers)
+[cal_port_250n_noart 8/8] phase m2 tgt 135 w 12 off +156.7: 1243 pulses, own-ref +31.09, zp +157.71
+
+##### cal_port_250p  (model Estimationdataset1_fs250_predict, fs 250, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1_fs250_causal.mat, Kalman window 28 ms, aim offset +118.500 deg)
+Simulating Estimationdataset1_fs250_predict (target=-0.49742, method=2, stop=60)...
+Simulation finished in 3.4 s
+  (1230 stim triggers)
+[cal_port_250p 1/8] phase m2 tgt -180 w 28 off +118.5: 1187 pulses, own-ref -14.05, zp +119.09
+Simulating Estimationdataset1_fs250_predict (target=0.28798, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1212 stim triggers)
+[cal_port_250p 2/8] phase m2 tgt -135 w 28 off +118.5: 1171 pulses, own-ref -14.18, zp +105.12
+Simulating Estimationdataset1_fs250_predict (target=1.0734, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1211 stim triggers)
+[cal_port_250p 3/8] phase m2 tgt -90 w 28 off +118.5: 1170 pulses, own-ref -11.79, zp +101.86
+Simulating Estimationdataset1_fs250_predict (target=1.8588, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1215 stim triggers)
+[cal_port_250p 4/8] phase m2 tgt -45 w 28 off +118.5: 1174 pulses, own-ref -12.18, zp +95.96
+Simulating Estimationdataset1_fs250_predict (target=2.6442, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1233 stim triggers)
+[cal_port_250p 5/8] phase m2 tgt 0 w 28 off +118.5: 1191 pulses, own-ref -12.05, zp +106.56
+Simulating Estimationdataset1_fs250_predict (target=-2.8536, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1234 stim triggers)
+[cal_port_250p 6/8] phase m2 tgt 45 w 28 off +118.5: 1193 pulses, own-ref -11.83, zp +126.23
+Simulating Estimationdataset1_fs250_predict (target=-2.0682, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1221 stim triggers)
+[cal_port_250p 7/8] phase m2 tgt 90 w 28 off +118.5: 1178 pulses, own-ref -8.65, zp +123.26
+Simulating Estimationdataset1_fs250_predict (target=-1.2828, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1204 stim triggers)
+[cal_port_250p 8/8] phase m2 tgt 135 w 28 off +118.5: 1165 pulses, own-ref -10.60, zp +135.06
+
+##### cal_port_250p_noart  (model Estimationdataset1_fs250_predict_noart, fs 250, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1_fs250_causal.mat, Kalman window model default (12 ms), aim offset +123.793 deg)
+Simulating Estimationdataset1_fs250_predict_noart (target=-0.5898, method=2, stop=60)...
+Simulation finished in 3.3 s
+  (1246 stim triggers)
+[cal_port_250p_noart 1/8] phase m2 tgt -180 w 12 off +123.8: 1204 pulses, own-ref -1.11, zp +119.34
+Simulating Estimationdataset1_fs250_predict_noart (target=0.1956, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1231 stim triggers)
+[cal_port_250p_noart 2/8] phase m2 tgt -135 w 12 off +123.8: 1188 pulses, own-ref -1.54, zp +126.28
+Simulating Estimationdataset1_fs250_predict_noart (target=0.981, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1224 stim triggers)
+[cal_port_250p_noart 3/8] phase m2 tgt -90 w 12 off +123.8: 1183 pulses, own-ref -1.67, zp +123.43
+Simulating Estimationdataset1_fs250_predict_noart (target=1.7664, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1226 stim triggers)
+[cal_port_250p_noart 4/8] phase m2 tgt -45 w 12 off +123.8: 1181 pulses, own-ref -1.68, zp +119.55
+Simulating Estimationdataset1_fs250_predict_noart (target=2.5518, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1250 stim triggers)
+[cal_port_250p_noart 5/8] phase m2 tgt 0 w 12 off +123.8: 1207 pulses, own-ref -3.38, zp +114.33
+Simulating Estimationdataset1_fs250_predict_noart (target=-2.946, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1235 stim triggers)
+[cal_port_250p_noart 6/8] phase m2 tgt 45 w 12 off +123.8: 1193 pulses, own-ref -2.20, zp +118.54
+Simulating Estimationdataset1_fs250_predict_noart (target=-2.1606, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1235 stim triggers)
+[cal_port_250p_noart 7/8] phase m2 tgt 90 w 12 off +123.8: 1195 pulses, own-ref -1.87, zp +129.03
+Simulating Estimationdataset1_fs250_predict_noart (target=-1.3752, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1249 stim triggers)
+[cal_port_250p_noart 8/8] phase m2 tgt 135 w 12 off +123.8: 1208 pulses, own-ref -1.23, zp +123.60
+WORKER E DONE
+
+##### cal_port_250n  (model Estimationdataset1_fs250_nearest, fs 250, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1_fs250_causal.mat, Kalman window 28 ms, aim offset +51.428 deg)
+Simulating Estimationdataset1_fs250_nearest (target=0.67321, method=2, stop=60)...
+Simulation finished in 3.4 s
+  (1247 stim triggers)
+[cal_port_250n 1/8] phase m2 tgt -180 w 28 off +51.4: 1206 pulses, own-ref +20.39, zp +144.69
+Simulating Estimationdataset1_fs250_nearest (target=1.4586, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1273 stim triggers)
+[cal_port_250n 2/8] phase m2 tgt -135 w 28 off +51.4: 1230 pulses, own-ref +20.79, zp +140.40
+Simulating Estimationdataset1_fs250_nearest (target=2.244, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1271 stim triggers)
+[cal_port_250n 3/8] phase m2 tgt -90 w 28 off +51.4: 1229 pulses, own-ref +17.88, zp +137.30
+Simulating Estimationdataset1_fs250_nearest (target=3.0294, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1285 stim triggers)
+[cal_port_250n 4/8] phase m2 tgt -45 w 28 off +51.4: 1242 pulses, own-ref +19.15, zp +158.08
+Simulating Estimationdataset1_fs250_nearest (target=-2.4684, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1259 stim triggers)
+[cal_port_250n 5/8] phase m2 tgt 0 w 28 off +51.4: 1214 pulses, own-ref +21.09, zp +151.45
+Simulating Estimationdataset1_fs250_nearest (target=-1.683, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1269 stim triggers)
+[cal_port_250n 6/8] phase m2 tgt 45 w 28 off +51.4: 1224 pulses, own-ref +22.64, zp +161.47
+Simulating Estimationdataset1_fs250_nearest (target=-0.89759, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1266 stim triggers)
+[cal_port_250n 7/8] phase m2 tgt 90 w 28 off +51.4: 1225 pulses, own-ref +17.40, zp +142.71
+Simulating Estimationdataset1_fs250_nearest (target=-0.11219, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1261 stim triggers)
+[cal_port_250n 8/8] phase m2 tgt 135 w 28 off +51.4: 1216 pulses, own-ref +15.57, zp +135.13
+
+##### cal_port_250n_noart  (model Estimationdataset1_fs250_nearest_noart, fs 250, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1_fs250_causal.mat, Kalman window model default (12 ms), aim offset +61.819 deg)
+Simulating Estimationdataset1_fs250_nearest_noart (target=0.49185, method=2, stop=60)...
+Simulation finished in 3.4 s
+  (1274 stim triggers)
+[cal_port_250n_noart 1/8] phase m2 tgt -180 w 12 off +61.8: 1229 pulses, own-ref +30.46, zp +158.13
+Simulating Estimationdataset1_fs250_nearest_noart (target=1.2773, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1268 stim triggers)
+[cal_port_250n_noart 2/8] phase m2 tgt -135 w 12 off +61.8: 1225 pulses, own-ref +30.12, zp +147.86
+Simulating Estimationdataset1_fs250_nearest_noart (target=2.0627, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1278 stim triggers)
+[cal_port_250n_noart 3/8] phase m2 tgt -90 w 12 off +61.8: 1234 pulses, own-ref +28.77, zp +149.18
+Simulating Estimationdataset1_fs250_nearest_noart (target=2.848, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1278 stim triggers)
+[cal_port_250n_noart 4/8] phase m2 tgt -45 w 12 off +61.8: 1236 pulses, own-ref +29.04, zp +148.47
+Simulating Estimationdataset1_fs250_nearest_noart (target=-2.6497, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1282 stim triggers)
+[cal_port_250n_noart 5/8] phase m2 tgt 0 w 12 off +61.8: 1238 pulses, own-ref +29.91, zp +158.42
+Simulating Estimationdataset1_fs250_nearest_noart (target=-1.8643, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1277 stim triggers)
+[cal_port_250n_noart 6/8] phase m2 tgt 45 w 12 off +61.8: 1234 pulses, own-ref +31.79, zp +158.68
+Simulating Estimationdataset1_fs250_nearest_noart (target=-1.0789, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1274 stim triggers)
+[cal_port_250n_noart 7/8] phase m2 tgt 90 w 12 off +61.8: 1230 pulses, own-ref +31.03, zp +156.66
+Simulating Estimationdataset1_fs250_nearest_noart (target=-0.29354, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1281 stim triggers)
+[cal_port_250n_noart 8/8] phase m2 tgt 135 w 12 off +61.8: 1236 pulses, own-ref +29.72, zp +159.97
+
+##### cal_port_250p  (model Estimationdataset1_fs250_predict, fs 250, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1_fs250_causal.mat, Kalman window 28 ms, aim offset +18.003 deg)
+Simulating Estimationdataset1_fs250_predict (target=1.2566, method=2, stop=60)...
+Simulation finished in 3.5 s
+  (1216 stim triggers)
+[cal_port_250p 1/8] phase m2 tgt -180 w 28 off +18.0: 1177 pulses, own-ref -14.43, zp +109.01
+Simulating Estimationdataset1_fs250_predict (target=2.042, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1227 stim triggers)
+[cal_port_250p 2/8] phase m2 tgt -135 w 28 off +18.0: 1185 pulses, own-ref -10.57, zp +100.83
+Simulating Estimationdataset1_fs250_predict (target=2.8274, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1241 stim triggers)
+[cal_port_250p 3/8] phase m2 tgt -90 w 28 off +18.0: 1200 pulses, own-ref -14.53, zp +109.04
+Simulating Estimationdataset1_fs250_predict (target=-2.6704, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1219 stim triggers)
+[cal_port_250p 4/8] phase m2 tgt -45 w 28 off +18.0: 1179 pulses, own-ref -12.74, zp +130.36
+Simulating Estimationdataset1_fs250_predict (target=-1.885, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1216 stim triggers)
+[cal_port_250p 5/8] phase m2 tgt 0 w 28 off +18.0: 1175 pulses, own-ref -10.02, zp +117.12
+Simulating Estimationdataset1_fs250_predict (target=-1.0996, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1225 stim triggers)
+[cal_port_250p 6/8] phase m2 tgt 45 w 28 off +18.0: 1183 pulses, own-ref -9.65, zp +127.90
+Simulating Estimationdataset1_fs250_predict (target=-0.31422, method=2, stop=60)...
+Simulation finished in 3.1 s
+  (1229 stim triggers)
+[cal_port_250p 7/8] phase m2 tgt 90 w 28 off +18.0: 1187 pulses, own-ref -16.88, zp +107.99
+Simulating Estimationdataset1_fs250_predict (target=0.47118, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1224 stim triggers)
+[cal_port_250p 8/8] phase m2 tgt 135 w 28 off +18.0: 1186 pulses, own-ref -16.05, zp +109.53
+
+##### cal_port_250p_noart  (model Estimationdataset1_fs250_predict_noart, fs 250, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1_fs250_causal.mat, Kalman window model default (12 ms), aim offset +29.631 deg)
+Simulating Estimationdataset1_fs250_predict_noart (target=1.0536, method=2, stop=60)...
+Simulation finished in 3.5 s
+  (1225 stim triggers)
+[cal_port_250p_noart 1/8] phase m2 tgt -180 w 12 off +29.6: 1182 pulses, own-ref -1.50, zp +126.00
+Simulating Estimationdataset1_fs250_predict_noart (target=1.839, method=2, stop=60)...
+Simulation finished in 3.2 s
+  (1214 stim triggers)
+[cal_port_250p_noart 2/8] phase m2 tgt -135 w 12 off +29.6: 1169 pulses, own-ref -2.13, zp +119.03
+Simulating Estimationdataset1_fs250_predict_noart (target=2.6244, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1248 stim triggers)
+[cal_port_250p_noart 3/8] phase m2 tgt -90 w 12 off +29.6: 1204 pulses, own-ref -3.26, zp +111.72
+Simulating Estimationdataset1_fs250_predict_noart (target=-2.8733, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1250 stim triggers)
+[cal_port_250p_noart 4/8] phase m2 tgt -45 w 12 off +29.6: 1207 pulses, own-ref -1.34, zp +122.39
+Simulating Estimationdataset1_fs250_predict_noart (target=-2.0879, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1239 stim triggers)
+[cal_port_250p_noart 5/8] phase m2 tgt 0 w 12 off +29.6: 1196 pulses, own-ref -1.30, zp +125.72
+Simulating Estimationdataset1_fs250_predict_noart (target=-1.3025, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1239 stim triggers)
+[cal_port_250p_noart 6/8] phase m2 tgt 45 w 12 off +29.6: 1197 pulses, own-ref -0.67, zp +123.41
+Simulating Estimationdataset1_fs250_predict_noart (target=-0.51715, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1247 stim triggers)
+[cal_port_250p_noart 7/8] phase m2 tgt 90 w 12 off +29.6: 1204 pulses, own-ref -2.03, zp +119.31
+Simulating Estimationdataset1_fs250_predict_noart (target=0.26825, method=2, stop=60)...
+Simulation finished in 3.0 s
+  (1230 stim triggers)
+[cal_port_250p_noart 8/8] phase m2 tgt 135 w 12 off +29.6: 1187 pulses, own-ref -2.80, zp +123.96
+WORKER E DONE
+
+##### cal_port_4096n  (model Estimationdataset1_fs4096_nearest, fs 4096, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1.mat, Kalman window model default (12 ms), aim offset +97.760 deg)
+Simulating Estimationdataset1_fs4096_nearest (target=-0.13544, method=2, stop=60)...
+Simulation finished in 58.5 s
+  (1303 stim triggers)
+[cal_port_4096n 1/8] phase m2 tgt -180 w 12 off +97.8: 1259 pulses, own-ref +0.58, zp +97.71
+Simulating Estimationdataset1_fs4096_nearest (target=0.64996, method=2, stop=60)...
+Simulation finished in 38.8 s
+  (1294 stim triggers)
+[cal_port_4096n 2/8] phase m2 tgt -135 w 12 off +97.8: 1251 pulses, own-ref +0.65, zp +88.83
+Simulating Estimationdataset1_fs4096_nearest (target=1.4354, method=2, stop=60)...
+Simulation finished in 38.1 s
+  (1290 stim triggers)
+[cal_port_4096n 3/8] phase m2 tgt -90 w 12 off +97.8: 1247 pulses, own-ref +0.42, zp +87.65
+Simulating Estimationdataset1_fs4096_nearest (target=2.2208, method=2, stop=60)...
+Simulation finished in 45.5 s
+  (1302 stim triggers)
+[cal_port_4096n 4/8] phase m2 tgt -45 w 12 off +97.8: 1258 pulses, own-ref -0.20, zp +88.06
+Simulating Estimationdataset1_fs4096_nearest (target=3.0062, method=2, stop=60)...
+Simulation finished in 40.6 s
+  (1303 stim triggers)
+[cal_port_4096n 5/8] phase m2 tgt 0 w 12 off +97.8: 1259 pulses, own-ref -0.41, zp +96.00
+Simulating Estimationdataset1_fs4096_nearest (target=-2.4916, method=2, stop=60)...
+Simulation finished in 40.2 s
+  (1297 stim triggers)
+[cal_port_4096n 6/8] phase m2 tgt 45 w 12 off +97.8: 1253 pulses, own-ref +0.21, zp +99.59
+Simulating Estimationdataset1_fs4096_nearest (target=-1.7062, method=2, stop=60)...
+Simulation finished in 40.0 s
+  (1297 stim triggers)
+[cal_port_4096n 7/8] phase m2 tgt 90 w 12 off +97.8: 1253 pulses, own-ref +1.41, zp +95.73
+Simulating Estimationdataset1_fs4096_nearest (target=-0.92084, method=2, stop=60)...
+Simulation finished in 38.0 s
+  (1294 stim triggers)
+[cal_port_4096n 8/8] phase m2 tgt 135 w 12 off +97.8: 1249 pulses, own-ref +1.69, zp +95.86
+
+##### cal_port_4096n_noart  (model Estimationdataset1_fs4096_nearest_noart, fs 4096, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1.mat, Kalman window model default (12 ms), aim offset +97.841 deg)
+Simulating Estimationdataset1_fs4096_nearest_noart (target=-0.13685, method=2, stop=60)...
+Simulation finished in 38.0 s
+  (1303 stim triggers)
+[cal_port_4096n_noart 1/8] phase m2 tgt -180 w 12 off +97.8: 1259 pulses, own-ref +0.48, zp +97.22
+Simulating Estimationdataset1_fs4096_nearest_noart (target=0.64855, method=2, stop=60)...
+Simulation finished in 38.2 s
+  (1292 stim triggers)
+[cal_port_4096n_noart 2/8] phase m2 tgt -135 w 12 off +97.8: 1249 pulses, own-ref +0.80, zp +90.30
+Simulating Estimationdataset1_fs4096_nearest_noart (target=1.4339, method=2, stop=60)...
+Simulation finished in 38.1 s
+  (1288 stim triggers)
+[cal_port_4096n_noart 3/8] phase m2 tgt -90 w 12 off +97.8: 1245 pulses, own-ref +0.67, zp +88.43
+Simulating Estimationdataset1_fs4096_nearest_noart (target=2.2193, method=2, stop=60)...
+Simulation finished in 38.9 s
+  (1301 stim triggers)
+[cal_port_4096n_noart 4/8] phase m2 tgt -45 w 12 off +97.8: 1257 pulses, own-ref -0.26, zp +89.00
+Simulating Estimationdataset1_fs4096_nearest_noart (target=3.0047, method=2, stop=60)...
+Simulation finished in 43.5 s
+  (1298 stim triggers)
+[cal_port_4096n_noart 5/8] phase m2 tgt 0 w 12 off +97.8: 1254 pulses, own-ref -0.76, zp +94.08
+Simulating Estimationdataset1_fs4096_nearest_noart (target=-2.493, method=2, stop=60)...
+Simulation finished in 45.3 s
+  (1295 stim triggers)
+[cal_port_4096n_noart 6/8] phase m2 tgt 45 w 12 off +97.8: 1251 pulses, own-ref +0.29, zp +99.79
+Simulating Estimationdataset1_fs4096_nearest_noart (target=-1.7076, method=2, stop=60)...
+Simulation finished in 43.9 s
+  (1296 stim triggers)
+[cal_port_4096n_noart 7/8] phase m2 tgt 90 w 12 off +97.8: 1252 pulses, own-ref +1.43, zp +96.14
+Simulating Estimationdataset1_fs4096_nearest_noart (target=-0.92225, method=2, stop=60)...
+Simulation finished in 44.1 s
+  (1294 stim triggers)
+[cal_port_4096n_noart 8/8] phase m2 tgt 135 w 12 off +97.8: 1249 pulses, own-ref +1.64, zp +95.31
+WORKER E DONE

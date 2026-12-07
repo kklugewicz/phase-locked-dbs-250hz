@@ -1,0 +1,700 @@
+{
+ "part1": [
+  {
+   "label": "E0 cheby10 nearest 250 noart",
+   "exp": "E0_protocol",
+   "idx": 0,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 1275,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.18,
+   "t_fast": 4.332
+  },
+  {
+   "label": "E0 cheby10 nearest 250 noart",
+   "exp": "E0_protocol",
+   "idx": 0,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 1283,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.14,
+   "t_fast": 0.009
+  },
+  {
+   "label": "E0 cheby10 predict 250 model art",
+   "exp": "E0_protocol",
+   "idx": 3,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 1216,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.15,
+   "t_fast": 0.012
+  },
+  {
+   "label": "E0 cheby10 predict 250 model art",
+   "exp": "E0_protocol",
+   "idx": 3,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 1217,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.16,
+   "t_fast": 0.012
+  },
+  {
+   "label": "E0 cheby10 nearest 4096 noart",
+   "exp": "E0_protocol",
+   "idx": 4,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 1296,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 2.19,
+   "t_fast": 0.043
+  },
+  {
+   "label": "E1 cheby10 4096 nearest cont",
+   "exp": "E1_scheduling",
+   "idx": 4,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 1296,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 2.48,
+   "t_fast": 0.058
+  },
+  {
+   "label": "E1 cheby10 250 scheduled cont",
+   "exp": "E1_scheduling",
+   "idx": 7,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 1183,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.25,
+   "t_fast": 0.016
+  },
+  {
+   "label": "E1 cheby10 250 scheduled cont",
+   "exp": "E1_scheduling",
+   "idx": 7,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 1193,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.25,
+   "t_fast": 0.019
+  },
+  {
+   "label": "E1 lo4 4096 nearest cont",
+   "exp": "E1_scheduling",
+   "idx": 12,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 1307,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 2.87,
+   "t_fast": 0.066
+  },
+  {
+   "label": "E1 lo4 250 scheduled cont",
+   "exp": "E1_scheduling",
+   "idx": 15,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 1214,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.25,
+   "t_fast": 0.021
+  },
+  {
+   "label": "E1 lo4 250 scheduled cont",
+   "exp": "E1_scheduling",
+   "idx": 15,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 1145,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.24,
+   "t_fast": 0.015
+  },
+  {
+   "label": "E2 predict model random k2 w12",
+   "exp": "E2_artifact",
+   "idx": 9,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 583,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.24,
+   "t_fast": 0.021
+  },
+  {
+   "label": "E2 predict model random k2 w12",
+   "exp": "E2_artifact",
+   "idx": 9,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 546,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.24,
+   "t_fast": 0.021
+  },
+  {
+   "label": "E2 predict percept random k2 w12",
+   "exp": "E2_artifact",
+   "idx": 21,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 600,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.24,
+   "t_fast": 0.021
+  },
+  {
+   "label": "E2 predict percept random k2 w12",
+   "exp": "E2_artifact",
+   "idx": 21,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 532,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.23,
+   "t_fast": 0.02
+  },
+  {
+   "label": "E2 predict model random k1 w28",
+   "exp": "E2_artifact",
+   "idx": 6,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 1252,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.17,
+   "t_fast": 0.015
+  },
+  {
+   "label": "E2 predict model random k1 w28",
+   "exp": "E2_artifact",
+   "idx": 6,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 1168,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.19,
+   "t_fast": 0.022
+  },
+  {
+   "label": "E2 scheduled percept_hp k3 w28",
+   "exp": "E2_artifact",
+   "idx": 52,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 392,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.46,
+   "t_fast": 0.025
+  },
+  {
+   "label": "E2 scheduled percept_hp k3 w28",
+   "exp": "E2_artifact",
+   "idx": 52,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 347,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.28,
+   "t_fast": 0.017
+  },
+  {
+   "label": "E2b predict percept flag k1 w16",
+   "exp": "E2b_window",
+   "idx": 0,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 1223,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.15,
+   "t_fast": 0.014
+  },
+  {
+   "label": "E2b predict percept flag k1 w16",
+   "exp": "E2b_window",
+   "idx": 0,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 1195,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.2,
+   "t_fast": 0.02
+  },
+  {
+   "label": "E3 sync250 cont gated (thr 1.0)",
+   "exp": "E3_gating",
+   "idx": 7,
+   "target": 90,
+   "gate": 1.0,
+   "n_pulses": 1126,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.25,
+   "t_fast": 0.018
+  },
+  {
+   "label": "E3 sync250 cont gated (thr 1.0)",
+   "exp": "E3_gating",
+   "idx": 7,
+   "target": -135,
+   "gate": 1.0,
+   "n_pulses": 1130,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.2,
+   "t_fast": 0.019
+  },
+  {
+   "label": "E3 sync250 sensing-only (thr inf)",
+   "exp": "E3_gating",
+   "idx": 7,
+   "target": 90,
+   "gate": Infinity,
+   "n_pulses": 0,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.23,
+   "t_fast": 0.016
+  },
+  {
+   "label": "E4 scaled30 async250 cont",
+   "exp": "E4_highbeta",
+   "idx": 17,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 1575,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.29,
+   "t_fast": 0.02
+  },
+  {
+   "label": "E4 scaled30 async250 cont",
+   "exp": "E4_highbeta",
+   "idx": 17,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 1437,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.2,
+   "t_fast": 0.022
+  },
+  {
+   "label": "E5 patient2 ref4096 cont",
+   "exp": "E5_patient2",
+   "idx": 2,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 3440,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 8.9,
+   "t_fast": 0.127
+  },
+  {
+   "label": "E5c patient2 ref4096 percept cont",
+   "exp": "E5c_patient2_4096fe",
+   "idx": 2,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 3578,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 10.45,
+   "t_fast": 0.185
+  },
+  {
+   "label": "E5d patient2L async w16",
+   "exp": "E5d_patient2_window",
+   "idx": 13,
+   "target": 90,
+   "gate": null,
+   "n_pulses": 2083,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.66,
+   "t_fast": 0.157
+  },
+  {
+   "label": "E5d patient2L async w16",
+   "exp": "E5d_patient2_window",
+   "idx": 13,
+   "target": -135,
+   "gate": null,
+   "n_pulses": 1806,
+   "same_flags": true,
+   "same_tp": true,
+   "same_decisions": true,
+   "maxdiff": {
+    "phase": 0.0,
+    "amp": 0.0,
+    "kal": 0.0,
+    "kalBP": 0.0,
+    "art": 0.0
+   },
+   "t_python": 0.7,
+   "t_fast": 0.039
+  }
+ ],
+ "part2": [
+  {
+   "label": "E2b sync w16 k1",
+   "exp": "E2b_window",
+   "idx": 0,
+   "n_compared": 28,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": [],
+   "seconds": 0.3,
+   "acc45": 60.01286449399657
+  },
+  {
+   "label": "E2b random w16 k1",
+   "exp": "E2b_window",
+   "idx": 6,
+   "n_compared": 28,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": [],
+   "seconds": 0.3,
+   "acc45": 58.02786709539121
+  },
+  {
+   "label": "E2 scheduled percept_hp k3 w12",
+   "exp": "E2_artifact",
+   "idx": 53,
+   "n_compared": 27,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": [],
+   "seconds": 0.4,
+   "acc45": 49.361129791526565
+  },
+  {
+   "label": "E3 sync250 cont causal gate",
+   "exp": "E3_gating",
+   "idx": 7,
+   "n_compared": 28,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": [],
+   "seconds": 0.5,
+   "acc45": 89.96913580246914
+  },
+  {
+   "label": "E3 ref4096 cont causal gate",
+   "exp": "E3_gating",
+   "idx": 3,
+   "n_compared": 28,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": [],
+   "seconds": 1.5,
+   "acc45": 95.22388059701493
+  },
+  {
+   "label": "E1 cheby10 4096 noart",
+   "exp": "E1_scheduling",
+   "idx": 0,
+   "n_compared": 22,
+   "max_abs_diff": 3.552713678800501e-15,
+   "mismatches": [],
+   "seconds": 1.0,
+   "acc45": 34.981978374048865
+  },
+  {
+   "label": "E5d patient2 sync w12",
+   "exp": "E5d_patient2_window",
+   "idx": 0,
+   "n_compared": 28,
+   "max_abs_diff": 7.105427357601002e-15,
+   "mismatches": [],
+   "seconds": 0.7,
+   "acc45": 43.16869300911854
+  },
+  {
+   "label": "E5d patient2 async w16",
+   "exp": "E5d_patient2_window",
+   "idx": 5,
+   "n_compared": 28,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "mismatches": [],
+   "seconds": 0.7,
+   "acc45": 36.72978426198976
+  },
+  {
+   "label": "E5c patient2 ref4096p cont",
+   "exp": "E5c_patient2_4096fe",
+   "idx": 2,
+   "n_compared": 28,
+   "max_abs_diff": 7.105427357601002e-15,
+   "mismatches": [],
+   "seconds": 2.8,
+   "acc45": 42.55630709155568
+  }
+ ],
+ "summary": {
+  "part1_identical_pulses": true,
+  "part2_reproduced": true
+ }
+}

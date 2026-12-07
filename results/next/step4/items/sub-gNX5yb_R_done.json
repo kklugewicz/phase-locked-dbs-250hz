@@ -1,0 +1,16 @@
+{
+ "item": "sub-gNX5yb_R",
+ "fc": 14.0,
+ "c": 0.6222222222222222,
+ "fpk": 14.0,
+ "hb": 2.5,
+ "hb_dev": 2.5,
+ "kalman_transparent_max_diff": {
+  "ref4096|off": 0.0,
+  "ref4096|cont": null,
+  "sync250|off": 6.394884621840902e-14,
+  "sync250|cont": null
+ },
+ "budget_rows_equal_step3_max_diff": 0.0,
+ "minutes": 1.4283680637677512
+}

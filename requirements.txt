@@ -1,0 +1,5 @@
+# Analysis scripts in work/ and pilot/ (ran on Python 3.13.14)
+numpy==2.5.1
+scipy==1.18.1
+pandas==3.0.3
+numba==0.68.1

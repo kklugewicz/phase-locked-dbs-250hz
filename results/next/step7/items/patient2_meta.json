@@ -1,0 +1,41 @@
+{
+ "id": "patient2",
+ "kind": "pilot",
+ "fc": 22.0,
+ "handling": "S8P",
+ "seed0": 991000,
+ "thr": {
+  "nro": 4.009087515947321,
+  "zc": 4.752517288873909,
+  "sogi": 8.02223707287737,
+  "ot": 8.805054485687151,
+  "echt": 5.283818073245923
+ },
+ "check": {
+  "nro|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  },
+  "nro|own75": {
+   "all_acc45": 0.0,
+   "pulses_per_s": -1.7763568394002505e-15,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  }
+ },
+ "sense_open_2nd": {
+  "nro": 0.4274567901234568,
+  "zc": 0.460641975308642,
+  "sogi": 0.4057777777777778,
+  "ot": 0.40701234567901234,
+  "echt": 0.40958024691358025
+ },
+ "n_blocks": 21,
+ "minutes": 0.2881869673728943
+}

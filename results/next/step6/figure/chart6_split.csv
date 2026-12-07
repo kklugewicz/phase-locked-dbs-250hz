@@ -1,0 +1,6 @@
+name,dev,curve,q,k,compute,sensing,stim,total,lo,hi,acc
+"250 Hz, no gate",sync250,none,100,1,2.7,2.02,20.67,25.4,8.1,76.27,48.95
+"250 Hz, fixed gate",sync250,fixed/nro,75,1,3.07,2.02,5.77,10.87,3.76,32.81,69.06
+"250 Hz, rising gate",sync250,rise/nro,75,1,3.06,2.02,3.38,8.47,3.04,25.61,76.93
+"4096 Hz, no gate",ref4096,none,100,1,44.02,2.41,22.84,69.27,22.57,224.36,48.09
+"4096 Hz, fixed gate",ref4096,fixed/nro,75,1,49.99,2.41,6.13,58.53,19.54,194.12,70.91

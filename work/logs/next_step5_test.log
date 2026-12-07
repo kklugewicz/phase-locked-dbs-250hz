@@ -1,0 +1,18 @@
+dataset1 sync250 fixed/nro: Q25 69.1% 13.3/s cov 99%, Q50 79.6% 7.7/s cov 97%, Q65 86.2% 4.5/s cov 82%, Q75 89.5% 3.0/s cov 73%, Q85 92.6% 1.6/s cov 62%, Q90 95.0% 1.0/s cov 52%, Q95 94.7% 0.6/s cov 42%
+dataset1 sync250 run10/nro: Q25 66.3% 15.0/s cov 100%, Q50 74.3% 9.8/s cov 98%, Q65 80.8% 6.8/s cov 97%, Q75 83.3% 4.7/s cov 88%, Q85 89.8% 2.7/s cov 73%, Q90 90.0% 1.8/s cov 64%, Q95 93.3% 0.9/s cov 45%
+dataset1 sync250 run30/nro: Q25 67.8% 14.4/s cov 99%, Q50 75.9% 9.1/s cov 98%, Q65 81.4% 6.0/s cov 91%, Q75 85.2% 3.9/s cov 81%, Q85 89.2% 2.0/s cov 65%, Q90 95.2% 1.2/s cov 61%, Q95 96.0% 0.6/s cov 44%
+dataset1 sync250 hyst/nro: Q25 63.9% 16.8/s cov 100%, Q50 75.1% 9.5/s cov 96%, Q65 79.6% 6.0/s cov 87%, Q75 82.3% 3.9/s cov 77%, Q85 85.7% 2.4/s cov 65%, Q90 88.2% 1.6/s cov 55%, Q95 93.1% 0.9/s cov 42%
+dataset1 sync250 minlen/nro: Q25 72.0% 7.5/s cov 84%, Q50 80.8% 3.2/s cov 57%, Q65 82.3% 1.5/s cov 42%, Q75 88.0% 0.8/s cov 36%, Q85 95.1% 0.3/s cov 21%, Q90 98.4% 0.3/s cov 19%, Q95 100.0% 0.1/s cov 12%
+dataset1 sync250 rise/nro: Q25 77.7% 7.3/s cov 95%, Q50 86.7% 4.4/s cov 95%, Q65 92.4% 2.7/s cov 83%, Q75 94.1% 1.7/s cov 73%, Q85 96.4% 1.0/s cov 62%, Q90 95.6% 0.6/s cov 50%, Q95 96.3% 0.4/s cov 37%
+dataset1 sync250 fixed/hil: Q25 65.2% 13.9/s cov 95%, Q50 69.7% 7.8/s cov 83%, Q65 73.9% 4.8/s cov 66%, Q75 78.6% 3.0/s cov 61%, Q85 79.3% 1.5/s cov 52%, Q90 84.4% 0.9/s cov 34%, Q95 89.9% 0.5/s cov 32%
+dataset1 sync250 fixed/rlp: Q25 65.0% 13.6/s cov 97%, Q50 70.4% 7.9/s cov 82%, Q65 76.4% 4.7/s cov 68%, Q75 79.4% 2.8/s cov 58%, Q85 83.7% 1.5/s cov 50%, Q90 85.0% 0.9/s cov 36%, Q95 90.2% 0.5/s cov 30%
+dataset1 sync250 fixed/snr: Q25 65.1% 13.8/s cov 96%, Q50 71.7% 7.5/s cov 84%, Q65 76.7% 4.9/s cov 66%, Q75 77.4% 3.3/s cov 62%, Q85 76.8% 1.7/s cov 51%, Q90 82.3% 1.1/s cov 38%, Q95 87.3% 0.3/s cov 20%
+dataset1 sync250 oracle: Q25 70.8% 13.1/s cov 99%, Q50 81.2% 6.6/s cov 100%, Q65 85.5% 4.6/s cov 100%, Q75 88.4% 2.8/s cov 100%, Q85 92.9% 1.5/s cov 66%, Q90 95.3% 0.9/s cov 45%, Q95 96.1% 0.5/s cov 34%
+dataset1 sync250 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': 0.0, 'fixed75_minus_step3_causal_b1': 0.0, 'none_minus_step3_none_acc': nan, 'none_minus_step3_none_pps': nan}
+dataset1 ref4096 fixed/nro: Q25 71.5% 14.0/s cov 99%, Q50 81.2% 7.8/s cov 96%, Q65 89.0% 4.6/s cov 88%, Q75 92.6% 2.9/s cov 75%, Q85 95.5% 1.5/s cov 63%, Q90 97.3% 0.9/s cov 52%, Q95 97.5% 0.5/s cov 43%
+dataset1 ref4096 run30/nro: Q25 69.5% 15.2/s cov 99%, Q50 77.0% 9.5/s cov 98%, Q65 86.0% 6.1/s cov 92%, Q75 89.8% 4.0/s cov 81%, Q85 93.0% 2.1/s cov 66%, Q90 97.2% 1.4/s cov 62%, Q95 98.1% 0.7/s cov 45%
+dataset1 ref4096 hyst/nro: Q25 64.2% 17.8/s cov 100%, Q50 75.9% 9.9/s cov 96%, Q65 82.5% 6.2/s cov 88%, Q75 87.7% 4.0/s cov 80%, Q85 89.2% 2.3/s cov 64%, Q90 91.3% 1.6/s cov 56%, Q95 95.0% 0.9/s cov 44%
+dataset1 ref4096 oracle: Q25 69.9% 14.1/s cov 100%, Q50 82.7% 7.0/s cov 100%, Q65 86.6% 4.8/s cov 100%, Q75 90.6% 2.9/s cov 100%, Q85 95.8% 1.5/s cov 67%, Q90 95.0% 0.9/s cov 45%, Q95 94.8% 0.6/s cov 34%
+dataset1 ref4096 check {'fixed75_minus_step3_causal_acc': 0.0, 'fixed75_minus_step3_causal_pps': 0.0, 'fixed75_minus_step3_causal_b1': 0.0, 'none_minus_step3_none_acc': nan, 'none_minus_step3_none_pps': nan}
+dataset1 done in 0.9 min
+worker done

@@ -1,0 +1,13 @@
+[E3_gating 1] ref4096 dataset1 fs 4096 bp lo4 trig nearest fe none art off off flag k 1 gate None w 12: b1 +39.8, test -7.6/53.9 w45 65.4% | oracle 90.8% | 21.8/s (37 s)
+[E3_gating 2] ref4096 dataset1 fs 4096 bp lo4 trig nearest fe none art off off flag k 1 gate causal w 12: b1 +32.2, test -1.0/23.0 w45 95.4% | oracle 98.8% | 2.9/s (58 s)
+[E3_gating 3] ref4096 dataset1 fs 4096 bp lo4 trig nearest fe none art cont off flag k 1 gate None w 12: b1 +39.7, test -7.3/53.8 w45 65.2% | oracle 90.7% | 21.7/s (40 s)
+[E3_gating 4] ref4096 dataset1 fs 4096 bp lo4 trig nearest fe none art cont off flag k 1 gate causal w 12: b1 +32.3, test -1.2/23.1 w45 95.2% | oracle 98.8% | 2.9/s (60 s)
+[E3_gating 5] sync250 dataset1 fs 250 bp lo4 trig predict fe percept art off off flag k 1 gate None w 12: b1 +62.0, test -8.1/53.0 w45 65.0% | oracle 88.2% | 20.3/s (3 s)
+[E3_gating 6] sync250 dataset1 fs 250 bp lo4 trig predict fe percept art off off flag k 1 gate causal w 12: b1 +53.8, test -0.6/25.7 w45 92.3% | oracle 95.1% | 2.8/s (4 s)
+[E3_gating 7] sync250 dataset1 fs 250 bp lo4 trig predict fe percept art cont off flag k 1 gate None w 12.0: b1 +59.9, test -5.9/60.9 w45 59.0% | oracle 81.3% | 20.1/s (3 s)
+[E3_gating 8] sync250 dataset1 fs 250 bp lo4 trig predict fe percept art cont off flag k 1 gate causal w 12.0: b1 +55.2, test -2.3/30.0 w45 87.1% | oracle 93.5% | 3.0/s (5 s)
+[E3_gating 9] async250 dataset1 fs 250 bp lo4 trig scheduled fe percept art off off flag k 1 gate None w 12: b1 +61.3, test -7.0/52.7 w45 65.4% | oracle 90.4% | 19.6/s (3 s)
+[E3_gating 10] async250 dataset1 fs 250 bp lo4 trig scheduled fe percept art off off flag k 1 gate causal w 12: b1 +55.1, test -1.7/26.1 w45 92.5% | oracle 97.4% | 2.9/s (4 s)
+[E3_gating 11] async250 dataset1 fs 250 bp lo4 trig scheduled fe percept art cont off flag k 1 gate None w 28.0: b1 +49.8, test -6.6/72.1 w45 50.3% | oracle 75.0% | 19.5/s (3 s)
+[E3_gating 12] async250 dataset1 fs 250 bp lo4 trig scheduled fe percept art cont off flag k 1 gate causal w 28.0: b1 +51.0, test +0.2/31.4 w45 87.7% | oracle 93.6% | 2.9/s (5 s)
+E3_gating done in 225 s

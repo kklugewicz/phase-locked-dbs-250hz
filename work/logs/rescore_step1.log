@@ -1,0 +1,12 @@
+zp band 20.0-25.0 Hz (fpk 22.50), fingerprints zp 14026.585457 c4096 8071.806091
+ship4096: 29 runs rescored
+port_4096n: 29 runs rescored
+port_4096n_noart: 8 runs rescored
+port_250orig: 8 runs rescored
+port_250n: 34 runs rescored
+port_250n_noart: 8 runs rescored
+port_250p: 8 runs rescored
+port_250p_noart: 8 runs rescored
+port_250n_ideal: 8 runs rescored
+wrote C:\Users\kylek\Documents\DSP Project\results\step1
+RESCORE EXIT 0

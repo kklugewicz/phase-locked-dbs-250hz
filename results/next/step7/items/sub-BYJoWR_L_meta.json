@@ -1,0 +1,41 @@
+{
+ "id": "sub-BYJoWR_L",
+ "kind": "hemi",
+ "fc": 12.5,
+ "handling": "S16P",
+ "seed0": 1031000,
+ "thr": {
+  "nro": 4.797934501376316,
+  "zc": 5.3532946058128985,
+  "sogi": 5.42492672743744,
+  "ot": 5.666306978017646,
+  "echt": 4.597732694382434
+ },
+ "check": {
+  "nro|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": -8.881784197001252e-16,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  },
+  "nro|own75": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  }
+ },
+ "sense_open_2nd": {
+  "nro": 0.29739130434782607,
+  "zc": 0.28391304347826085,
+  "sogi": 0.2921739130434783,
+  "ot": 0.2881739130434783,
+  "echt": 0.2817391304347826
+ },
+ "n_blocks": 12,
+ "minutes": 0.12336065371831258
+}

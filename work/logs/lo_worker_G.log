@@ -1,0 +1,35 @@
+
+##### lo_port_4096n  (model Estimationdataset1_fs4096_nearest_lo4, fs 4096, data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1.mat, Kalman window model default (12 ms), aim offset +0.000 deg)
+Simulating Estimationdataset1_fs4096_nearest_lo4 (target=1.5708, method=2, stop=60)...
+Simulation finished in 96.9 s
+  (1304 stim triggers)
+[lo_port_4096n 1/8] phase m2 tgt -180 w 12 off +0.0: 1260 pulses, own-ref +0.53, zp +35.69
+Simulating Estimationdataset1_fs4096_nearest_lo4 (target=2.3562, method=2, stop=60)...
+Simulation finished in 42.8 s
+  (1309 stim triggers)
+[lo_port_4096n 2/8] phase m2 tgt -135 w 12 off +0.0: 1264 pulses, own-ref -3.17, zp +33.64
+Simulating Estimationdataset1_fs4096_nearest_lo4 (target=-3.1416, method=2, stop=60)...
+Simulation finished in 46.9 s
+  (1301 stim triggers)
+[lo_port_4096n 3/8] phase m2 tgt -90 w 12 off +0.0: 1257 pulses, own-ref -0.82, zp +36.38
+Simulating Estimationdataset1_fs4096_nearest_lo4 (target=-2.3562, method=2, stop=60)...
+Simulation finished in 47.1 s
+  (1307 stim triggers)
+[lo_port_4096n 4/8] phase m2 tgt -45 w 12 off +0.0: 1263 pulses, own-ref +1.95, zp +38.91
+Simulating Estimationdataset1_fs4096_nearest_lo4 (target=-1.5708, method=2, stop=60)...
+Simulation finished in 46.0 s
+  (1306 stim triggers)
+[lo_port_4096n 5/8] phase m2 tgt 0 w 12 off +0.0: 1263 pulses, own-ref +1.67, zp +37.25
+Simulating Estimationdataset1_fs4096_nearest_lo4 (target=-0.7854, method=2, stop=60)...
+Simulation finished in 45.8 s
+  (1303 stim triggers)
+[lo_port_4096n 6/8] phase m2 tgt 45 w 12 off +0.0: 1258 pulses, own-ref -0.07, zp +34.56
+Simulating Estimationdataset1_fs4096_nearest_lo4 (target=0, method=2, stop=60)...
+Simulation finished in 46.3 s
+  (1314 stim triggers)
+[lo_port_4096n 7/8] phase m2 tgt 90 w 12 off +0.0: 1268 pulses, own-ref -1.28, zp +34.61
+Simulating Estimationdataset1_fs4096_nearest_lo4 (target=0.7854, method=2, stop=60)...
+Simulation finished in 47.7 s
+  (1296 stim triggers)
+[lo_port_4096n 8/8] phase m2 tgt 135 w 12 off +0.0: 1253 pulses, own-ref +1.22, zp +37.62
+WORKER G DONE

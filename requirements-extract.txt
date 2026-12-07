@@ -1,0 +1,2 @@
+# Extracting the LFP from the ds004998 .fif files (work/cohort_fetch.py, pilot/extract.py); a separate venv was used
+mne==1.13.2

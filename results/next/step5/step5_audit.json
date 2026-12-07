@@ -1,0 +1,51 @@
+{
+ "vs_step3_max_abs_diff_hemis": {
+  "sync250": {
+   "fixed75_minus_step3_causal_acc": 0.0,
+   "fixed75_minus_step3_causal_pps": 1.7763568394002505e-15,
+   "fixed75_minus_step3_causal_b1": 7.105427357601002e-15,
+   "none_minus_step3_none_acc": 7.105427357601002e-15,
+   "none_minus_step3_none_pps": 7.105427357601002e-15
+  },
+  "ref4096": {
+   "fixed75_minus_step3_causal_acc": 0.0,
+   "fixed75_minus_step3_causal_pps": 1.7763568394002505e-15,
+   "fixed75_minus_step3_causal_b1": 7.105427357601002e-15,
+   "none_minus_step3_none_acc": 7.105427357601002e-15,
+   "none_minus_step3_none_pps": 7.105427357601002e-15
+  }
+ },
+ "pilot_handling_chosen_here": {
+  "dataset1": {
+   "sync250": "S16P",
+   "ref4096": "S16P"
+  },
+  "patient2": {
+   "sync250": "S8P",
+   "ref4096": "S12P"
+  },
+  "patient2L": {
+   "sync250": "S16P",
+   "ref4096": "S12P"
+  }
+ },
+ "seeds": true,
+ "first_half_open_frac_nro_Q75": {
+  "min": 0.249993265993266,
+  "max": 0.2500689655172414
+ },
+ "every_curve_has_all_hemis": true,
+ "n_hemis": 34,
+ "n_patients": 19,
+ "oracle_coverage_q_le_75_min": 0.9222972972972974,
+ "scored_second_half_only": "asserted per run in next_step5.score (test.t.min() >= split)",
+ "n_bursts_min_max": [
+  37,
+  175
+ ],
+ "n_blocks_min_max": [
+  12,
+  38
+ ],
+ "minutes_total": 142.80496165355046
+}

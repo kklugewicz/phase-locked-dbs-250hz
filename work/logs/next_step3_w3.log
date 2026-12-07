@@ -1,0 +1,43 @@
+sub-2IU8mi_L ref4096 gate None: no artifact 59.2%, artifact S8P 50.0% (sd1 74), S12P 51.8% (sd1 73), S16P 50.2% (sd1 74), S20P 47.6% (sd1 79) -> S12P
+sub-2IU8mi_L ref4096 gate causal: no artifact 78.8%, artifact S8P 72.0% (sd1 45), S12P 73.1% (sd1 44), S16P 71.7% (sd1 45), S20P 69.2% (sd1 48) -> S12P
+sub-2IU8mi_L sync250 gate None: no artifact 59.1%, artifact S8P 50.1% (sd1 75), S12P 51.0% (sd1 73), S16P 51.6% (sd1 72), S20P 49.4% (sd1 76) -> S16P
+sub-2IU8mi_L sync250 gate causal: no artifact 76.5%, artifact S8P 70.2% (sd1 48), S12P 70.9% (sd1 46), S16P 70.6% (sd1 46), S20P 68.7% (sd1 48) -> S16P
+sub-2IU8mi_L sched250 gate None: no artifact 60.1%, artifact S8P 50.3% (sd1 74), S12P 50.7% (sd1 73), S16P 49.6% (sd1 75), S20P 47.6% (sd1 78) -> S12P
+sub-2IU8mi_L sched250 gate causal: no artifact 77.0%, artifact S8P 69.6% (sd1 48), S12P 70.7% (sd1 47), S16P 69.2% (sd1 48), S20P 66.9% (sd1 50) -> S12P
+sub-2IU8mi_L done in 1.6 min
+sub-AB2PeX_L ref4096 gate None: no artifact 55.8%, artifact S8P 46.1% (sd1 78), S12P 46.5% (sd1 76), S16P 45.2% (sd1 78), S20P 43.0% (sd1 82) -> S12P
+sub-AB2PeX_L ref4096 gate causal: no artifact 75.5%, artifact S8P 69.4% (sd1 46), S12P 70.1% (sd1 43), S16P 67.9% (sd1 45), S20P 64.7% (sd1 48) -> S12P
+sub-AB2PeX_L sync250 gate None: no artifact 56.0%, artifact S8P 46.3% (sd1 78), S12P 46.3% (sd1 77), S16P 46.0% (sd1 77), S20P 43.7% (sd1 79) -> S16P
+sub-AB2PeX_L sync250 gate causal: no artifact 72.9%, artifact S8P 67.6% (sd1 48), S12P 68.3% (sd1 47), S16P 66.5% (sd1 46), S20P 64.1% (sd1 49) -> S16P
+sub-AB2PeX_L sched250 gate None: no artifact 57.3%, artifact S8P 45.6% (sd1 78), S12P 45.9% (sd1 77), S16P 44.8% (sd1 79), S20P 42.8% (sd1 82) -> S12P
+sub-AB2PeX_L sched250 gate causal: no artifact 74.6%, artifact S8P 67.2% (sd1 48), S12P 66.1% (sd1 48), S16P 65.1% (sd1 48), S20P 63.7% (sd1 50) -> S12P
+sub-AB2PeX_L done in 1.6 min
+sub-FIyfdR_R ref4096 gate None: no artifact 56.0%, artifact S8P 43.7% (sd1 80), S12P 43.9% (sd1 82), S16P 40.8% (sd1 88), S20P 37.4% (sd1 97) -> S8P
+sub-FIyfdR_R ref4096 gate causal: no artifact 80.5%, artifact S8P 69.4% (sd1 52), S12P 70.0% (sd1 53), S16P 65.3% (sd1 64), S20P 56.3% (sd1 75) -> S8P
+sub-FIyfdR_R sync250 gate None: no artifact 56.1%, artifact S8P 44.6% (sd1 78), S12P 45.7% (sd1 79), S16P 43.9% (sd1 83), S20P 40.8% (sd1 91) -> S8P
+sub-FIyfdR_R sync250 gate causal: no artifact 78.1%, artifact S8P 67.4% (sd1 53), S12P 68.9% (sd1 54), S16P 65.7% (sd1 61), S20P 59.8% (sd1 73) -> S8P
+sub-FIyfdR_R sched250 gate None: no artifact 56.4%, artifact S8P 44.3% (sd1 81), S12P 43.8% (sd1 84), S16P 41.0% (sd1 90), S20P 37.5% (sd1 97) -> S8P
+sub-FIyfdR_R sched250 gate causal: no artifact 78.3%, artifact S8P 65.4% (sd1 57), S12P 65.1% (sd1 63), S16P 58.6% (sd1 71), S20P 53.2% (sd1 80) -> S8P
+sub-FIyfdR_R done in 1.4 min
+sub-i4oK0F_R ref4096 gate None: no artifact 60.3%, artifact S8P 54.1% (sd1 72), S12P 56.0% (sd1 68), S16P 56.1% (sd1 69), S20P 53.9% (sd1 70) -> S12P
+sub-i4oK0F_R ref4096 gate causal: no artifact 82.9%, artifact S8P 77.6% (sd1 40), S12P 80.6% (sd1 37), S16P 80.0% (sd1 37), S20P 78.0% (sd1 39) -> S16P
+sub-i4oK0F_R sync250 gate None: no artifact 61.0%, artifact S8P 55.1% (sd1 71), S12P 56.5% (sd1 68), S16P 57.4% (sd1 67), S20P 55.7% (sd1 68) -> S16P
+sub-i4oK0F_R sync250 gate causal: no artifact 81.5%, artifact S8P 75.2% (sd1 43), S12P 77.8% (sd1 40), S16P 79.1% (sd1 38), S20P 77.4% (sd1 39) -> S16P
+sub-i4oK0F_R sched250 gate None: no artifact 61.3%, artifact S8P 54.9% (sd1 70), S12P 56.7% (sd1 68), S16P 56.4% (sd1 67), S20P 54.3% (sd1 71) -> S16P
+sub-i4oK0F_R sched250 gate causal: no artifact 82.0%, artifact S8P 76.5% (sd1 42), S12P 78.2% (sd1 40), S16P 77.4% (sd1 39), S20P 74.9% (sd1 41) -> S16P
+sub-i4oK0F_R done in 1.3 min
+sub-oLNpHd_R ref4096 gate None: no artifact 54.8%, artifact S8P 43.6% (sd1 84), S12P 44.4% (sd1 84), S16P 42.5% (sd1 88), S20P 40.6% (sd1 92) -> S8P
+sub-oLNpHd_R ref4096 gate causal: no artifact 72.3%, artifact S8P 66.3% (sd1 51), S12P 66.8% (sd1 50), S16P 65.1% (sd1 53), S20P 62.0% (sd1 56) -> S12P
+sub-oLNpHd_R sync250 gate None: no artifact 54.3%, artifact S8P 43.5% (sd1 84), S12P 43.4% (sd1 84), S16P 42.9% (sd1 86), S20P 40.9% (sd1 91) -> S8P
+sub-oLNpHd_R sync250 gate causal: no artifact 69.6%, artifact S8P 63.5% (sd1 54), S12P 63.0% (sd1 53), S16P 62.5% (sd1 55), S20P 59.8% (sd1 58) -> S12P
+sub-oLNpHd_R sched250 gate None: no artifact 55.6%, artifact S8P 42.8% (sd1 85), S12P 42.4% (sd1 88), S16P 42.0% (sd1 90), S20P 41.0% (sd1 91) -> S8P
+sub-oLNpHd_R sched250 gate causal: no artifact 71.8%, artifact S8P 64.0% (sd1 54), S12P 63.0% (sd1 55), S16P 61.7% (sd1 57), S20P 60.3% (sd1 58) -> S8P
+sub-oLNpHd_R done in 2.4 min
+sub-VopvKx_L ref4096 gate None: no artifact 57.9%, artifact S8P 47.3% (sd1 75), S12P 46.7% (sd1 77), S16P 43.8% (sd1 81), S20P 40.7% (sd1 86) -> S8P
+sub-VopvKx_L ref4096 gate causal: no artifact 76.8%, artifact S8P 68.9% (sd1 48), S12P 67.6% (sd1 49), S16P 63.4% (sd1 53), S20P 59.2% (sd1 57) -> S8P
+sub-VopvKx_L sync250 gate None: no artifact 57.5%, artifact S8P 47.9% (sd1 75), S12P 47.3% (sd1 75), S16P 45.6% (sd1 77), S20P 42.8% (sd1 82) -> S8P
+sub-VopvKx_L sync250 gate causal: no artifact 74.4%, artifact S8P 67.0% (sd1 50), S12P 66.7% (sd1 51), S16P 63.4% (sd1 53), S20P 60.0% (sd1 57) -> S8P
+sub-VopvKx_L sched250 gate None: no artifact 58.2%, artifact S8P 46.8% (sd1 76), S12P 45.5% (sd1 78), S16P 43.2% (sd1 81), S20P 41.2% (sd1 85) -> S8P
+sub-VopvKx_L sched250 gate causal: no artifact 74.5%, artifact S8P 65.4% (sd1 52), S12P 63.4% (sd1 53), S16P 60.5% (sd1 56), S20P 58.6% (sd1 60) -> S8P
+sub-VopvKx_L done in 1.8 min
+worker done

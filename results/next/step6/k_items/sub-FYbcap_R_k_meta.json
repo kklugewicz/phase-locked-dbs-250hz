@@ -1,0 +1,28 @@
+{
+ "id": "sub-FYbcap_R",
+ "check": {
+  "sync250|none": {
+   "all_acc45": -7.105427357601002e-15,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "all_sd": 0.0
+  },
+  "sync250|fixed/nro": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "all_sd": 0.0
+  },
+  "ref4096|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "all_sd": 0.0
+  }
+ },
+ "n_blocks": 38,
+ "minutes": 0.5492866396903991
+}

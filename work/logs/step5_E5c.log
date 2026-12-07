@@ -1,0 +1,9 @@
+[E5c_patient2_4096fe 1] ref4096p patient2 fs 4096 bp lo4 trig nearest fe percept art off off flag k 1 gate None w 12: b1 +16.5, test +3.9/87.4 w45 43.4% | oracle 53.7% | 22.1/s (127 s)
+[E5c_patient2_4096fe 2] ref4096p patient2 fs 4096 bp lo4 trig nearest fe percept art off off flag k 1 gate causal w 12: b1 +11.5, test +5.6/67.4 w45 55.1% | oracle 62.3% | 11.6/s (184 s)
+[E5c_patient2_4096fe 3] ref4096p patient2 fs 4096 bp lo4 trig nearest fe percept art cont off flag k 1 gate None w 12: b1 +16.6, test +3.8/88.1 w45 42.6% | oracle 52.1% | 22.1/s (109 s)
+[E5c_patient2_4096fe 4] ref4096p patient2 fs 4096 bp lo4 trig nearest fe percept art cont off flag k 1 gate causal w 12: b1 +11.4, test +6.6/67.5 w45 55.1% | oracle 62.0% | 11.5/s (151 s)
+[E5c_patient2_4096fe 5] ref4096p patient2L fs 4096 bp lo4 trig nearest fe percept art off off flag k 1 gate None w 12: b1 +22.7, test -2.5/68.2 w45 55.9% | oracle 74.7% | 15.5/s (91 s)
+[E5c_patient2_4096fe 6] ref4096p patient2L fs 4096 bp lo4 trig nearest fe percept art cont off flag k 1 gate None w 12: b1 +21.2, test -1.4/69.2 w45 54.9% | oracle 73.9% | 15.6/s (98 s)
+[E5c_patient2_4096fe 7] ref4096p patient2_16 fs 4096 bp lo4 trig nearest fe percept art off off flag k 1 gate None w 12: b1 +14.5, test +2.8/68.4 w45 56.3% | oracle 71.6% | 16.1/s (91 s)
+[E5c_patient2_4096fe 8] ref4096p patient2_16 fs 4096 bp lo4 trig nearest fe percept art cont off flag k 1 gate None w 12: b1 +14.2, test +3.0/69.0 w45 55.5% | oracle 70.8% | 16.2/s (97 s)
+E5c_patient2_4096fe done in 949 s

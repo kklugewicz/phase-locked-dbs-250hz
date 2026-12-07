@@ -1,0 +1,42 @@
+{
+ "nro_vs_fastloop|sync250|gate False": {
+  "same_pulses": true,
+  "n_pulses": 6526,
+  "max_phase_diff": 0.0,
+  "max_amp_diff": 0.0
+ },
+ "nro_vs_fastloop|sync250|gate True": {
+  "same_pulses": true,
+  "n_pulses": 1822,
+  "max_phase_diff": 0.0,
+  "max_amp_diff": 0.0
+ },
+ "nro_vs_fastloop|ref4096|gate False": {
+  "same_pulses": true,
+  "n_pulses": 7335,
+  "max_phase_diff": 0.0,
+  "max_amp_diff": 0.0
+ },
+ "nro_vs_fastloop|ref4096|gate True": {
+  "same_pulses": true,
+  "n_pulses": 1911,
+  "max_phase_diff": 0.0,
+  "max_amp_diff": 0.0
+ },
+ "zc_vs_pilot": {
+  "max_abs_rad": 1.343791744545797e-11,
+  "n": 74251
+ },
+ "sogi_vs_pilot": {
+  "max_abs_rad": 7.738254481637341e-14,
+  "n": 74251
+ },
+ "ot_vs_pilot": {
+  "max_abs_rad": 1.021405182655144e-14,
+  "n": 74251
+ },
+ "echt_vs_pilot": {
+  "max_abs_rad": 8.820721930646869e-14,
+  "n": 74251
+ }
+}

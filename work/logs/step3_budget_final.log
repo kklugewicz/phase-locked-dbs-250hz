@@ -1,0 +1,181 @@
+                   tag   fs  width_ms     n  estimator_mean  estimator_sd  NRO_mean  NRO_sd  art_blank_mean  art_blank_sd  e_zp_deg_mean  e_zp_deg_sd  max_abs_art_blank
+         s3_port_4096n 4096      12.0 10023           -1.44         23.32      0.12    6.57           -1.62         23.20          93.95       104.62             179.99
+   s3_port_4096n_noart 4096      12.0 10034           -1.41         23.57      0.13    6.66           -1.59         23.41          94.38       104.74             179.77
+s3_port_4096n_noart_w1 4096       0.3 10046            0.16          6.23      0.16    6.23           -0.00         -0.00          96.25       103.35               0.00
+          s3_port_250p  250      28.0  9469          -12.52         48.07     -0.06    5.87          -12.74         48.49         113.72       113.92             179.79
+    s3_port_250p_noart  250      12.0  9553           -1.22         21.06      0.04    5.95           -1.35         20.94         120.39       105.62             178.31
+s3_port_250p_noart_w28  250      28.0  9438          -11.25         46.72     -0.02    5.69          -11.65         46.98         116.43       113.28             179.81
+ s3_port_250p_noart_w1  250       6.0  9580            0.08          5.01      0.08    5.01           -0.00         -0.00         124.48       104.28               0.00
+          s3_port_250n  250      28.0  9784          -11.86         49.63      0.07    5.62          -12.29         49.81         144.66       116.86             179.86
+    s3_port_250n_noart  250      12.0  9885           -1.37         21.64      0.05    5.80           -1.57         21.51         154.14       107.11             178.88
+s3_port_250n_noart_w28  250      28.0  9782          -12.23         46.99      0.09    5.96          -12.49         47.27         148.72       115.54             179.88
+ s3_port_250n_noart_w1  250       6.0  9873            0.15          5.15      0.15    5.15            0.00         -0.00         156.92       105.55               0.00
+ s3_port_250n_idealfix  250      28.0  9869          -10.95         68.87     -0.10    5.73          -11.30         68.81         119.99       124.45             179.95
+                                            condition    n  chain_mean  chain_sd  zp_total_mean  zp_total_sd  c4096_total_mean  c4096_total_sd  chain_predicted
+                port_250n (causal anti-alias, step 1) 9784       31.29      5.52         144.66       116.86             50.77           51.16            31.07
+port_250n_ideal (Elliot, labels 3.76 ms late, step 1) 9807       27.94      3.93         141.04       122.66             46.11           70.90            27.83
+   s3_port_250n_idealfix (same model, correct labels) 9869       -1.24      1.32         119.99       124.45             19.22           69.80            -1.30
+{
+ "fpk": 22.5,
+ "check_cheby10_4096_vs_model_rel_err": 3.38425846214498e-08,
+ "check_250causal_is_aa_sampled_rel_err": 1.2740231610202259e-12,
+ "check_cheby10_250_vs_model_rel_err": 8.020036722215158e-13,
+ "ideal_data_timing": {
+  "rel_err_at_file_label": 0.5202247928153574,
+  "rel_err_at_resample_time": 0.011727010886207392,
+  "best_shift_ms": -3.7599999999999993,
+  "expected_shift_ms": -3.755859375,
+  "lag_deg_at_fpk": 30.455999999999992
+ },
+ "predictions": {
+  "bandpass": [
+   86.22167366909501,
+   106.04630333600659,
+   0.22811964661523149
+  ],
+  "AA": [
+   32.36802174205736,
+   4.525860024279893,
+   0.999247173472914
+  ],
+  "BP250": [
+   -1.2957577061857373,
+   1.1353865084142725,
+   0.9999654109075063
+  ],
+  "chain": [
+   31.071014724268455,
+   4.762558198693257,
+   0.999154723607953
+  ],
+  "chain_ideal": [
+   27.82747276846969,
+   4.325862526276052,
+   0.9993205344137106
+  ],
+  "chain_ideal_if_labels_were_right": [
+   -1.2957572289568962,
+   1.1353875544424492,
+   0.9999654108376244
+  ],
+  "at_fpk": {
+   "aa_phase": -33.86633221217428,
+   "bp4096_phase": -134.19406659955214,
+   "bp250_phase": -132.63885379136323,
+   "bp4096_group_delay_ms": 264.7219013922401
+  }
+ },
+ "continuous": {
+  "bandpass": [
+   88.04967857577876,
+   103.78811705915555,
+   0.19385102106222607
+  ],
+  "AA": [
+   32.467078292898165,
+   4.640080784197529,
+   0.9967261111159981
+  ],
+  "chain": [
+   31.214909384135755,
+   4.85894971085037,
+   0.99641054148218
+  ],
+  "BP250": [
+   -1.2435317468657368,
+   1.4723165316714262,
+   0.9996698924747632
+  ]
+ },
+ "truth_IF_quantiles_Hz": [
+  19.805397705324697,
+  21.53178597950244,
+  22.24237250774298,
+  22.961957489799765,
+  24.76646822377926
+ ],
+ "telescoping_max_err_deg": 1.7053025658242404e-13,
+ "check_c4096_vs_offline_bp4096_deg": 0.00145741866070933,
+ "kalman_AR2_resonance_Hz": {
+  "4096": 26.50684069744594,
+  "250": 26.506840697525718
+ },
+ "blanking_drift_pred_deg": {
+  "4096Hz_12ms": 16.903859192350065,
+  "250Hz_12ms": 11.539701208874067,
+  "250Hz_28ms": 34.6191036266222
+ }
+}
+             tag   fs    rule      term     n  median_IF_Hz  predicted_mean  measured_mean  predicted_sd  measured_sd  measured_R  review_first_sample_mean
+        ship4096 4096 shipped     quant  9498         22.24           -0.17          -0.13          0.56         0.58        1.00                      0.98
+        ship4096 4096 shipped     delay  9498         22.24            1.95           1.92          0.00         0.47        1.00                       NaN
+        ship4096 4096 shipped estimator  9498         22.24             NaN          -1.41           NaN        22.87        0.92                       NaN
+        ship4096 4096 shipped     chain  9498         22.24            0.00           0.00          0.00        -0.00        1.00                       NaN
+        ship4096 4096 shipped        AA  9498         22.24            0.00           0.00          0.00        -0.00        1.00                       NaN
+        ship4096 4096 shipped     BP250  9498         22.24            0.00           0.00          0.00        -0.00        1.00                       NaN
+        ship4096 4096 shipped  bandpass  9498         22.24           86.22          90.32        106.05       103.21        0.20                       NaN
+        ship4096 4096 shipped     TOTAL  9498         22.24           88.01          92.65           NaN       104.55        0.19                       NaN
+      port_4096n 4096 nearest     quant 10023         22.24            0.00          -0.01          0.56         0.63        1.00                      0.98
+      port_4096n 4096 nearest     delay 10023         22.24            1.95           1.98          0.00         0.87        1.00                       NaN
+      port_4096n 4096 nearest estimator 10023         22.24             NaN          -1.44           NaN        23.32        0.92                       NaN
+      port_4096n 4096 nearest     chain 10023         22.24            0.00           0.00          0.00        -0.00        1.00                       NaN
+      port_4096n 4096 nearest        AA 10023         22.24            0.00           0.00          0.00        -0.00        1.00                       NaN
+      port_4096n 4096 nearest     BP250 10023         22.24            0.00           0.00          0.00        -0.00        1.00                       NaN
+      port_4096n 4096 nearest  bandpass 10023         22.24           86.22          90.95        106.05       103.31        0.20                       NaN
+      port_4096n 4096 nearest     TOTAL 10023         22.24           88.18          93.95           NaN       104.62        0.19                       NaN
+port_4096n_noart 4096 nearest     quant 10034         22.24            0.00          -0.00          0.56         0.59        1.00                      0.98
+port_4096n_noart 4096 nearest     delay 10034         22.24            1.95           1.97          0.00         0.67        1.00                       NaN
+port_4096n_noart 4096 nearest estimator 10034         22.24             NaN          -1.41           NaN        23.57        0.92                       NaN
+port_4096n_noart 4096 nearest     chain 10034         22.24            0.00           0.00          0.00        -0.00        1.00                       NaN
+port_4096n_noart 4096 nearest        AA 10034         22.24            0.00           0.00          0.00        -0.00        1.00                       NaN
+port_4096n_noart 4096 nearest     BP250 10034         22.24            0.00           0.00          0.00        -0.00        1.00                       NaN
+port_4096n_noart 4096 nearest  bandpass 10034         22.24           86.22          90.97        106.05       103.35        0.20                       NaN
+port_4096n_noart 4096 nearest     TOTAL 10034         22.24           88.18          94.38           NaN       104.74        0.19                       NaN
+    port_250orig  250 shipped     quant   705         22.23            0.00           0.05          0.66         0.68        1.00                     16.01
+    port_250orig  250 shipped     delay   705         22.23           32.01          31.24          0.00         5.30        1.00                       NaN
+    port_250orig  250 shipped estimator   705         22.23             NaN           0.11           NaN        17.67        0.95                       NaN
+    port_250orig  250 shipped     chain   705         22.23           31.07          31.49          4.76         6.32        0.99                       NaN
+    port_250orig  250 shipped        AA   705         22.23           32.37          32.68          4.53         5.87        0.99                       NaN
+    port_250orig  250 shipped     BP250   705         22.23           -1.30          -1.20          1.14         1.89        1.00                       NaN
+    port_250orig  250 shipped  bandpass   705         22.23           86.22          90.24        106.05       104.59        0.19                       NaN
+    port_250orig  250 shipped     TOTAL   705         22.23          149.31         149.35           NaN       107.56        0.17                       NaN
+       port_250n  250 nearest     quant  9784         22.24            0.00          -0.31          9.24         9.22        0.99                     16.01
+       port_250n  250 nearest     delay  9784         22.24           32.02          31.55          0.00         4.84        1.00                       NaN
+       port_250n  250 nearest estimator  9784         22.24             NaN         -11.86           NaN        49.63        0.69                       NaN
+       port_250n  250 nearest     chain  9784         22.24           31.07          31.29          4.76         5.52        1.00                       NaN
+       port_250n  250 nearest        AA  9784         22.24           32.37          32.55          4.53         5.26        1.00                       NaN
+       port_250n  250 nearest     BP250  9784         22.24           -1.30          -1.24          1.14         1.51        1.00                       NaN
+       port_250n  250 nearest  bandpass  9784         22.24           86.22          89.31        106.05       103.42        0.20                       NaN
+       port_250n  250 nearest     TOTAL  9784         22.24          149.32         144.66           NaN       116.86        0.12                       NaN
+ port_250n_noart  250 nearest     quant  9885         22.24            0.00          -0.20          9.24         9.18        0.99                     16.01
+ port_250n_noart  250 nearest     delay  9885         22.24           32.03          31.75          0.00         5.06        1.00                       NaN
+ port_250n_noart  250 nearest estimator  9885         22.24             NaN          -1.37           NaN        21.64        0.93                       NaN
+ port_250n_noart  250 nearest     chain  9885         22.24           31.07          31.42          4.76         4.87        1.00                       NaN
+ port_250n_noart  250 nearest        AA  9885         22.24           32.37          32.67          4.53         4.64        1.00                       NaN
+ port_250n_noart  250 nearest     BP250  9885         22.24           -1.30          -1.23          1.14         1.69        1.00                       NaN
+ port_250n_noart  250 nearest  bandpass  9885         22.24           86.22          90.56        106.05       102.91        0.20                       NaN
+ port_250n_noart  250 nearest     TOTAL  9885         22.24          149.32         154.14           NaN       107.11        0.17                       NaN
+       port_250p  250 predict     quant  9469         22.24          -32.03         -32.14          9.25         9.88        0.99                     16.01
+       port_250p  250 predict     delay  9469         22.24           32.03          31.68          0.00         5.08        1.00                       NaN
+       port_250p  250 predict estimator  9469         22.24             NaN         -12.52           NaN        48.07        0.70                       NaN
+       port_250p  250 predict     chain  9469         22.24           31.07          31.28          4.76         4.71        1.00                       NaN
+       port_250p  250 predict        AA  9469         22.24           32.37          32.54          4.53         4.22        1.00                       NaN
+       port_250p  250 predict     BP250  9469         22.24           -1.30          -1.24          1.14         2.08        1.00                       NaN
+       port_250p  250 predict  bandpass  9469         22.24           86.22          88.57        106.05       103.79        0.19                       NaN
+       port_250p  250 predict     TOTAL  9469         22.24          117.29         113.72           NaN       113.92        0.14                       NaN
+ port_250p_noart  250 predict     quant  9553         22.24          -32.03         -32.38          9.25         9.99        0.98                     16.02
+ port_250p_noart  250 predict     delay  9553         22.24           32.03          31.79          0.00         4.69        1.00                       NaN
+ port_250p_noart  250 predict estimator  9553         22.24             NaN          -1.22           NaN        21.06        0.93                       NaN
+ port_250p_noart  250 predict     chain  9553         22.24           31.07          31.46          4.76         4.30        1.00                       NaN
+ port_250p_noart  250 predict        AA  9553         22.24           32.37          32.70          4.53         4.09        1.00                       NaN
+ port_250p_noart  250 predict     BP250  9553         22.24           -1.30          -1.24          1.14         1.19        1.00                       NaN
+ port_250p_noart  250 predict  bandpass  9553         22.24           86.22          90.87        106.05       102.97        0.20                       NaN
+ port_250p_noart  250 predict     TOTAL  9553         22.24          117.29         120.39           NaN       105.62        0.18                       NaN
+ port_250n_ideal  250 nearest     quant  9807         22.24            0.00           0.01          9.24         9.26        0.99                     16.01
+ port_250n_ideal  250 nearest     delay  9807         22.24           32.03          31.70          0.00         5.26        1.00                       NaN
+ port_250n_ideal  250 nearest estimator  9807         22.24             NaN         -13.87           NaN        69.88        0.48                       NaN
+ port_250n_ideal  250 nearest     chain  9807         22.24           27.83          27.94          4.33         3.93        1.00                       NaN
+ port_250n_ideal  250 nearest        AA  9807         22.24            0.00          32.48          0.00         4.20        1.00                       NaN
+ port_250n_ideal  250 nearest     BP250  9807         22.24             NaN          -4.54           NaN         1.55        1.00                       NaN
+ port_250n_ideal  250 nearest  bandpass  9807         22.24           86.22          88.50        106.05       103.69        0.19                       NaN
+ port_250n_ideal  250 nearest     TOTAL  9807         22.24          146.07         141.04           NaN       122.66        0.10                       NaN

@@ -1,0 +1,193 @@
+[Warning: Cannot find built-in block of type 'Buffer' referenced by 'Estimationdataset1/Amplitude Estimation/Hilbert+AR1/Buffer'. To use this block, install one of the following
+products:
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','DS')">DSP System Toolbox</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','HW')">SoC Blockset</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','VT')">Vision HDL Toolbox</a>] 
+[> In load_system>i_load_system (line 44)
+In load_system (line 20)
+In make_compat_model (line 24)
+In validate_compat (line 7)] 
+[Warning: Cannot find built-in block of type 'Buffer' referenced by 'Estimationdataset1/Amplitude Estimation/Moving window/Buffer'. To use this block, install one of the following
+products:
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','DS')">DSP System Toolbox</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','HW')">SoC Blockset</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','VT')">Vision HDL Toolbox</a>] 
+[> In load_system>i_load_system (line 44)
+In load_system (line 20)
+In make_compat_model (line 24)
+In validate_compat (line 7)] 
+[Warning: Cannot find built-in block of type 'Buffer' referenced by 'Estimationdataset1/Phase Estimation/Hilbert+AR/Buffer'. To use this block, install one of the following
+products:
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','DS')">DSP System Toolbox</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','HW')">SoC Blockset</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','VT')">Vision HDL Toolbox</a>] 
+[> In load_system>i_load_system (line 44)
+In load_system (line 20)
+In make_compat_model (line 24)
+In validate_compat (line 7)] 
+replaced Estimationdataset1/Phase Estimation/Hilbert+AR/Buffer (N=500, latency 1)
+replaced Estimationdataset1/Amplitude Estimation/Hilbert+AR1/Buffer (N=500, latency 1)
+replaced Estimationdataset1/Amplitude Estimation/Moving window/Buffer (N=800, latency 1)
+A copy of the original file "Estimationdataset1.slx" has been created because it was last saved in an earlier version of Simulink. To recover the original version, rename the file "Estimationdataset1.slx.r2023b" as "Estimationdataset1.slx".
+
+You can turn this feature off using the <a href="matlab:slprivate('showprefs')">Simulink Preferences</a>. Click <a href="matlab:Simulink.internal.setPreferenceFlag('SimulinkShowPersistentBackupNotification', false)">here</a> if you don't want to see this message again.
+compat model saved: C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\Estimationdataset1.slx
+Built Estimationdataset1_fs4096 (9 changes); data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1_fs4096_causal.mat
+Simulating Estimationdataset1_fs4096 (target=1.5708, method=2, stop=60)...
+Simulation finished in 43.1 s
+  (1298 stim triggers)
+
+=== method 2 | target 90 deg (model conv.) = -180 deg (paper conv.) | 1253 pulses (21.6 Hz), beta peak 22.5 Hz
+  [ref] bias   0.24 deg (signed   +0.2)  std  22.18 deg | acc +/-30 89.3%  +/-45 93.8%  +/-90 98.6% | amp>2: +/-30 97.8%
+  [zp ] bias  87.22 deg (signed  +87.2)  std 106.02 deg | acc +/-30 15.6%  +/-45 25.5%  +/-90 51.2% | amp>2: +/-30 15.1%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  1.92% | blank+interp  4.71% | hold  6.36% | zero 21.08% | none 3903%
+    beta envelope     : Kalman 13.69% | blank+interp  9.48% | hold 15.32% | zero 26.76% | none 4446%
+    corr(Kalman+bandpass, clean+bandpass) = 0.969
+Simulating Estimationdataset1_fs4096 (target=2.3562, method=2, stop=60)...
+Simulation finished in 37.3 s
+  (1287 stim triggers)
+
+=== method 2 | target 135 deg (model conv.) = -135 deg (paper conv.) | 1243 pulses (21.4 Hz), beta peak 22.5 Hz
+  [ref] bias   1.06 deg (signed   -1.1)  std  22.70 deg | acc +/-30 89.9%  +/-45 94.7%  +/-90 98.1% | amp>2: +/-30 98.0%
+  [zp ] bias  88.14 deg (signed  +88.1)  std 107.29 deg | acc +/-30 16.7%  +/-45 23.6%  +/-90 51.2% | amp>2: +/-30 16.6%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  3.93% | blank+interp  4.84% | hold  4.50% | zero 20.12% | none 3982%
+    beta envelope     : Kalman 13.84% | blank+interp  9.31% | hold 14.97% | zero 25.47% | none 4535%
+    corr(Kalman+bandpass, clean+bandpass) = 0.966
+Simulating Estimationdataset1_fs4096 (target=-3.1416, method=2, stop=60)...
+Simulation finished in 36.7 s
+  (790 stim triggers)
+
+=== method 2 | target -180 deg (model conv.) = -90 deg (paper conv.) | 762 pulses (13.1 Hz), beta peak 22.5 Hz
+  [ref] bias   0.86 deg (signed   +0.9)  std  21.12 deg | acc +/-30 90.4%  +/-45 95.7%  +/-90 98.4% | amp>2: +/-30 98.1%
+  [zp ] bias  89.30 deg (signed  +89.3)  std 104.30 deg | acc +/-30 16.8%  +/-45 25.2%  +/-90 52.6% | amp>2: +/-30 15.9%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  2.00% | blank+interp  2.12% | hold  3.02% | zero  9.44% | none 2577%
+    beta envelope     : Kalman 11.42% | blank+interp  6.46% | hold 12.23% | zero 17.17% | none 2742%
+    corr(Kalman+bandpass, clean+bandpass) = 0.976
+Simulating Estimationdataset1_fs4096 (target=-2.3562, method=2, stop=60)...
+Simulation finished in 37.7 s
+  (1287 stim triggers)
+
+=== method 2 | target -135 deg (model conv.) = -45 deg (paper conv.) | 1244 pulses (21.4 Hz), beta peak 22.5 Hz
+  [ref] bias   0.09 deg (signed   +0.1)  std  22.36 deg | acc +/-30 88.8%  +/-45 94.4%  +/-90 98.6% | amp>2: +/-30 97.0%
+  [zp ] bias 100.05 deg (signed +100.0)  std 102.36 deg | acc +/-30 13.3%  +/-45 21.8%  +/-90 49.0% | amp>2: +/-30 12.0%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  1.78% | blank+interp  3.59% | hold  7.24% | zero 18.27% | none 3947%
+    beta envelope     : Kalman 14.80% | blank+interp  9.12% | hold 16.43% | zero 25.90% | none 4488%
+    corr(Kalman+bandpass, clean+bandpass) = 0.964
+Simulating Estimationdataset1_fs4096 (target=-1.5708, method=2, stop=60)...
+Simulation finished in 38.0 s
+  (1301 stim triggers)
+
+=== method 2 | target -90 deg (model conv.) = 0 deg (paper conv.) | 1257 pulses (21.7 Hz), beta peak 22.5 Hz
+  [ref] bias   2.07 deg (signed   +2.1)  std  22.85 deg | acc +/-30 88.3%  +/-45 93.9%  +/-90 98.3% | amp>2: +/-30 96.4%
+  [zp ] bias  96.10 deg (signed  +96.1)  std 105.30 deg | acc +/-30 15.5%  +/-45 23.5%  +/-90 49.2% | amp>2: +/-30 15.7%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  2.56% | blank+interp  6.31% | hold  9.14% | zero 20.48% | none 3961%
+    beta envelope     : Kalman 14.39% | blank+interp 10.37% | hold 15.94% | zero 26.68% | none 4506%
+    corr(Kalman+bandpass, clean+bandpass) = 0.965
+Simulating Estimationdataset1_fs4096 (target=-0.7854, method=2, stop=60)...
+Simulation finished in 37.6 s
+  (1295 stim triggers)
+
+=== method 2 | target -45 deg (model conv.) = 45 deg (paper conv.) | 1251 pulses (21.6 Hz), beta peak 22.5 Hz
+  [ref] bias   0.38 deg (signed   +0.4)  std  23.06 deg | acc +/-30 87.6%  +/-45 93.6%  +/-90 98.6% | amp>2: +/-30 96.3%
+  [zp ] bias  93.98 deg (signed  +94.0)  std 102.79 deg | acc +/-30 15.5%  +/-45 23.8%  +/-90 50.0% | amp>2: +/-30 15.9%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  1.40% | blank+interp  5.23% | hold  4.84% | zero 21.18% | none 3927%
+    beta envelope     : Kalman 14.01% | blank+interp  9.03% | hold 13.76% | zero 26.71% | none 4499%
+    corr(Kalman+bandpass, clean+bandpass) = 0.965
+Simulating Estimationdataset1_fs4096 (target=0, method=2, stop=60)...
+Simulation finished in 37.2 s
+  (1280 stim triggers)
+
+=== method 2 | target 0 deg (model conv.) = 90 deg (paper conv.) | 1237 pulses (21.3 Hz), beta peak 22.5 Hz
+  [ref] bias   0.15 deg (signed   -0.2)  std  22.84 deg | acc +/-30 88.0%  +/-45 94.3%  +/-90 98.2% | amp>2: +/-30 97.3%
+  [zp ] bias  94.63 deg (signed  +94.6)  std 104.92 deg | acc +/-30 15.9%  +/-45 23.2%  +/-90 49.8% | amp>2: +/-30 15.0%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  2.56% | blank+interp  3.49% | hold  5.20% | zero 19.88% | none 3924%
+    beta envelope     : Kalman 14.12% | blank+interp  8.78% | hold 14.82% | zero 26.31% | none 4539%
+    corr(Kalman+bandpass, clean+bandpass) = 0.966
+Simulating Estimationdataset1_fs4096 (target=0.7854, method=2, stop=60)...
+Simulation finished in 36.8 s
+  (1294 stim triggers)
+
+=== method 2 | target 45 deg (model conv.) = 135 deg (paper conv.) | 1251 pulses (21.6 Hz), beta peak 22.5 Hz
+  [ref] bias   0.73 deg (signed   +0.7)  std  24.98 deg | acc +/-30 87.9%  +/-45 93.4%  +/-90 97.6% | amp>2: +/-30 97.1%
+  [zp ] bias  89.57 deg (signed  +89.6)  std 102.87 deg | acc +/-30 17.1%  +/-45 25.7%  +/-90 50.5% | amp>2: +/-30 17.4%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  1.92% | blank+interp  5.35% | hold  9.22% | zero 20.78% | none 3941%
+    beta envelope     : Kalman 14.65% | blank+interp  9.82% | hold 16.24% | zero 27.15% | none 4528%
+    corr(Kalman+bandpass, clean+bandpass) = 0.962
+Simulating Estimationdataset1_fs4096 (target=1.5708, method=1, stop=60)...
+Simulation finished in 37.1 s
+  (1190 stim triggers)
+
+=== method 1 | target 90 deg (model conv.) = -180 deg (paper conv.) | 1155 pulses (19.9 Hz), beta peak 22.5 Hz
+  [ref] bias   9.21 deg (signed   -9.2)  std  28.44 deg | acc +/-30 78.4%  +/-45 89.3%  +/-90 97.2% | amp>2: +/-30 89.0%
+  [zp ] bias  74.29 deg (signed  +74.3)  std 108.90 deg | acc +/-30 19.0%  +/-45 27.0%  +/-90 53.1% | amp>2: +/-30 18.7%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  3.03% | blank+interp  5.01% | hold  6.53% | zero 18.49% | none 3481%
+    beta envelope     : Kalman 13.43% | blank+interp  9.49% | hold 15.59% | zero 24.76% | none 3902%
+    corr(Kalman+bandpass, clean+bandpass) = 0.967
+Simulating Estimationdataset1_fs4096 (target=-2.3562, method=1, stop=60)...
+Simulation finished in 37.0 s
+  (1214 stim triggers)
+
+=== method 1 | target -135 deg (model conv.) = -45 deg (paper conv.) | 1175 pulses (20.3 Hz), beta peak 22.5 Hz
+  [ref] bias   1.57 deg (signed   -1.6)  std  26.19 deg | acc +/-30 83.7%  +/-45 92.3%  +/-90 98.0% | amp>2: +/-30 93.1%
+  [zp ] bias  93.68 deg (signed  +93.7)  std 107.44 deg | acc +/-30 15.7%  +/-45 23.8%  +/-90 49.9% | amp>2: +/-30 14.6%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  2.32% | blank+interp  4.23% | hold  7.08% | zero 17.34% | none 3685%
+    beta envelope     : Kalman 14.80% | blank+interp  9.57% | hold 15.79% | zero 24.58% | none 4081%
+    corr(Kalman+bandpass, clean+bandpass) = 0.964
+Simulating Estimationdataset1_fs4096 (target=0, method=1, stop=60)...
+Simulation finished in 38.1 s
+  (1265 stim triggers)
+
+=== method 1 | target 0 deg (model conv.) = 90 deg (paper conv.) | 1220 pulses (21.0 Hz), beta peak 22.5 Hz
+  [ref] bias   4.22 deg (signed   -4.2)  std  25.40 deg | acc +/-30 86.0%  +/-45 91.9%  +/-90 97.6% | amp>2: +/-30 95.8%
+  [zp ] bias  87.45 deg (signed  +87.4)  std 108.58 deg | acc +/-30 16.3%  +/-45 25.2%  +/-90 50.2% | amp>2: +/-30 15.5%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  2.29% | blank+interp  3.95% | hold  5.19% | zero 19.65% | none 3847%
+    beta envelope     : Kalman 14.25% | blank+interp  8.90% | hold 15.20% | zero 26.00% | none 4386%
+    corr(Kalman+bandpass, clean+bandpass) = 0.965
+Simulating Estimationdataset1_fs4096 (target=-2.3562, method=3, stop=60)...
+Simulation finished in 36.9 s
+  (1200 stim triggers)
+
+=== method 3 | target -135 deg (model conv.) = -45 deg (paper conv.) | 1159 pulses (20.0 Hz), beta peak 22.5 Hz
+  [ref] bias   1.06 deg (signed   -1.1)  std  28.01 deg | acc +/-30 80.8%  +/-45 90.3%  +/-90 97.6% | amp>2: +/-30 89.4%
+  [zp ] bias  88.13 deg (signed  +88.1)  std 110.91 deg | acc +/-30 16.7%  +/-45 25.0%  +/-90 50.9% | amp>2: +/-30 16.2%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  1.65% | blank+interp  4.46% | hold  7.49% | zero 17.37% | none 3670%
+    beta envelope     : Kalman 13.61% | blank+interp  9.18% | hold 15.18% | zero 24.69% | none 3957%
+    corr(Kalman+bandpass, clean+bandpass) = 0.969
+Simulating Estimationdataset1_fs4096 (target=0, method=3, stop=60)...
+Simulation finished in 36.9 s
+  (1320 stim triggers)
+
+=== method 3 | target 0 deg (model conv.) = 90 deg (paper conv.) | 1274 pulses (22.0 Hz), beta peak 22.5 Hz
+  [ref] bias   0.15 deg (signed   +0.2)  std  31.21 deg | acc +/-30 83.4%  +/-45 89.8%  +/-90 95.3% | amp>2: +/-30 93.9%
+  [zp ] bias  91.16 deg (signed  +91.2)  std 110.72 deg | acc +/-30 15.9%  +/-45 24.6%  +/-90 50.2% | amp>2: +/-30 15.1%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  2.12% | blank+interp  3.40% | hold  5.48% | zero 20.34% | none 3823%
+    beta envelope     : Kalman 14.49% | blank+interp  8.84% | hold 15.13% | zero 27.26% | none 4288%
+    corr(Kalman+bandpass, clean+bandpass) = 0.964
+
+VALIDATION SUMMARY (latency 1)
+m2 tgt   90.0 | n  1253 | ref   +0.24 sd  22.18 | zp  +87.22 sd  106.02
+m2 tgt  135.0 | n  1243 | ref   -1.06 sd  22.70 | zp  +88.14 sd  107.29
+m2 tgt -180.0 | n   762 | ref   +0.86 sd  21.12 | zp  +89.30 sd  104.30
+m2 tgt -135.0 | n  1244 | ref   +0.09 sd  22.36 | zp +100.05 sd  102.36
+m2 tgt  -90.0 | n  1257 | ref   +2.07 sd  22.85 | zp  +96.10 sd  105.30
+m2 tgt  -45.0 | n  1251 | ref   +0.38 sd  23.06 | zp  +93.98 sd  102.79
+m2 tgt    0.0 | n  1237 | ref   -0.15 sd  22.84 | zp  +94.63 sd  104.92
+m2 tgt   45.0 | n  1251 | ref   +0.73 sd  24.98 | zp  +89.57 sd  102.87
+m1 tgt   90.0 | n  1155 | ref   -9.21 sd  28.44 | zp  +74.29 sd  108.90
+m1 tgt -135.0 | n  1175 | ref   -1.57 sd  26.19 | zp  +93.68 sd  107.44
+m1 tgt    0.0 | n  1220 | ref   -4.22 sd  25.40 | zp  +87.45 sd  108.58
+m3 tgt -135.0 | n  1159 | ref   -1.06 sd  28.01 | zp  +88.13 sd  110.91
+m3 tgt    0.0 | n  1274 | ref   +0.15 sd  31.21 | zp  +91.16 sd  110.72

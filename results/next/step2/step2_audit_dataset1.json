@@ -1,0 +1,37 @@
+{
+ "repro": [
+  {
+   "what": "E2_artifact row 26",
+   "max_abs_diff": 0.0,
+   "ok": true
+  },
+  {
+   "what": "E3_gating row 1",
+   "max_abs_diff": 8.881784197001252e-16,
+   "ok": true
+  },
+  {
+   "what": "E3_gating row 3",
+   "max_abs_diff": 0.0,
+   "ok": true
+  }
+ ],
+ "input_250_is_4096_sampled_percept": 0.0,
+ "bank_same_percept_elliot": true,
+ "bank_same_percept_bal1": true,
+ "bank_same_percept_bal4": true,
+ "bank_same_percept_bal10": true,
+ "input_250_is_4096_sampled_percept_hp": 0.0,
+ "bank_same_percept_hp_elliot": true,
+ "bank_same_percept_hp_bal1": true,
+ "bank_same_percept_hp_bal4": true,
+ "bank_same_percept_hp_bal10": true,
+ "net_over_abs_elliot": 0.36377495329527926,
+ "rows_before_recharge_unchanged_elliot": true,
+ "net_over_abs_bal1": 1.5797144422454174e-16,
+ "rows_before_recharge_unchanged_bal1": true,
+ "net_over_abs_bal4": 1.6401760254137498e-16,
+ "rows_before_recharge_unchanged_bal4": true,
+ "net_over_abs_bal10": 2.2785093805074455e-16,
+ "rows_before_recharge_unchanged_bal10": true
+}

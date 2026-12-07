@@ -1,0 +1,63 @@
+{
+ "sync250_float_rows_minus_step5_max": 0.0,
+ "sync250_float_boot_minus_step5_max": 0.0,
+ "ref4096_float_rows_minus_step5_max": 0.0,
+ "ref4096_float_boot_minus_step5_max": 0.0,
+ "counted_float_same_pulses_all": true,
+ "counted_float_max_phase_diff_rad": 4.518119212093552e-11,
+ "float_thresholds_equal_step5": true,
+ "handling_and_seeds_equal_step5": true,
+ "n_blocks_equal_step5": true,
+ "w40_minus_float_abs_max_by_chain": {
+  "elliot4096": 0.9114115668177227,
+  "ref4096": 0.7284519431042682,
+  "sync250": 0.3895194534451534
+ },
+ "w40_minus_float_cohort": {
+  "sync250": [
+   0.008684235830287853,
+   -0.0671037252503212,
+   0.0914875164858696
+  ],
+  "ref4096": [
+   -0.039670730528673204,
+   -0.13602458804433795,
+   0.05130989966454436
+  ],
+  "elliot4096": [
+   -0.03630639538527364,
+   -0.35327765608535094,
+   0.2562383897669679
+  ]
+ },
+ "w40_identical_to_float_hemis": {
+  "elliot4096": 0,
+  "ref4096": 28,
+  "sync250": 28
+ },
+ "sat_per_s_w40_vs_w16": {
+  "sync250": [
+   0.09710112512990922,
+   0.09715682810441834
+  ],
+  "ref4096": [
+   1.5817428692196005,
+   1.6262516546715455
+  ],
+  "elliot4096": [
+   1.0324307697187374,
+   0.9751064304873749
+  ]
+ },
+ "sat_per_s_coefficient_only": {
+  "sync250": 0.0,
+  "ref4096": 0.0,
+  "elliot4096": 0.0
+ },
+ "every_config_34_hemis": true,
+ "frozen_rows_max_pulses_per_s": 0.003367003367003367,
+ "scored_rows_min_pulses": 8,
+ "poles_rebuilt_minus_run_max": 1.1102230246251565e-16,
+ "pilots_in_cohort": false,
+ "scales_from": "first half (2 s to split) of the float run with seed0 and the first target; thresholds of gated fixed-point runs from the first half of their own sensing-only run"
+}

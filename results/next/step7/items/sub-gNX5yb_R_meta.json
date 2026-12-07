@@ -1,0 +1,41 @@
+{
+ "id": "sub-gNX5yb_R",
+ "kind": "hemi",
+ "fc": 14.0,
+ "handling": "S16P",
+ "seed0": 1081000,
+ "thr": {
+  "nro": 5.106300324399171,
+  "zc": 6.2611814194525905,
+  "sogi": 8.713515347695267,
+  "ot": 9.401159308091428,
+  "echt": 5.529467208233456
+ },
+ "check": {
+  "nro|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  },
+  "nro|own75": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  }
+ },
+ "sense_open_2nd": {
+  "nro": 0.14189898989898989,
+  "zc": 0.18249158249158248,
+  "sogi": 0.22968350168350168,
+  "ot": 0.23272727272727273,
+  "echt": 0.15814141414141414
+ },
+ "n_blocks": 38,
+ "minutes": 0.3732531030972799
+}

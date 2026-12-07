@@ -1,0 +1,8 @@
+same references as step 1 (zp 14026.585457, c4096 8071.806091)
+cal_port_4096n: 8 runs rescored
+cal_port_4096n_noart: 8 runs rescored
+cal_port_250n: 8 runs rescored
+cal_port_250n_noart: 8 runs rescored
+cal_port_250p: 8 runs rescored
+cal_port_250p_noart: 8 runs rescored
+wrote C:\Users\kylek\Documents\DSP Project\results\step2\closed_loop

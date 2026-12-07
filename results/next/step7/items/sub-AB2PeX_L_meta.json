@@ -1,0 +1,41 @@
+{
+ "id": "sub-AB2PeX_L",
+ "kind": "hemi",
+ "fc": 27.5,
+ "handling": "S16P",
+ "seed0": 991000,
+ "thr": {
+  "nro": 4.697336969084777,
+  "zc": 5.0852873467105315,
+  "sogi": 5.060638812847275,
+  "ot": 5.3853769383996095,
+  "echt": 5.582660856786169
+ },
+ "check": {
+  "nro|none": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": 0.0,
+   "open_frac": 0.0,
+   "all_sd": 0.0
+  },
+  "nro|own75": {
+   "all_acc45": 0.0,
+   "pulses_per_s": 0.0,
+   "offset_first_half": 0.0,
+   "burst_coverage": -1.1102230246251565e-16,
+   "open_frac": 0.0,
+   "all_sd": -7.105427357601002e-15
+  }
+ },
+ "sense_open_2nd": {
+  "nro": 0.2578374558303887,
+  "zc": 0.26891872791519433,
+  "sogi": 0.2770035335689046,
+  "ot": 0.28036749116607773,
+  "echt": 0.27553356890459363
+ },
+ "n_blocks": 36,
+ "minutes": 0.5260820110638936
+}

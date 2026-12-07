@@ -1,0 +1,25 @@
+sub-6m9kB5_R sync250 k1: none 46.0% 25.0/s cov 100%, fixed/nro 57.3% 13.3/s cov 95%
+sub-6m9kB5_R sync250 k2: none 50.2% 12.5/s cov 100%, fixed/nro 63.4% 6.2/s cov 86%
+sub-6m9kB5_R sync250 k3: none 53.6% 8.3/s cov 98%, fixed/nro 65.5% 4.1/s cov 78%
+sub-6m9kB5_R ref4096 k1: none 44.8% 27.1/s cov 100%
+sub-6m9kB5_R ref4096 k2: none 49.8% 13.5/s cov 100%
+sub-6m9kB5_R ref4096 k3: none 52.9% 9.0/s cov 100%
+sub-6m9kB5_R k=1 minus step 5 {'sync250|none': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'sync250|fixed/nro': {'all_acc45': 0.0, 'pulses_per_s': -1.7763568394002505e-15, 'offset_first_half': 0.0, 'burst_coverage': 1.1102230246251565e-16, 'all_sd': 0.0}, 'ref4096|none': {'all_acc45': 0.0, 'pulses_per_s': -3.552713678800501e-15, 'offset_first_half': 3.552713678800501e-15, 'burst_coverage': 0.0, 'all_sd': 0.0}}
+sub-6m9kB5_R done in 0.3 min
+sub-hnetKS_R sync250 k1: none 47.0% 26.5/s cov 100%, fixed/nro 65.7% 8.7/s cov 88%
+sub-hnetKS_R sync250 k2: none 51.8% 13.3/s cov 100%, fixed/nro 68.5% 4.0/s cov 77%
+sub-hnetKS_R sync250 k3: none 53.2% 8.8/s cov 97%, fixed/nro 69.0% 2.6/s cov 63%
+sub-hnetKS_R ref4096 k1: none 45.2% 28.8/s cov 100%
+sub-hnetKS_R ref4096 k2: none 50.0% 14.4/s cov 100%
+sub-hnetKS_R ref4096 k3: none 51.9% 9.6/s cov 99%
+sub-hnetKS_R k=1 minus step 5 {'sync250|none': {'all_acc45': 0.0, 'pulses_per_s': -3.552713678800501e-15, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'sync250|fixed/nro': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': -3.552713678800501e-15, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'ref4096|none': {'all_acc45': 0.0, 'pulses_per_s': -3.552713678800501e-15, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}}
+sub-hnetKS_R done in 0.4 min
+sub-QZTsn6_L sync250 k1: none 41.1% 25.7/s cov 100%, fixed/nro 68.0% 2.4/s cov 86%
+sub-QZTsn6_L sync250 k2: none 45.5% 12.7/s cov 99%, fixed/nro 73.5% 1.0/s cov 70%
+sub-QZTsn6_L sync250 k3: none 49.7% 8.5/s cov 96%, fixed/nro 74.3% 0.7/s cov 57%
+sub-QZTsn6_L ref4096 k1: none 40.2% 27.9/s cov 100%
+sub-QZTsn6_L ref4096 k2: none 45.2% 13.9/s cov 100%
+sub-QZTsn6_L ref4096 k3: none 50.2% 9.3/s cov 99%
+sub-QZTsn6_L k=1 minus step 5 {'sync250|none': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'sync250|fixed/nro': {'all_acc45': 0.0, 'pulses_per_s': 0.0, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}, 'ref4096|none': {'all_acc45': 0.0, 'pulses_per_s': -3.552713678800501e-15, 'offset_first_half': 0.0, 'burst_coverage': 0.0, 'all_sd': 0.0}}
+sub-QZTsn6_L done in 0.5 min
+worker done

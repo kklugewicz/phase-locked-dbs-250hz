@@ -1,0 +1,1278 @@
+{
+ "ratio_min": 1.5,
+ "hemis": [
+  {
+   "sub": "sub-0cGdk9",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-0cGdk9.npz",
+   "pair": "R1_2",
+   "f1": 17.0,
+   "ratio1": 1.2819727183913834,
+   "T_end": 271.0,
+   "split": 136.5,
+   "stretch_s": 272.5,
+   "task": "HoldL",
+   "included": false,
+   "reason": "first-half ratio 1.28 < 1.5",
+   "candidates": [
+    {
+     "pair": "R1_2",
+     "f1": 17.0,
+     "ratio1": 1.2819727183913834
+    },
+    {
+     "pair": "R2_3",
+     "f1": 18.5,
+     "ratio1": 1.227545987394005
+    }
+   ]
+  },
+  {
+   "sub": "sub-0cGdk9",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-0cGdk9.npz",
+   "pair": "L1_2",
+   "f1": 29.0,
+   "ratio1": 1.2608036790276298,
+   "T_end": 271.0,
+   "split": 136.5,
+   "stretch_s": 272.5,
+   "task": "HoldL",
+   "included": false,
+   "reason": "first-half ratio 1.26 < 1.5",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 12.0,
+     "ratio1": 0.9945234337459017
+    },
+    {
+     "pair": "L1_2",
+     "f1": 29.0,
+     "ratio1": 1.2608036790276298
+    },
+    {
+     "pair": "L2_3",
+     "f1": 32.0,
+     "ratio1": 1.0162175940867535
+    }
+   ]
+  },
+  {
+   "sub": "sub-2IhVOz",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-2IhVOz.npz",
+   "pair": "R0_1",
+   "f1": 27.5,
+   "ratio1": 25.517293629475372,
+   "T_end": 198.0,
+   "split": 100.0,
+   "stretch_s": 199.5,
+   "task": "HoldR",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 27.5,
+     "ratio1": 25.517293629475372
+    },
+    {
+     "pair": "R1_2",
+     "f1": 18.0,
+     "ratio1": 4.733736569478974
+    },
+    {
+     "pair": "R2_3",
+     "f1": 27.5,
+     "ratio1": 7.080383830220534
+    }
+   ],
+   "index": 0,
+   "id": "sub-2IhVOz_R"
+  },
+  {
+   "sub": "sub-2IhVOz",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-2IhVOz.npz",
+   "pair": "L1_2",
+   "f1": 28.5,
+   "ratio1": 17.54066220768934,
+   "T_end": 198.0,
+   "split": 100.0,
+   "stretch_s": 199.5,
+   "task": "HoldR",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 29.5,
+     "ratio1": 9.415743797937322
+    },
+    {
+     "pair": "L1_2",
+     "f1": 28.5,
+     "ratio1": 17.54066220768934
+    },
+    {
+     "pair": "L2_3",
+     "f1": 26.5,
+     "ratio1": 8.228594761037538
+    }
+   ],
+   "index": 1,
+   "id": "sub-2IhVOz_L"
+  },
+  {
+   "sub": "sub-2IU8mi",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-2IU8mi.npz",
+   "pair": "R1_2",
+   "f1": 25.5,
+   "ratio1": 5.927094775002501,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "HoldL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 12.5,
+     "ratio1": 2.0040255410461243
+    },
+    {
+     "pair": "R1_2",
+     "f1": 25.5,
+     "ratio1": 5.927094775002501
+    },
+    {
+     "pair": "R2_3",
+     "f1": 25.0,
+     "ratio1": 4.401144695245808
+    }
+   ],
+   "index": 2,
+   "id": "sub-2IU8mi_R"
+  },
+  {
+   "sub": "sub-2IU8mi",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-2IU8mi.npz",
+   "pair": "L2_3",
+   "f1": 24.5,
+   "ratio1": 4.318174652465828,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "HoldL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 24.0,
+     "ratio1": 1.8184503071745144
+    },
+    {
+     "pair": "L1_2",
+     "f1": 25.5,
+     "ratio1": 1.7642030162107125
+    },
+    {
+     "pair": "L2_3",
+     "f1": 24.5,
+     "ratio1": 4.318174652465828
+    }
+   ],
+   "index": 3,
+   "id": "sub-2IU8mi_L"
+  },
+  {
+   "sub": "sub-6m9kB5",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-6m9kB5.npz",
+   "pair": "R2_3",
+   "f1": 27.5,
+   "ratio1": 4.3801274061741635,
+   "T_end": 172.0,
+   "split": 87.0,
+   "stretch_s": 173.026,
+   "task": "Rest",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 16.0,
+     "ratio1": 2.876084754387926
+    },
+    {
+     "pair": "R1_2",
+     "f1": 22.0,
+     "ratio1": 3.9250130207938736
+    },
+    {
+     "pair": "R2_3",
+     "f1": 27.5,
+     "ratio1": 4.3801274061741635
+    }
+   ],
+   "index": 4,
+   "id": "sub-6m9kB5_R"
+  },
+  {
+   "sub": "sub-6m9kB5",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-6m9kB5.npz",
+   "pair": "L1_2",
+   "f1": 15.5,
+   "ratio1": 4.2102677733408145,
+   "T_end": 172.0,
+   "split": 87.0,
+   "stretch_s": 173.026,
+   "task": "Rest",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 15.5,
+     "ratio1": 3.407720696533684
+    },
+    {
+     "pair": "L1_2",
+     "f1": 15.5,
+     "ratio1": 4.2102677733408145
+    },
+    {
+     "pair": "L2_3",
+     "f1": 15.5,
+     "ratio1": 4.181461618965515
+    }
+   ],
+   "index": 5,
+   "id": "sub-6m9kB5_L"
+  },
+  {
+   "sub": "sub-8RgPiG",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-8RgPiG.npz",
+   "pair": "R2_3",
+   "f1": 20.5,
+   "ratio1": 4.545543192730095,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "Rest",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 28.5,
+     "ratio1": 1.6167395261261317
+    },
+    {
+     "pair": "R1_2",
+     "f1": 29.5,
+     "ratio1": 2.5898613638951025
+    },
+    {
+     "pair": "R2_3",
+     "f1": 20.5,
+     "ratio1": 4.545543192730095
+    }
+   ],
+   "index": 6,
+   "id": "sub-8RgPiG_R"
+  },
+  {
+   "sub": "sub-8RgPiG",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-8RgPiG.npz",
+   "pair": "L1_2",
+   "f1": 24.5,
+   "ratio1": 2.337089059966311,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "Rest",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 29.5,
+     "ratio1": 1.6726315482151306
+    },
+    {
+     "pair": "L1_2",
+     "f1": 24.5,
+     "ratio1": 2.337089059966311
+    },
+    {
+     "pair": "L2_3",
+     "f1": 24.0,
+     "ratio1": 1.3560321186603315
+    }
+   ],
+   "index": 7,
+   "id": "sub-8RgPiG_L"
+  },
+  {
+   "sub": "sub-AB2PeX",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-AB2PeX.npz",
+   "pair": "R2_3",
+   "f1": 28.0,
+   "ratio1": 2.37018656123547,
+   "T_end": 285.0,
+   "split": 143.5,
+   "stretch_s": 286.0,
+   "task": "HoldL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 28.5,
+     "ratio1": 1.881469578242264
+    },
+    {
+     "pair": "R1_2",
+     "f1": 26.5,
+     "ratio1": 1.571132698625865
+    },
+    {
+     "pair": "R2_3",
+     "f1": 28.0,
+     "ratio1": 2.37018656123547
+    }
+   ],
+   "index": 8,
+   "id": "sub-AB2PeX_R"
+  },
+  {
+   "sub": "sub-AB2PeX",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-AB2PeX.npz",
+   "pair": "L1_2",
+   "f1": 27.5,
+   "ratio1": 6.115417672115373,
+   "T_end": 285.0,
+   "split": 143.5,
+   "stretch_s": 286.0,
+   "task": "HoldL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 27.5,
+     "ratio1": 1.126394732226702
+    },
+    {
+     "pair": "L1_2",
+     "f1": 27.5,
+     "ratio1": 6.115417672115373
+    },
+    {
+     "pair": "L2_3",
+     "f1": 28.0,
+     "ratio1": 1.6113897039347462
+    }
+   ],
+   "index": 9,
+   "id": "sub-AB2PeX_L"
+  },
+  {
+   "sub": "sub-AbzsOg",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-AbzsOg.npz",
+   "pair": "R2_3",
+   "f1": 26.0,
+   "ratio1": 2.337652052048927,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "HoldL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 30.0,
+     "ratio1": 0.9305757622082822
+    },
+    {
+     "pair": "R1_2",
+     "f1": 14.0,
+     "ratio1": 1.2417969442492451
+    },
+    {
+     "pair": "R2_3",
+     "f1": 26.0,
+     "ratio1": 2.337652052048927
+    }
+   ],
+   "index": 10,
+   "id": "sub-AbzsOg_R"
+  },
+  {
+   "sub": "sub-AbzsOg",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-AbzsOg.npz",
+   "pair": "L1_2",
+   "f1": 19.5,
+   "ratio1": 2.7488796481623203,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "HoldL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 30.0,
+     "ratio1": 1.0421314432688142
+    },
+    {
+     "pair": "L1_2",
+     "f1": 19.5,
+     "ratio1": 2.7488796481623203
+    },
+    {
+     "pair": "L2_3",
+     "f1": 27.5,
+     "ratio1": 1.834348806638131
+    }
+   ],
+   "index": 11,
+   "id": "sub-AbzsOg_L"
+  },
+  {
+   "sub": "sub-BYJoWR",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-BYJoWR.npz",
+   "pair": "R0_1",
+   "f1": 16.0,
+   "ratio1": 1.8347309761988175,
+   "T_end": 94.0,
+   "split": 48.0,
+   "stretch_s": 95.5,
+   "task": "HoldR",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 16.0,
+     "ratio1": 1.8347309761988175
+    },
+    {
+     "pair": "R1_2",
+     "f1": 15.5,
+     "ratio1": 1.517194653257524
+    },
+    {
+     "pair": "R2_3",
+     "f1": 30.0,
+     "ratio1": 1.5498421423612174
+    }
+   ],
+   "index": 12,
+   "id": "sub-BYJoWR_R"
+  },
+  {
+   "sub": "sub-BYJoWR",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-BYJoWR.npz",
+   "pair": "L2_3",
+   "f1": 12.5,
+   "ratio1": 4.733712628350134,
+   "T_end": 94.0,
+   "split": 48.0,
+   "stretch_s": 95.5,
+   "task": "HoldR",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 12.5,
+     "ratio1": 1.7603099385315442
+    },
+    {
+     "pair": "L1_2",
+     "f1": 12.5,
+     "ratio1": 2.6433843375004544
+    },
+    {
+     "pair": "L2_3",
+     "f1": 12.5,
+     "ratio1": 4.733712628350134
+    }
+   ],
+   "index": 13,
+   "id": "sub-BYJoWR_L"
+  },
+  {
+   "sub": "sub-dCsWjQ",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-dCsWjQ.npz",
+   "pair": "R0_1",
+   "f1": 13.5,
+   "ratio1": 2.066189496641073,
+   "T_end": 212.0,
+   "split": 107.0,
+   "stretch_s": 213.0,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 13.5,
+     "ratio1": 2.066189496641073
+    },
+    {
+     "pair": "R1_2",
+     "f1": 15.5,
+     "ratio1": 1.441211570922949
+    },
+    {
+     "pair": "R2_3",
+     "f1": 12.0,
+     "ratio1": 1.535944196156801
+    }
+   ],
+   "index": 14,
+   "id": "sub-dCsWjQ_R"
+  },
+  {
+   "sub": "sub-dCsWjQ",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-dCsWjQ.npz",
+   "pair": "L0_1",
+   "f1": 12.0,
+   "ratio1": 1.4260447398372609,
+   "T_end": 212.0,
+   "split": 107.0,
+   "stretch_s": 213.0,
+   "task": "MoveL",
+   "included": false,
+   "reason": "first-half ratio 1.43 < 1.5",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 12.0,
+     "ratio1": 1.4260447398372609
+    }
+   ]
+  },
+  {
+   "sub": "sub-FIyfdR",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-FIyfdR.npz",
+   "pair": "R1_2",
+   "f1": 20.0,
+   "ratio1": 1.862463786895221,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "HoldR",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 20.5,
+     "ratio1": 1.6735880336192481
+    },
+    {
+     "pair": "R1_2",
+     "f1": 20.0,
+     "ratio1": 1.862463786895221
+    },
+    {
+     "pair": "R2_3",
+     "f1": 12.0,
+     "ratio1": 1.2394120367905848
+    }
+   ],
+   "index": 15,
+   "id": "sub-FIyfdR_R"
+  },
+  {
+   "sub": "sub-FIyfdR",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-FIyfdR.npz",
+   "pair": "L0_1",
+   "f1": 12.0,
+   "ratio1": 0.8552761560504755,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "HoldR",
+   "included": false,
+   "reason": "first-half ratio 0.86 < 1.5",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 12.0,
+     "ratio1": 0.8552761560504755
+    }
+   ]
+  },
+  {
+   "sub": "sub-FYbcap",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-FYbcap.npz",
+   "pair": "R2_3",
+   "f1": 24.5,
+   "ratio1": 5.869516517506384,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 26.0,
+     "ratio1": 2.2581008915507277
+    },
+    {
+     "pair": "R1_2",
+     "f1": 20.0,
+     "ratio1": 2.073080958024574
+    },
+    {
+     "pair": "R2_3",
+     "f1": 24.5,
+     "ratio1": 5.869516517506384
+    }
+   ],
+   "index": 16,
+   "id": "sub-FYbcap_R"
+  },
+  {
+   "sub": "sub-FYbcap",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-FYbcap.npz",
+   "pair": "L0_1",
+   "f1": 26.0,
+   "ratio1": 4.000051743410158,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 26.0,
+     "ratio1": 4.000051743410158
+    },
+    {
+     "pair": "L1_2",
+     "f1": 26.0,
+     "ratio1": 3.495412038952151
+    },
+    {
+     "pair": "L2_3",
+     "f1": 26.0,
+     "ratio1": 1.8067938840880704
+    }
+   ],
+   "index": 17,
+   "id": "sub-FYbcap_L"
+  },
+  {
+   "sub": "sub-gNX5yb",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-gNX5yb.npz",
+   "pair": "R1_2",
+   "f1": 14.0,
+   "ratio1": 1.525250165079532,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 14.5,
+     "ratio1": 1.4266493316971915
+    },
+    {
+     "pair": "R1_2",
+     "f1": 14.0,
+     "ratio1": 1.525250165079532
+    },
+    {
+     "pair": "R2_3",
+     "f1": 14.0,
+     "ratio1": 1.2204440807944927
+    }
+   ],
+   "index": 18,
+   "id": "sub-gNX5yb_R"
+  },
+  {
+   "sub": "sub-gNX5yb",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-gNX5yb.npz",
+   "pair": "L2_3",
+   "f1": 13.5,
+   "ratio1": 1.0185173176277496,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveL",
+   "included": false,
+   "reason": "first-half ratio 1.02 < 1.5",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 31.0,
+     "ratio1": 0.8558717528672115
+    },
+    {
+     "pair": "L1_2",
+     "f1": 13.5,
+     "ratio1": 0.8897869527207874
+    },
+    {
+     "pair": "L2_3",
+     "f1": 13.5,
+     "ratio1": 1.0185173176277496
+    }
+   ]
+  },
+  {
+   "sub": "sub-hnetKS",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-hnetKS.npz",
+   "pair": "R1_2",
+   "f1": 29.0,
+   "ratio1": 1.8464385633161933,
+   "T_end": 193.0,
+   "split": 97.5,
+   "stretch_s": 194.933,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 28.5,
+     "ratio1": 1.158644909944366
+    },
+    {
+     "pair": "R1_2",
+     "f1": 29.0,
+     "ratio1": 1.8464385633161933
+    },
+    {
+     "pair": "R2_3",
+     "f1": 15.0,
+     "ratio1": 1.385560968409719
+    }
+   ],
+   "index": 19,
+   "id": "sub-hnetKS_R"
+  },
+  {
+   "sub": "sub-hnetKS",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-hnetKS.npz",
+   "pair": "L2_3",
+   "f1": 24.5,
+   "ratio1": 3.1215974071790322,
+   "T_end": 193.0,
+   "split": 97.5,
+   "stretch_s": 194.933,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 25.5,
+     "ratio1": 1.343654986797584
+    },
+    {
+     "pair": "L1_2",
+     "f1": 30.5,
+     "ratio1": 2.7285783066156992
+    },
+    {
+     "pair": "L2_3",
+     "f1": 24.5,
+     "ratio1": 3.1215974071790322
+    }
+   ],
+   "index": 20,
+   "id": "sub-hnetKS_L"
+  },
+  {
+   "sub": "sub-i4oK0F",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-i4oK0F.npz",
+   "pair": "R1_2",
+   "f1": 18.0,
+   "ratio1": 14.373749562430225,
+   "T_end": 225.0,
+   "split": 113.5,
+   "stretch_s": 226.5,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 18.0,
+     "ratio1": 4.066457850613154
+    },
+    {
+     "pair": "R1_2",
+     "f1": 18.0,
+     "ratio1": 14.373749562430225
+    },
+    {
+     "pair": "R2_3",
+     "f1": 18.5,
+     "ratio1": 5.840584255283047
+    }
+   ],
+   "index": 21,
+   "id": "sub-i4oK0F_R"
+  },
+  {
+   "sub": "sub-i4oK0F",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-i4oK0F.npz",
+   "pair": "L2_3",
+   "f1": 18.5,
+   "ratio1": 20.370993406024745,
+   "T_end": 225.0,
+   "split": 113.5,
+   "stretch_s": 226.5,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 22.0,
+     "ratio1": 1.9643645886803522
+    },
+    {
+     "pair": "L1_2",
+     "f1": 19.0,
+     "ratio1": 3.462522487087915
+    },
+    {
+     "pair": "L2_3",
+     "f1": 18.5,
+     "ratio1": 20.370993406024745
+    }
+   ],
+   "index": 22,
+   "id": "sub-i4oK0F_L"
+  },
+  {
+   "sub": "sub-iDpl28",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-iDpl28.npz",
+   "pair": "R2_3",
+   "f1": 24.0,
+   "ratio1": 6.953078055081356,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 23.5,
+     "ratio1": 3.711087558129512
+    },
+    {
+     "pair": "R1_2",
+     "f1": 23.5,
+     "ratio1": 2.3204767340846733
+    },
+    {
+     "pair": "R2_3",
+     "f1": 24.0,
+     "ratio1": 6.953078055081356
+    }
+   ],
+   "index": 23,
+   "id": "sub-iDpl28_R"
+  },
+  {
+   "sub": "sub-iDpl28",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-iDpl28.npz",
+   "pair": "L2_3",
+   "f1": 21.5,
+   "ratio1": 8.471175628874546,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 21.5,
+     "ratio1": 2.8218100880833075
+    },
+    {
+     "pair": "L1_2",
+     "f1": 21.5,
+     "ratio1": 7.124245559837704
+    },
+    {
+     "pair": "L2_3",
+     "f1": 21.5,
+     "ratio1": 8.471175628874546
+    }
+   ],
+   "index": 24,
+   "id": "sub-iDpl28_L"
+  },
+  {
+   "sub": "sub-jyC0j3",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-jyC0j3.npz",
+   "pair": "R1_2",
+   "f1": 16.5,
+   "ratio1": 4.937477036683595,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveR",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 14.0,
+     "ratio1": 2.4969887070519845
+    },
+    {
+     "pair": "R1_2",
+     "f1": 16.5,
+     "ratio1": 4.937477036683595
+    },
+    {
+     "pair": "R2_3",
+     "f1": 20.5,
+     "ratio1": 2.8866496923206606
+    }
+   ],
+   "index": 25,
+   "id": "sub-jyC0j3_R"
+  },
+  {
+   "sub": "sub-jyC0j3",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-jyC0j3.npz",
+   "pair": "L0_1",
+   "f1": 16.5,
+   "ratio1": 3.4878079838556353,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveR",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 16.5,
+     "ratio1": 3.4878079838556353
+    },
+    {
+     "pair": "L1_2",
+     "f1": 15.5,
+     "ratio1": 1.808572536228091
+    },
+    {
+     "pair": "L2_3",
+     "f1": 17.5,
+     "ratio1": 2.5990032441427626
+    }
+   ],
+   "index": 26,
+   "id": "sub-jyC0j3_L"
+  },
+  {
+   "sub": "sub-oLNpHd",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-oLNpHd.npz",
+   "pair": "R1_2",
+   "f1": 29.0,
+   "ratio1": 4.938824354515931,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "HoldL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 28.0,
+     "ratio1": 3.9034153307002795
+    },
+    {
+     "pair": "R1_2",
+     "f1": 29.0,
+     "ratio1": 4.938824354515931
+    },
+    {
+     "pair": "R2_3",
+     "f1": 28.5,
+     "ratio1": 4.671908377093903
+    }
+   ],
+   "index": 27,
+   "id": "sub-oLNpHd_R"
+  },
+  {
+   "sub": "sub-oLNpHd",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-oLNpHd.npz",
+   "pair": "L0_1",
+   "f1": 30.0,
+   "ratio1": 2.9578093607916682,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "HoldL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 30.0,
+     "ratio1": 2.9578093607916682
+    }
+   ],
+   "index": 28,
+   "id": "sub-oLNpHd_L"
+  },
+  {
+   "sub": "sub-PuPVlx",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-PuPVlx.npz",
+   "pair": "R2_3",
+   "f1": 20.0,
+   "ratio1": 1.699764727110048,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 22.5,
+     "ratio1": 1.0699825423980052
+    },
+    {
+     "pair": "R1_2",
+     "f1": 23.0,
+     "ratio1": 0.9673619072370507
+    },
+    {
+     "pair": "R2_3",
+     "f1": 20.0,
+     "ratio1": 1.699764727110048
+    }
+   ],
+   "index": 29,
+   "id": "sub-PuPVlx_R"
+  },
+  {
+   "sub": "sub-PuPVlx",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-PuPVlx.npz",
+   "pair": "L2_3",
+   "f1": 20.0,
+   "ratio1": 1.22722173368161,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveL",
+   "included": false,
+   "reason": "first-half ratio 1.23 < 1.5",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 18.5,
+     "ratio1": 1.0632706435819428
+    },
+    {
+     "pair": "L1_2",
+     "f1": 12.5,
+     "ratio1": 0.9632572507677588
+    },
+    {
+     "pair": "L2_3",
+     "f1": 20.0,
+     "ratio1": 1.22722173368161
+    }
+   ]
+  },
+  {
+   "sub": "sub-QZTsn6",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-QZTsn6.npz",
+   "pair": "R0_1",
+   "f1": 27.5,
+   "ratio1": 1.8847625735453133,
+   "T_end": 274.0,
+   "split": 138.0,
+   "stretch_s": 275.5,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 27.5,
+     "ratio1": 1.8847625735453133
+    },
+    {
+     "pair": "R1_2",
+     "f1": 28.0,
+     "ratio1": 1.3962221619241257
+    },
+    {
+     "pair": "R2_3",
+     "f1": 21.0,
+     "ratio1": 1.3847467072474513
+    }
+   ],
+   "index": 30,
+   "id": "sub-QZTsn6_R"
+  },
+  {
+   "sub": "sub-QZTsn6",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-QZTsn6.npz",
+   "pair": "L2_3",
+   "f1": 28.0,
+   "ratio1": 2.338148524270292,
+   "T_end": 274.0,
+   "split": 138.0,
+   "stretch_s": 275.5,
+   "task": "MoveL",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 28.0,
+     "ratio1": 1.2710840445144482
+    },
+    {
+     "pair": "L1_2",
+     "f1": 28.0,
+     "ratio1": 1.6385969505223683
+    },
+    {
+     "pair": "L2_3",
+     "f1": 28.0,
+     "ratio1": 2.338148524270292
+    }
+   ],
+   "index": 31,
+   "id": "sub-QZTsn6_L"
+  },
+  {
+   "sub": "sub-VopvKx",
+   "hemi": "R",
+   "npz": "..\\data\\cohort\\lfp\\sub-VopvKx.npz",
+   "pair": "R1_2",
+   "f1": 24.0,
+   "ratio1": 1.9371237314099212,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveR",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "R0_1",
+     "f1": 28.5,
+     "ratio1": 1.0724422742446447
+    },
+    {
+     "pair": "R1_2",
+     "f1": 24.0,
+     "ratio1": 1.9371237314099212
+    },
+    {
+     "pair": "R2_3",
+     "f1": 23.0,
+     "ratio1": 1.4566216057797252
+    }
+   ],
+   "index": 32,
+   "id": "sub-VopvKx_R"
+  },
+  {
+   "sub": "sub-VopvKx",
+   "hemi": "L",
+   "npz": "..\\data\\cohort\\lfp\\sub-VopvKx.npz",
+   "pair": "L1_2",
+   "f1": 26.5,
+   "ratio1": 3.135525567302557,
+   "T_end": 299.0,
+   "split": 150.5,
+   "stretch_s": 300.0,
+   "task": "MoveR",
+   "included": true,
+   "reason": "beta peak",
+   "candidates": [
+    {
+     "pair": "L0_1",
+     "f1": 27.0,
+     "ratio1": 1.1828129673201724
+    },
+    {
+     "pair": "L1_2",
+     "f1": 26.5,
+     "ratio1": 3.135525567302557
+    },
+    {
+     "pair": "L2_3",
+     "f1": 27.0,
+     "ratio1": 2.473614662318066
+    }
+   ],
+   "index": 33,
+   "id": "sub-VopvKx_L"
+  }
+ ]
+}

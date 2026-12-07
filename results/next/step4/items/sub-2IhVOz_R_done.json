@@ -1,0 +1,16 @@
+{
+ "item": "sub-2IhVOz_R",
+ "fc": 27.5,
+ "c": 1.2222222222222223,
+ "fpk": 27.5,
+ "hb": 2.5,
+ "hb_dev": 2.5,
+ "kalman_transparent_max_diff": {
+  "ref4096|off": 5.368150368667557e-12,
+  "ref4096|cont": null,
+  "sync250|off": 1.5987211554602254e-14,
+  "sync250|cont": null
+ },
+ "budget_rows_equal_step3_max_diff": 0.0,
+ "minutes": 1.2664327581723531
+}

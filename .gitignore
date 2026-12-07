@@ -1,0 +1,21 @@
+# Kept out of the repository: public, large or regenerable
+/data/
+/venv_mne/
+/venv_sim/
+# raw Simulink run outputs (about 1 GB); the work/ scripts regenerate them
+*.mat
+# per-recording intermediates of next step 4 (about 240 MB); work/next_step4.py regenerates them
+*.npz
+
+# MATLAB / Simulink build caches
+slprj/
+*.slxc
+*.r2023b
+*.asv
+*.autosave
+
+# Python caches
+__pycache__/
+*.pyc
+*.nbc
+*.nbi

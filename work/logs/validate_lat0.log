@@ -1,0 +1,73 @@
+[Warning: Cannot find built-in block of type 'Buffer' referenced by 'Estimationdataset1/Amplitude Estimation/Hilbert+AR1/Buffer'. To use this block, install one of the following
+products:
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','DS')">DSP System Toolbox</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','HW')">SoC Blockset</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','VT')">Vision HDL Toolbox</a>] 
+[> In load_system>i_load_system (line 44)
+In load_system (line 20)
+In make_compat_model (line 27)
+In validate_compat (line 8)] 
+[Warning: Cannot find built-in block of type 'Buffer' referenced by 'Estimationdataset1/Amplitude Estimation/Moving window/Buffer'. To use this block, install one of the following
+products:
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','DS')">DSP System Toolbox</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','HW')">SoC Blockset</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','VT')">Vision HDL Toolbox</a>] 
+[> In load_system>i_load_system (line 44)
+In load_system (line 20)
+In make_compat_model (line 27)
+In validate_compat (line 8)] 
+[Warning: Cannot find built-in block of type 'Buffer' referenced by 'Estimationdataset1/Phase Estimation/Hilbert+AR/Buffer'. To use this block, install one of the following
+products:
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','DS')">DSP System Toolbox</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','HW')">SoC Blockset</a>
+    <a href="matlab:matlab.internal.addons.launchers.showExplorer('AO_MODEL_RP','identifier','VT')">Vision HDL Toolbox</a>] 
+[> In load_system>i_load_system (line 44)
+In load_system (line 20)
+In make_compat_model (line 27)
+In validate_compat (line 8)] 
+replaced Estimationdataset1/Phase Estimation/Hilbert+AR/Buffer (N=500, latency 0)
+replaced Estimationdataset1/Amplitude Estimation/Hilbert+AR1/Buffer (N=500, latency 0)
+replaced Estimationdataset1/Amplitude Estimation/Moving window/Buffer (N=800, latency 0)
+A copy of the original file "Estimationdataset1.slx" has been created because it was last saved in an earlier version of Simulink. To recover the original version, rename the file "Estimationdataset1.slx.r2023b" as "Estimationdataset1.slx".
+
+You can turn this feature off using the <a href="matlab:slprivate('showprefs')">Simulink Preferences</a>. Click <a href="matlab:Simulink.internal.setPreferenceFlag('SimulinkShowPersistentBackupNotification', false)">here</a> if you don't want to see this message again.
+compat model saved: C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\Estimationdataset1.slx
+Built Estimationdataset1_fs4096 (9 changes); data C:\Users\kylek\Documents\DSP Project\work\pldbs_run\SimulnkModel\dataset1_fs4096_causal.mat
+Simulating Estimationdataset1_fs4096 (target=1.5708, method=1, stop=60)...
+Simulation finished in 39.3 s
+  (1169 stim triggers)
+
+=== method 1 | target 90 deg (model conv.) = -180 deg (paper conv.) | 1133 pulses (19.5 Hz), beta peak 22.5 Hz
+  [ref] bias  11.76 deg (signed  -11.8)  std  27.89 deg | acc +/-30 78.4%  +/-45 89.6%  +/-90 97.4% | amp>2: +/-30 87.1%
+  [zp ] bias  68.54 deg (signed  +68.5)  std 103.69 deg | acc +/-30 20.5%  +/-45 28.6%  +/-90 53.6% | amp>2: +/-30 21.1%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  1.86% | blank+interp  5.28% | hold  7.28% | zero 18.37% | none 3411%
+    beta envelope     : Kalman 13.41% | blank+interp  9.66% | hold 15.80% | zero 24.76% | none 3784%
+    corr(Kalman+bandpass, clean+bandpass) = 0.967
+Simulating Estimationdataset1_fs4096 (target=-2.3562, method=1, stop=60)...
+Simulation finished in 36.6 s
+  (1216 stim triggers)
+
+=== method 1 | target -135 deg (model conv.) = -45 deg (paper conv.) | 1178 pulses (20.3 Hz), beta peak 22.5 Hz
+  [ref] bias   3.53 deg (signed   -3.5)  std  27.33 deg | acc +/-30 83.3%  +/-45 91.7%  +/-90 97.3% | amp>2: +/-30 93.0%
+  [zp ] bias  91.15 deg (signed  +91.1)  std 104.90 deg | acc +/-30 16.0%  +/-45 23.8%  +/-90 49.9% | amp>2: +/-30 14.8%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  1.92% | blank+interp  4.01% | hold  7.70% | zero 17.02% | none 3659%
+    beta envelope     : Kalman 14.31% | blank+interp  9.21% | hold 15.84% | zero 24.15% | none 4062%
+    corr(Kalman+bandpass, clean+bandpass) = 0.968
+Simulating Estimationdataset1_fs4096 (target=0, method=1, stop=60)...
+Simulation finished in 36.4 s
+  (1262 stim triggers)
+
+=== method 1 | target 0 deg (model conv.) = 90 deg (paper conv.) | 1220 pulses (21.0 Hz), beta peak 22.5 Hz
+  [ref] bias   6.18 deg (signed   -6.2)  std  25.16 deg | acc +/-30 85.7%  +/-45 92.3%  +/-90 97.9% | amp>2: +/-30 95.1%
+  [zp ] bias  87.54 deg (signed  +87.5)  std 108.88 deg | acc +/-30 15.8%  +/-45 25.8%  +/-90 49.9% | amp>2: +/-30 14.9%
+  artifact rel. error, window 49 samples = 12.0 ms
+    beta spectral amp : Kalman  2.35% | blank+interp  4.10% | hold  5.23% | zero 19.64% | none 3840%
+    beta envelope     : Kalman 14.05% | blank+interp  8.82% | hold 14.89% | zero 26.00% | none 4342%
+    corr(Kalman+bandpass, clean+bandpass) = 0.964
+
+VALIDATION SUMMARY (latency 0)
+m1 tgt   90.0 | n  1133 | ref  -11.76 sd  27.89 | zp  +68.54 sd  103.69
+m1 tgt -135.0 | n  1178 | ref   -3.53 sd  27.33 | zp  +91.15 sd  104.90
+m1 tgt    0.0 | n  1220 | ref   -6.18 sd  25.16 | zp  +87.54 sd  108.88

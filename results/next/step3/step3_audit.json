@@ -1,0 +1,81 @@
+{
+ "n_hemis": 34,
+ "problems": [],
+ "boot_mean_vs_row_max": 0.19680436271278268,
+ "rerun": [
+  {
+   "id": "sub-hnetKS_L",
+   "row": 6,
+   "label": "ref4096",
+   "gate": "causal",
+   "handling": "S8P",
+   "max_abs_diff": 3.552713678800501e-15
+  },
+  {
+   "id": "sub-hnetKS_L",
+   "row": 21,
+   "label": "sched250",
+   "gate": "nan",
+   "handling": "S8P",
+   "max_abs_diff": 7.105427357601002e-15
+  },
+  {
+   "id": "sub-hnetKS_L",
+   "row": 24,
+   "label": "sched250",
+   "gate": "nan",
+   "handling": "S20P",
+   "max_abs_diff": 1.7763568394002505e-15
+  },
+  {
+   "id": "sub-iDpl28_R",
+   "row": 7,
+   "label": "ref4096",
+   "gate": "causal",
+   "handling": "S12P",
+   "max_abs_diff": 0.0
+  },
+  {
+   "id": "sub-iDpl28_R",
+   "row": 25,
+   "label": "sched250",
+   "gate": "causal",
+   "handling": "noart_w0",
+   "max_abs_diff": 7.105427357601002e-15
+  },
+  {
+   "id": "sub-iDpl28_R",
+   "row": 27,
+   "label": "sched250",
+   "gate": "causal",
+   "handling": "S12P",
+   "max_abs_diff": 3.552713678800501e-15
+  },
+  {
+   "id": "sub-QZTsn6_R",
+   "row": 3,
+   "label": "ref4096",
+   "gate": "nan",
+   "handling": "S16P",
+   "max_abs_diff": 0.0
+  },
+  {
+   "id": "sub-QZTsn6_R",
+   "row": 22,
+   "label": "sched250",
+   "gate": "nan",
+   "handling": "S12P",
+   "max_abs_diff": 3.552713678800501e-15
+  },
+  {
+   "id": "sub-QZTsn6_R",
+   "row": 23,
+   "label": "sched250",
+   "gate": "nan",
+   "handling": "S16P",
+   "max_abs_diff": 3.552713678800501e-15
+  }
+ ],
+ "rerun_max_abs_diff": 7.105427357601002e-15,
+ "n_seeds": 102
+}

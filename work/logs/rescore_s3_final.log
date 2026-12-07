@@ -1,0 +1,14 @@
+same references as step 1 (zp 14026.585457, c4096 8071.806091)
+s3_port_4096n: 8 runs rescored
+s3_port_4096n_noart: 8 runs rescored
+s3_port_4096n_noart_w1: 8 runs rescored
+s3_port_250p: 8 runs rescored
+s3_port_250p_noart: 8 runs rescored
+s3_port_250p_noart_w28: 8 runs rescored
+s3_port_250p_noart_w1: 8 runs rescored
+s3_port_250n: 8 runs rescored
+s3_port_250n_noart: 8 runs rescored
+s3_port_250n_noart_w28: 8 runs rescored
+s3_port_250n_noart_w1: 8 runs rescored
+s3_port_250n_idealfix: 8 runs rescored
+wrote C:\Users\kylek\Documents\DSP Project\results\step3\s3_rescored

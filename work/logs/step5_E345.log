@@ -1,0 +1,47 @@
+[E3_gating 1] ref4096 dataset1 fs 4096 bp lo4 trig nearest fe none art off off flag k 1 gate None w 12: b1 +39.8, test -7.6/53.9 w45 65.4% | oracle 90.8% | 21.8/s (40 s)
+[E3_gating 2] ref4096 dataset1 fs 4096 bp lo4 trig nearest fe none art off off flag k 1 gate causal w 12: b1 +31.9, test -0.6/22.7 w45 95.9% | oracle 99.1% | 2.8/s (58 s)
+[E3_gating 3] ref4096 dataset1 fs 4096 bp lo4 trig nearest fe none art cont off flag k 1 gate None w 12: b1 +39.7, test -7.3/53.8 w45 65.2% | oracle 90.7% | 21.7/s (42 s)
+[E3_gating 4] ref4096 dataset1 fs 4096 bp lo4 trig nearest fe none art cont off flag k 1 gate causal w 12: b1 +31.9, test -0.8/22.6 w45 96.0% | oracle 99.1% | 2.8/s (60 s)
+[E3_gating 5] sync250 dataset1 fs 250 bp lo4 trig predict fe percept art off off flag k 1 gate None w 12: b1 +62.0, test -8.1/53.0 w45 65.0% | oracle 88.2% | 20.3/s (3 s)
+[E3_gating 6] sync250 dataset1 fs 250 bp lo4 trig predict fe percept art off off flag k 1 gate causal w 12: b1 +53.8, test -0.6/25.7 w45 92.3% | oracle 95.1% | 2.8/s (4 s)
+[E3_gating 7] sync250 dataset1 fs 250 bp lo4 trig predict fe percept art cont off flag k 1 gate None w 12.0: b1 +59.9, test -5.9/60.9 w45 59.0% | oracle 81.3% | 20.1/s (3 s)
+[E3_gating 8] sync250 dataset1 fs 250 bp lo4 trig predict fe percept art cont off flag k 1 gate causal w 12.0: b1 +54.6, test -1.8/29.8 w45 90.3% | oracle 95.9% | 2.3/s (4 s)
+[E3_gating 9] async250 dataset1 fs 250 bp lo4 trig scheduled fe percept art off off flag k 1 gate None w 12: b1 +61.3, test -7.0/52.7 w45 65.4% | oracle 90.4% | 19.6/s (3 s)
+[E3_gating 10] async250 dataset1 fs 250 bp lo4 trig scheduled fe percept art off off flag k 1 gate causal w 12: b1 +55.0, test -1.7/26.2 w45 92.3% | oracle 97.4% | 2.8/s (3 s)
+[E3_gating 11] async250 dataset1 fs 250 bp lo4 trig scheduled fe percept art cont off flag k 1 gate None w 28.0: b1 +49.8, test -6.6/72.1 w45 50.3% | oracle 75.0% | 19.5/s (3 s)
+[E3_gating 12] async250 dataset1 fs 250 bp lo4 trig scheduled fe percept art cont off flag k 1 gate causal w 28.0: b1 +50.4, test +0.3/29.3 w45 89.9% | oracle 93.9% | 1.7/s (4 s)
+E3_gating done in 226 s
+[E4_highbeta 1] ref4096 dataset1 fs 4096 bp lo4 trig nearest fe none art off off flag k 1 gate None w 12: b1 +39.8, test -7.6/53.9 w45 65.4% | oracle 90.8% | 21.8/s (37 s)
+[E4_highbeta 2] ref4096 dataset1 fs 4096 bp lo4 trig nearest fe none art cont off flag k 1 gate None w 12: b1 +39.7, test -7.3/53.8 w45 65.3% | oracle 90.2% | 21.7/s (39 s)
+[E4_highbeta 3] sync250 dataset1 fs 250 bp lo4 trig predict fe percept art off off flag k 1 gate None w 12: b1 +62.0, test -8.1/53.0 w45 65.0% | oracle 88.2% | 20.3/s (3 s)
+[E4_highbeta 4] sync250 dataset1 fs 250 bp lo4 trig predict fe percept art cont off flag k 1 gate None w 12.0: b1 +59.7, test -5.6/60.2 w45 58.5% | oracle 82.5% | 20.1/s (3 s)
+[E4_highbeta 5] async250 dataset1 fs 250 bp lo4 trig scheduled fe percept art off off flag k 1 gate None w 12: b1 +61.3, test -7.0/52.7 w45 65.4% | oracle 90.4% | 19.6/s (3 s)
+[E4_highbeta 6] async250 dataset1 fs 250 bp lo4 trig scheduled fe percept art cont off flag k 1 gate None w 28.0: b1 +49.8, test -6.6/72.1 w45 50.3% | oracle 75.0% | 19.5/s (3 s)
+[E4_highbeta 7] ref4096 scaled25 fs 4096 bp lo4 trig nearest fe none art off off flag k 1 gate None w 12: b1 +2.2, test -2.7/63.2 w45 58.0% | oracle 87.8% | 25.1/s (46 s)
+[E4_highbeta 8] ref4096 scaled25 fs 4096 bp lo4 trig nearest fe none art cont off flag k 1 gate None w 12: b1 +2.3, test -2.6/63.3 w45 58.1% | oracle 87.3% | 25.0/s (47 s)
+[E4_highbeta 9] sync250 scaled25 fs 250 bp lo4 trig predict fe percept art off off flag k 1 gate None w 12: b1 +25.6, test -2.9/62.8 w45 58.3% | oracle 85.8% | 22.9/s (3 s)
+[E4_highbeta 10] sync250 scaled25 fs 250 bp lo4 trig predict fe percept art cont off flag k 1 gate None w 12.0: b1 +25.6, test -3.3/70.0 w45 52.5% | oracle 80.1% | 22.9/s (4 s)
+[E4_highbeta 11] async250 scaled25 fs 250 bp lo4 trig scheduled fe percept art off off flag k 1 gate None w 12: b1 +26.5, test -3.7/61.6 w45 59.3% | oracle 88.1% | 22.4/s (3 s)
+[E4_highbeta 12] async250 scaled25 fs 250 bp lo4 trig scheduled fe percept art cont off flag k 1 gate None w 28.0: b1 +14.2, test -3.8/80.6 w45 45.7% | oracle 69.0% | 22.5/s (3 s)
+[E4_highbeta 13] ref4096 scaled30 fs 4096 bp lo4 trig nearest fe none art off off flag k 1 gate None w 12: b1 +7.5, test -4.0/57.2 w45 62.9% | oracle 82.6% | 13.7/s (45 s)
+[E4_highbeta 14] ref4096 scaled30 fs 4096 bp lo4 trig nearest fe none art cont off flag k 1 gate None w 12: b1 +7.4, test -3.7/57.3 w45 63.1% | oracle 83.3% | 13.7/s (47 s)
+[E4_highbeta 15] sync250 scaled30 fs 250 bp lo4 trig predict fe percept art off off flag k 1 gate None w 12: b1 +5.9, test -1.8/62.0 w45 56.3% | oracle 69.8% | 10.3/s (3 s)
+[E4_highbeta 16] sync250 scaled30 fs 250 bp lo4 trig predict fe percept art cont off flag k 1 gate None w 12.0: b1 +5.2, test -1.4/64.8 w45 54.0% | oracle 67.5% | 10.5/s (3 s)
+[E4_highbeta 17] async250 scaled30 fs 250 bp lo4 trig scheduled fe percept art off off flag k 1 gate None w 12: b1 +3.7, test -0.6/63.8 w45 53.3% | oracle 65.1% | 9.6/s (3 s)
+[E4_highbeta 18] async250 scaled30 fs 250 bp lo4 trig scheduled fe percept art cont off flag k 1 gate None w 28.0: b1 +4.1, test -2.6/74.3 w45 48.6% | oracle 60.1% | 10.2/s (3 s)
+E4_highbeta done in 300 s
+[E5_patient2 1] ref4096 patient2 fs 4096 bp lo4 trig nearest fe none art off off flag k 1 gate None w 12: b1 -19.7, test -15.4/109.1 w45 33.4% | oracle 37.5% | 13.6/s (90 s)
+C:\Users\kylek\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+C:\Users\kylek\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Traceback (most recent call last):
+  File "C:\Users\kylek\Documents\DSP Project\work\step5_variants.py", line 404, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\kylek\Documents\DSP Project\work\step5_variants.py", line 392, in main
+    row = run_config(cfg, seed0=1000 * (i + 1))
+  File "C:\Users\kylek\Documents\DSP Project\work\step5_variants.py", line 291, in run_config
+    assert test.t.min() >= split
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError
